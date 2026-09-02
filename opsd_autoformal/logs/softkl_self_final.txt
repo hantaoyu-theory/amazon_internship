@@ -1,0 +1,19 @@
+=== SOFT-KL SELF CHAIN COMPLETE ===
+--- cell1: softkl_golddirect_17b (sibling of hard 65.7) ---
+  s100  64.7
+  s150  62.7
+  s200  62.3
+  s250  61.3
+  s300  66.0
+  s350  65.0
+  s400  67.7
+  s50   50.7
+--- cell2: softkl_selfladder_17b (sibling of hard 69.7) ---
+  s100  60.3
+  s150  62.3
+  s200  61.7
+  s250  65.0
+  s300  64.0
+  s350  67.0
+  s400  67.7
+  s50   57.0

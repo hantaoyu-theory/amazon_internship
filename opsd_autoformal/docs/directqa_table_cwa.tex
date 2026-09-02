@@ -1,0 +1,55 @@
+% Direct-QA table — ProntoQA column CWA-re-scored (Unknown/None => False), consistent with the
+% autoformalization table. ProverQA / ProofWriter UNCHANGED (open-world exact-match). Open-world -> CWA
+% recompute verified against every stored cell. Under CWA the per-teacher-block best on ProntoQA is
+% OPCD(base), not the verdict rows: the open-world verdict "gains" were mostly less Unknown-hedging.
+\begin{table}[t]
+  \vspace{2ex}
+  \centering
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{l cc cc cc}
+  \toprule
+  & \multicolumn{2}{c}{\textbf{ProverQA}} & \multicolumn{2}{c}{\textbf{ProofWriter}}
+  & \multicolumn{2}{c}{\textbf{ProntoQA}} \\
+  \cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+  & average@8 & pass$^4$ & average@8 & pass$^4$ & average@8 & pass$^4$ \\
+  \midrule
+  \multicolumn{7}{l}{\textit{Qwen3-1.7B, no distillation}} \\
+  Base & \avgnum{78.5}{} & \avgnum{64.7}{} & \avgnum{79.0}{} & \avgnum{69.6}{}
+       & \avgnum{82.8}{} & \avgnum{68.0}{} \\
+  \midrule
+  \multicolumn{7}{l}{\textit{Teacher: Qwen3-1.7B}} \\
+  CD                & \avgnum{80.6}{} & \avgnum{\textbf{68.4}}{} & \avgnum{80.0}{} & \avgnum{70.6}{}
+                    & \avgnum{84.2}{} & \avgnum{69.1}{} \\
+  CD with verdict   & \avgnum{80.8}{(+0.2)} & \avgnum{61.7}{(-6.7)} & \avgnum{80.2}{(+0.2)} & \avgnum{\textbf{70.9}}{(+0.3)}
+                    & \avgnum{85.3}{(+1.1)} & \avgnum{65.2}{(-3.9)} \\
+  OPCD              & \avgnum{80.0}{} & \avgnum{65.9}{} & \avgnum{80.5}{} & \avgnum{70.5}{}
+                    & \avgnum{\textbf{85.8}}{} & \avgnum{\textbf{70.2}}{} \\
+  OPCD with verdict & \avgnum{\textbf{82.5}}{(+2.5)} & \avgnum{68.1}{(+2.2)} & \avgnum{\textbf{80.6}}{(+0.1)} & \avgnum{70.0}{(-0.5)}
+                    & \avgnum{83.4}{(-2.4)} & \avgnum{65.6}{(-4.6)} \\
+  \midrule
+  \multicolumn{7}{l}{\textit{Teacher: Qwen3-4B}} \\
+  CD                & \avgnum{84.2}{} & \avgnum{70.9}{} & \avgnum{78.0}{} & \avgnum{63.2}{}
+                    & \avgnum{85.9}{} & \avgnum{67.4}{} \\
+  CD with verdict   & \avgnum{85.4}{(+1.2)} & \avgnum{72.1}{(+1.2)} & \avgnum{78.2}{(+0.2)} & \avgnum{61.2}{(-2.0)}
+                    & \avgnum{85.3}{(-0.6)} & \avgnum{65.3}{(-2.1)} \\
+  OPCD              & \avgnum{85.8}{} & \avgnum{75.3}{} & \avgnum{81.5}{} & \avgnum{70.6}{}
+                    & \avgnum{\textbf{93.5}}{} & \avgnum{\textbf{82.1}}{} \\
+  OPCD with verdict & \avgnum{\textbf{86.2}}{(+0.4)} & \avgnum{\textbf{75.4}}{(+0.1)} & \avgnum{\textbf{82.1}}{(+0.6)} & \avgnum{\textbf{74.0}}{(+3.4)}
+                    & \avgnum{93.5}{(+0.0)} & \avgnum{82.1}{(+0.0)} \\
+  \midrule
+  \multicolumn{7}{l}{\textit{Teacher: Qwen3-8B}} \\
+  CD                & \avgnum{84.7}{} & \avgnum{71.8}{} & \avgnum{82.8}{} & \avgnum{72.7}{}
+                    & \avgnum{96.6}{} & \avgnum{91.0}{} \\
+  CD with verdict   & \avgnum{86.0}{(+1.3)} & \avgnum{74.1}{(+2.3)} & \avgnum{83.4}{(+0.6)} & \avgnum{72.5}{(-0.2)}
+                    & \avgnum{97.2}{(+0.6)} & \avgnum{91.2}{(+0.2)} \\
+  OPCD              & \avgnum{86.8}{} & \avgnum{\textbf{77.9}}{} & \avgnum{85.5}{} & \avgnum{\textbf{78.1}}{}
+                    & \avgnum{\textbf{97.9}}{} & \avgnum{\textbf{95.3}}{} \\
+  OPCD with verdict & \avgnum{\textbf{87.4}}{(+0.6)} & \avgnum{76.7}{(-1.2)} & \avgnum{\textbf{85.5}}{(+0.0)} & \avgnum{77.1}{(-1.0)}
+                    & \avgnum{97.8}{(-0.1)} & \avgnum{94.8}{(-0.5)} \\
+  \bottomrule
+  \end{tabular}}
+  \caption{Direct question-answering results on ProverQA, ProofWriter, and ProntoQA. We report average@8 and pass$^4$ (verdict stated directly, no FOL or solver). ProntoQA is scored under the closed-world assumption (a hedged or absent verdict, i.e.\ ``Unknown'', counts as False), consistent with the autoformalization table; ProverQA and ProofWriter use open-world exact-match scoring. Under closed-world scoring the verdict privilege no longer improves ProntoQA---its apparent open-world gains were largely the privileged model hedging ``Unknown'' less often.}
+  \label{tab:directqa}
+  \end{table}

@@ -1,0 +1,14 @@
+results/
+data/
+registry/
+bin/
+checkpoint*/
+*.jsonl
+*.safetensors
+*.bin
+*.pt
+*.ckpt
+merges.txt
+__pycache__/
+.venv*/
+*.egg-info/

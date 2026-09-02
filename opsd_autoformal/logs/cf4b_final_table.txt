@@ -1,0 +1,6 @@
+CF-763 FAITHFULNESS — 4B student, gold-privilege authors  (overall / committal)
+auth  C1 modelQ    C2 base-seen  C3 sft       C4 ladder    C5 opsd     
+4b    96.3/96.2    96.2/95.0     83.4/80.8    78.9/77.7    86.2/76.2   
+8b    96.1/96.9    95.8/95.0     87.4/80.8    86.0/79.6    86.1/76.9   
+14b   98.8/97.3    97.1/94.2     87.4/81.9    86.9/80.8    87.8/79.6   
+32b   97.2/96.2    96.2/94.6     85.8/78.8    85.8/77.3    83.7/73.1   

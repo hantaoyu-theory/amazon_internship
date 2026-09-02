@@ -1,0 +1,41 @@
+% Error-decomposition (Qwen3-1.7B self). ProverQA/ProofWriter UNCHANGED (open-world, 8192). ProntoQA
+% block RECOMPUTED on the collision-fixed 16384-token rollouts under CWA (not-provable => False),
+% Vampire-scored, via err6_cwa.py --cwa. Columns are % of WRONG rollouts (overlapping flags, do not sum);
+% acc column = CWA avg@8 (matches tab:autoformalization exactly).
+\begin{table}[t]
+  \vspace{1ex}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{l cccccc}
+  \toprule
+  Method & Avg@8 & Unparseable & XOR$\to \lor$ & $\forall$-drop & $\forall$-scope & Coref-split \\
+  \midrule
+  \multicolumn{7}{l}{\textbf{ProverQA}} \\
+  Base           & 53.3 & 12.5 & 30.9 & 14.3 &  7.1 &  2.8 \\
+  \addlinespace[3pt]
+  CD             & 54.8 & 12.9 & 29.6 & 13.5 &  7.0 &  3.3 \\
+  CD with gold   & \textbf{64.2} &  6.9 & 21.1 &  4.7 &  5.8 &  7.7 \\
+  OPCD           & 53.4 & 13.9 & 29.2 & 13.1 &  6.6 &  3.1 \\
+  OPCD with gold & 60.6 &  6.4 & 25.3 &  4.4 &  7.2 & 17.0 \\
+  \midrule
+  \multicolumn{7}{l}{\textbf{ProofWriter}} \\
+  Base           & 56.7 &  8.3 & 0.0 & 28.6 & 10.9 & 0.8 \\
+  \addlinespace[3pt]
+  CD             & 56.5 &  9.4 & 0.0 & 27.3 & 10.8 & 0.6 \\
+  CD with gold   & \textbf{85.6} &  3.5 & 0.0 &  2.1 &  2.6 & 0.1 \\
+  OPCD           & 54.7 & 11.0 & 0.0 & 28.2 & 10.8 & 0.2 \\
+  OPCD with gold & 85.2 &  2.3 & 0.0 &  2.1 &  3.8 & 0.1 \\
+  \midrule
+  \multicolumn{7}{l}{\textbf{ProntoQA}} \\
+  Base           & 67.0 & 4.5 & 0.0 & 11.9 & 0.4 &  8.2 \\
+  \addlinespace[3pt]
+  CD             & 67.2 & 3.6 & 0.0 & 13.2 & 0.7 &  9.6 \\
+  CD with gold   & 82.9 & 5.0 & 0.0 &  5.3 & 0.7 &  0.8 \\
+  OPCD           & 67.2 & 4.6 & 0.0 & 11.7 & 0.8 &  8.8 \\
+  OPCD with gold & \textbf{84.5} & 2.5 & 0.0 &  5.4 & 0.4 &  1.5 \\
+  \bottomrule
+  \end{tabular}
+    \caption{Percentage of all 2400 rollouts producing a wrong verdict via each error type; flags are independent (a rollout may trip several). Acc is average@8. Teacher is Qwen3-1.7B (self-distillation). ProntoQA is scored under the closed-world assumption on 16384-token rollouts (consistent with the main table); ProverQA and ProofWriter use open-world scoring at 8192 tokens.}
+  \label{tab:errordecomp-1p7b}
+  \end{table}

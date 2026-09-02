@@ -1,0 +1,56 @@
+=== SOFT-KL AUTHORS CHAIN COMPLETE ===
+softkl_direct_4b_17b s100 60.0
+softkl_direct_4b_17b s150 62.0
+softkl_direct_4b_17b s200 61.3
+softkl_direct_4b_17b s250 61.3
+softkl_direct_4b_17b s300 65.0
+softkl_direct_4b_17b s350 66.7
+softkl_direct_4b_17b s400 66.7
+softkl_direct_4b_17b s50 46.3
+softkl_ladder_4b_17b s100 64.3
+softkl_ladder_4b_17b s150 71.7
+softkl_ladder_4b_17b s200 74.3
+softkl_ladder_4b_17b s250 77.7
+softkl_ladder_4b_17b s300 73.0
+softkl_ladder_4b_17b s350 75.0
+softkl_ladder_4b_17b s400 80.3
+softkl_ladder_4b_17b s50 55.3
+softkl_direct_8b_17b s100 63.7
+softkl_direct_8b_17b s150 69.3
+softkl_direct_8b_17b s200 72.3
+softkl_direct_8b_17b s250 71.7
+softkl_direct_8b_17b s300 74.0
+softkl_direct_8b_17b s350 76.7
+softkl_direct_8b_17b s400 74.3
+softkl_direct_8b_17b s50 47.3
+softkl_ladder_8b_17b s100 67.3
+softkl_ladder_8b_17b s150 71.7
+softkl_ladder_8b_17b s200 75.3
+softkl_ladder_8b_17b s250 75.7
+softkl_ladder_8b_17b s300 78.3
+softkl_ladder_8b_17b s350 76.7
+softkl_ladder_8b_17b s400 77.0
+softkl_ladder_8b_17b s50 53.0
+softkl_direct_14b_17b s100 64.0
+softkl_direct_14b_17b s150 68.7
+softkl_direct_14b_17b s200 72.3
+softkl_direct_14b_17b s250 72.3
+softkl_direct_14b_17b s300 73.7
+softkl_direct_14b_17b s350 75.7
+softkl_direct_14b_17b s400 76.3
+softkl_direct_14b_17b s50 51.7
+softkl_ladder_14b_17b s100 67.3
+softkl_ladder_14b_17b s150 71.3
+softkl_ladder_14b_17b s200 75.0
+softkl_ladder_14b_17b s250 76.0
+softkl_ladder_14b_17b s300 78.3
+softkl_ladder_14b_17b s350 78.0
+softkl_ladder_14b_17b s400 77.0
+softkl_ladder_14b_17b s50 48.0
+--- PEAKS ---
+  softkl_direct_14b_17b        peak 76.3 @s400
+  softkl_direct_4b_17b         peak 66.7 @s350
+  softkl_direct_8b_17b         peak 76.7 @s350
+  softkl_ladder_14b_17b        peak 78.3 @s300
+  softkl_ladder_4b_17b         peak 80.3 @s400
+  softkl_ladder_8b_17b         peak 78.3 @s300

@@ -1,0 +1,41 @@
+% ProntoQA full error-decomposition, CWA-re-scored on 16384-token rollouts (1.7B/14B/4B-8B-SFT at 16384,
+% 4B/8B-OPCD at 8192 CWA), Vampire-scored, % of all 2400 rollouts. Acc = CWA avg@8 (matches main table).
+\begin{table}[t]
+  \caption{Error decomposition on \textbf{ProntoQA}, across teacher sizes. Columns and metric as in
+  Table~\ref{tab:errordecomp-proverqa} (percentage of all 2400 rollouts tripping each error; Acc is
+  average@8). Scored under the closed-world assumption on 16384-token rollouts (consistent with the
+  main table).}
+  \label{tab:errordecomp-pronto}
+  \vspace{1ex}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabular}{l cccccc}
+  \toprule
+  Method & Acc & Unparseable & XOR$\to \lor$ & $\forall$-drop & $\forall$-scope & Coref-split \\
+  \midrule
+  \multicolumn{7}{l}{\textit{no distillation}} \\
+  Base           & 67.0 & 4.5 & 0.0 & 11.9 & 0.4 &  8.2 \\
+  \multicolumn{7}{l}{\textit{Teacher: Qwen3-1.7B}} \\
+  CD             & 67.2 & 3.6 & 0.0 & 13.2 & 0.7 &  9.6 \\
+  CD with gold   & 82.9 & 5.0 & 0.0 &  5.3 & 0.7 &  0.8 \\
+  OPCD           & 67.2 & 4.6 & 0.0 & 11.7 & 0.8 &  8.8 \\
+  OPCD with gold & \textbf{84.5} & 2.5 & 0.0 &  5.4 & 0.4 &  1.5 \\
+  \multicolumn{7}{l}{\textit{Teacher: Qwen3-4B}} \\
+  CD             & 90.1 & 1.1 & 0.0 &  2.6 & 0.0 &  3.9 \\
+  CD with gold   & 90.4 & 2.1 & 0.0 &  3.5 & 0.1 &  1.2 \\
+  OPCD           & 93.9 & 1.0 & 0.0 &  2.1 & 0.0 &  0.4 \\
+  OPCD with gold & \textbf{96.7} & 0.5 & 0.0 &  2.0 & 0.0 &  0.3 \\
+  \multicolumn{7}{l}{\textit{Teacher: Qwen3-8B}} \\
+  CD             & 90.9 & 0.5 & 0.0 &  2.0 & 0.0 &  2.0 \\
+  CD with gold   & 95.1 & 1.2 & 0.0 &  2.0 & 0.0 &  0.8 \\
+  OPCD           & 91.7 & 0.8 & 0.0 &  2.0 & 0.0 &  1.0 \\
+  OPCD with gold & \textbf{96.3} & 1.1 & 0.0 &  1.2 & 0.0 &  0.2 \\
+  \multicolumn{7}{l}{\textit{Teacher: Qwen3-14B}} \\
+  CD             & 90.6 & 0.7 & 0.0 &  2.0 & 0.0 &  4.7 \\
+  CD with gold   & 94.1 & 1.7 & 0.0 &  1.0 & 0.0 &  0.8 \\
+  OPCD           & 94.1 & 0.0 & 0.0 &  2.6 & 0.0 &  2.4 \\
+  OPCD with gold & \textbf{96.0} & 0.5 & 0.0 &  1.8 & 0.0 &  0.8 \\
+  \bottomrule
+  \end{tabular}
+  \end{table}

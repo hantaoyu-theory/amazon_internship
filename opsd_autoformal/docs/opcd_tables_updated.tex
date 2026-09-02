@@ -1,0 +1,131 @@
+% ===================================================================================
+% UPDATED TABLES — ProntoQA re-scored CLOSED-WORLD (CWA) with collision-fixed 16384 re-eval.
+% ProverQA / ProofWriter unchanged (8192, open-world) per thesis.
+% What changed vs the previous versions:
+%   - tab:indomain-p4  : only the 1.7B ProntoQA rows (collision-fix + CWA); 4B/8B unchanged.
+%   - tab:ood-p4       : entire ProverQA->ProntoQA block (collision-fixed 16384); PW blocks unchanged.
+%   - tab:autoformalization : ProntoQA now CWA throughout — Base 67.0/42.5 (undistilled, CWA+16384),
+%                             1.7B & 14B rows updated (collision-fixed 16384); 4B/8B unchanged.
+% ===================================================================================
+
+% ----------------------------------- INCREMENT (in-distribution) -----------------------------------
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{l l | c | c c c c c c | c}
+\hline
+Teacher & Algorithm & +Gold & +Unpars & +XOR & +$\forall$-drop & +$\forall$-scope & +Coref & Avg & Best \\
+\hline
+\multicolumn{10}{l}{\textbf{ProverQA}} \\ \hline
+\multirow{2}{*}{1.7B} & CD   & \textbf{+15.4} & +0.3 & -1.0 & -2.0 & -4.7 & +3.3 & -0.8 & \textbf{40.1} \\
+                      & OPCD & \textbf{+16.3} & +1.7 & +3.0 & +2.1 & +3.0 & +5.7 & +3.1 & \textbf{38.7} \\ \hline
+\multirow{2}{*}{4B}   & CD   & \textbf{+14.7} & +6.8 & +6.2 & -4.2 & +4.6 & +5.6 & +3.8 & \textbf{42.7} \\
+                      & OPCD & +8.8 & +9.2 & +5.7 & +0.6 & +5.3 & \textbf{+13.0} & +6.8 & \textbf{46.2} \\ \hline
+\multirow{2}{*}{8B}   & CD   & +1.9 & +0.2 & +4.2 & -5.4 & -1.0 & \textbf{+4.3} & +0.5 & \textbf{44.2} \\
+                      & OPCD & +3.2 & +2.9 & \textbf{+3.9} & -3.1 & +0.3 & +3.3 & +1.5 & \textbf{47.7} \\ \hline
+\multicolumn{10}{l}{\textbf{ProofWriter}} \\ \hline
+\multirow{2}{*}{1.7B} & CD   & \textbf{+36.7} & +2.3 & +0.6 & +15.2 & +2.0 & -1.9 & +3.6 & \textbf{64.9} \\
+                      & OPCD & \textbf{+38.7} & +6.7 & +4.1 & +14.8 & +2.3 & +1.2 & +5.8 & \textbf{64.6} \\ \hline
+\multirow{2}{*}{4B}   & CD   & \textbf{+10.6} & +5.5 & +1.6 & +10.0 & +2.2 & -1.4 & +3.6 & \textbf{51.4} \\
+                      & OPCD & +5.0 & +5.7 & +1.2 & \textbf{+17.1} & +0.9 & +0.5 & +5.1 & \textbf{70.3} \\ \hline
+\multirow{2}{*}{8B}   & CD   & -2.1 & +0.5 & \textbf{+0.9} & +0.1 & -4.6 & -7.4 & -2.1 & \textbf{70.7} \\
+                      & OPCD & -2.7 & +2.0 & +2.0 & \textbf{+3.0} & -0.7 & -4.8 & +0.3 & \textbf{79.3} \\ \hline
+\multicolumn{10}{l}{\textbf{ProntoQA}} \\ \hline
+\multirow{2}{*}{1.7B} & CD   & \textbf{+10.4} & +1.2 & -0.3 & +0.8 & +0.2 & +0.2 & +0.4 & \textbf{52.9} \\
+                      & OPCD & \textbf{+13.8} & -0.6 & +0.5 & +1.7 & -1.1 & -0.7 & +0.0 & \textbf{57.1} \\ \hline
+\multirow{2}{*}{4B}   & CD   & -1.7 & \textbf{+4.5} & +2.6 & +2.8 & -2.2 & -15.2 & -1.5 & \textbf{77.7} \\
+                      & OPCD & \textbf{+6.6} & +1.1 & -0.5 & -1.1 & -3.0 & -15.9 & -3.9 & \textbf{89.1} \\ \hline
+\multirow{2}{*}{8B}   & CD   & \textbf{+6.9} & +0.9 & -0.2 & -1.3 & -4.0 & -8.1 & -2.5 & \textbf{84.2} \\
+                      & OPCD & \textbf{+9.6} & +0.2 & -1.5 & -1.8 & -3.6 & -4.1 & -2.2 & \textbf{89.0} \\ \hline
+\end{tabular}
+\caption{In-distribution pass$^4$ improvement over no-privilege (base) distillation. ProntoQA re-scored under the closed-world assumption (not-provable $\Rightarrow$ False); 1.7B ProntoQA uses collision-fixed 16384-token rollouts, 4B/8B CD use 16384-token rollouts.}
+\label{tab:indomain-p4}
+\end{table}
+
+% ----------------------------------- OOD transfer -----------------------------------
+\begin{table}[t]
+  \centering\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}\vspace{2ex}
+  \begin{tabular}{l l | c | c c c c c c | c}
+  \hline
+  Teacher & Algorithm & +Gold & +Unpars & +XOR & +$\forall$-drop & +$\forall$-scope & +Coref & Avg & Best \\
+  \hline
+  \addlinespace[3pt]
+  \multicolumn{10}{l}{\textbf{ProverQA $\to$ ProofWriter}} \\
+  \addlinespace[3pt] \hline
+  \multirow{2}{*}{1.7B} & CD   & $\textbf{+19.5}$ & $-0.6$ & $-0.6$ & $+5.5$ & $-3.8$ & $-6.2$ & $-1.1$ & $\textbf{47.4}$ \\
+                        & OPCD & $\textbf{+22.2}$ & $+4.8$ & $+4.5$ & $+13.8$ & $-0.6$ & $+3.5$ & $+5.2$ & $\textbf{47.0}$ \\ \hline
+  \multirow{2}{*}{4B}   & CD   & $+5.3$ & $+4.9$ & $+0.5$ & $\textbf{+5.4}$ & $+2.1$ & $+3.2$ & $+3.2$ & $\textbf{38.3}$ \\
+                        & OPCD & $+1.5$ & $+7.5$ & $+6.0$ & $\textbf{+14.5}$ & $+7.4$ & $+5.4$ & $+8.2$ & $\textbf{53.2}$ \\ \hline
+  \multirow{2}{*}{8B}   & CD   & $+0.0$ & $-0.7$ & $-0.7$ & $\textbf{+3.1}$ & $-1.4$ & $-0.4$ & $+0.0$ & $\textbf{50.1}$ \\
+                        & OPCD & $+2.8$ & $+2.0$ & $+1.6$ & $\textbf{+7.2}$ & $-1.0$ & $-4.0$ & $+1.2$ & $\textbf{60.9}$ \\ \hline
+  \addlinespace[3pt]
+  \multicolumn{10}{l}{\textbf{ProofWriter $\to$ ProverQA}} \\
+  \addlinespace[3pt] \hline
+  \multirow{2}{*}{1.7B} & CD   & $\textbf{+4.5}$ & $-0.3$ & $+0.8$ & $+2.2$ & $+2.4$ & $+1.0$ & $+1.2$ & $\textbf{26.1}$ \\
+                        & OPCD & $+2.5$ & $+1.9$ & $\textbf{+2.6}$ & $+2.2$ & $+0.4$ & $+2.4$ & $+1.9$ & $\textbf{24.7}$ \\ \hline
+  \multirow{2}{*}{4B}   & CD   & $-8.0$ & $-1.9$ & $-5.6$ & $-1.6$ & $-5.3$ & $\textbf{+1.7}$ & $-2.5$ & $\textbf{28.3}$ \\
+                        & OPCD & $-14.2$ & $+0.7$ & $-0.5$ & $+1.5$ & $+0.5$ & $\textbf{+4.4}$ & $+1.3$ & $\textbf{37.3}$ \\ \hline
+  \multirow{2}{*}{8B}   & CD   & $-6.9$ & $+1.0$ & $-3.5$ & $-3.6$ & $-3.5$ & $\textbf{+4.6}$ & $-1.0$ & $\textbf{35.7}$ \\
+                        & OPCD & $-13.8$ & $+2.3$ & $-2.5$ & $+2.6$ & $-0.6$ & $\textbf{+3.3}$ & $+1.0$ & $\textbf{40.4}$ \\ \hline
+  \addlinespace[3pt]
+  \multicolumn{10}{l}{\textbf{ProverQA $\to$ ProntoQA}} \\
+  \addlinespace[3pt] \hline
+  \multirow{2}{*}{1.7B} & CD   & $+1.2$ & $+2.1$ & $+2.9$ & $\textbf{+3.1}$ & $-0.2$ & $+0.5$ & $+1.7$ & $\textbf{44.3}$ \\
+                        & OPCD & $\textbf{-1.2}$ & $-3.9$ & $-2.1$ & $-4.4$ & $-3.6$ & $-2.3$ & $-3.3$ & $\textbf{44.1}$ \\ \hline
+  \multirow{2}{*}{4B}   & CD   & $-4.4$ & $+1.0$ & $-0.2$ & $\textbf{+3.6}$ & $+3.1$ & $-4.0$ & $+0.7$ & $\textbf{51.9}$ \\
+                        & OPCD & $-4.9$ & $+1.6$ & $+1.4$ & $\textbf{+3.8}$ & $+2.5$ & $-1.4$ & $+1.6$ & $\textbf{56.5}$ \\ \hline
+  \multirow{2}{*}{8B}   & CD   & $-1.7$ & $\textbf{+2.4}$ & $+0.2$ & $+2.4$ & $+0.9$ & $-4.9$ & $+0.2$ & $\textbf{55.0}$ \\
+                        & OPCD & $-4.4$ & $\textbf{+2.3}$ & $-0.6$ & $-1.6$ & $+0.5$ & $-5.0$ & $-0.9$ & $\textbf{60.0}$ \\ \hline
+  \end{tabular}
+  \caption{Out-of-distribution transfer: pass$^4$ improvement over no-privilege (base) distillation. ProntoQA target scored under the closed-world assumption (collision-fixed 16384-token rollouts).}
+  \label{tab:ood-p4}
+\end{table}
+
+% ----------------------------------- MAIN (autoformalization) -----------------------------------
+% ProntoQA CWA throughout (Base 67.0/42.5); 1.7B/14B & 4B/8B ProntoQA = CWA+16384. ProverQA/PW unchanged.
+\begin{table}[t]
+\vspace{2ex}
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l cc cc cc}
+\toprule
+& \multicolumn{2}{c}{\textbf{ProverQA}} & \multicolumn{2}{c}{\textbf{ProofWriter}} &
+\multicolumn{2}{c}{\textbf{ProntoQA}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& \multicolumn{1}{c}{avg@8} & \multicolumn{1}{c}{pass$^4$}
+& \multicolumn{1}{c}{avg@8} & \multicolumn{1}{c}{pass$^4$}
+& \multicolumn{1}{c}{avg@8} & \multicolumn{1}{c}{pass$^4$} \\
+\midrule
+\multicolumn{7}{l}{\textit{Qwen3-1.7B, no distillation}} \\
+Base            & \avgnum{53.3}{} & \avgnum{22.5}{} & \avgnum{56.7}{} & \avgnum{28.9}{} & \avgnum{67.0}{} & \avgnum{42.5}{} \\
+\midrule
+\multicolumn{7}{l}{\textit{Teacher: Qwen3-1.7B}} \\
+CD              & \avgnum{54.8}{} & \avgnum{24.7}{} & \avgnum{56.5}{} & \avgnum{28.2}{} & \avgnum{67.2}{} & \avgnum{42.5}{} \\
+CD with gold    & \avgnum{\textbf{64.2}}{(+9.4)} & \avgnum{\textbf{40.1}}{(+15.4)} & \avgnum{\textbf{85.6}}{(+29.1)} & \avgnum{\textbf{64.9}}{(+36.7)} & \avgnum{82.9}{(+15.7)} & \avgnum{52.9}{(+10.4)} \\
+OPCD            & \avgnum{53.4}{} & \avgnum{22.4}{} & \avgnum{54.7}{} & \avgnum{25.9}{} & \avgnum{67.2}{} & \avgnum{43.3}{} \\
+OPCD with gold  & \avgnum{60.6}{(+7.2)} & \avgnum{38.7}{(+16.3)} & \avgnum{85.2}{(+30.5)} & \avgnum{64.7}{(+38.8)} & \avgnum{\textbf{84.5}}{(+17.3)} & \avgnum{\textbf{57.1}}{(+13.8)} \\
+\midrule
+\multicolumn{7}{l}{\textit{Teacher: Qwen3-4B}} \\
+CD              & \avgnum{58.7}{} & \avgnum{28.0}{} & \avgnum{73.5}{} & \avgnum{40.8}{} & \avgnum{90.1}{} & \avgnum{73.2}{} \\
+CD with gold    & \avgnum{\textbf{68.5}}{(+9.8)} & \avgnum{\textbf{42.7}}{(+14.7)} & \avgnum{81.1}{(+7.6)} & \avgnum{51.7}{(+10.9)} & \avgnum{90.4}{(+0.3)} & \avgnum{71.5}{(-1.7)} \\
+OPCD            & \avgnum{62.3}{} & \avgnum{33.2}{} & \avgnum{79.8}{} & \avgnum{53.2}{} & \avgnum{93.9}{} & \avgnum{82.5}{} \\
+OPCD with gold  & \avgnum{66.0}{(+3.7)} & \avgnum{42.0}{(+8.8)} & \avgnum{\textbf{83.3}}{(+3.5)} & \avgnum{\textbf{58.2}}{(+5.0)} & \avgnum{\textbf{96.7}}{(+2.8)} & \avgnum{\textbf{89.1}}{(+6.6)} \\
+\midrule
+\multicolumn{7}{l}{\textit{Teacher: Qwen3-8B}} \\
+CD              & \avgnum{65.5}{} & \avgnum{39.9}{} & \avgnum{87.8}{} & \avgnum{70.0}{} & \avgnum{90.9}{} & \avgnum{77.3}{} \\
+CD with gold    & \avgnum{68.0}{(+2.5)} & \avgnum{41.8}{(+1.9)} & \avgnum{87.6}{(-0.2)} & \avgnum{67.7}{(-2.3)} & \avgnum{95.1}{(+4.2)} & \avgnum{84.2}{(+6.9)} \\
+OPCD            & \avgnum{66.2}{} & \avgnum{44.0}{} & \avgnum{\textbf{91.1}}{} & \avgnum{\textbf{76.6}}{} & \avgnum{91.7}{} & \avgnum{79.4}{} \\
+OPCD with gold  & \avgnum{\textbf{69.5}}{(+3.3)} & \avgnum{\textbf{47.2}}{(+3.2)} & \avgnum{89.0}{(-2.1)} & \avgnum{73.6}{(-3.0)} & \avgnum{\textbf{96.3}}{(+4.6)} & \avgnum{\textbf{89.0}}{(+9.6)} \\
+\midrule
+\multicolumn{7}{l}{\textit{Teacher: Qwen3-14B}} \\
+CD              & \avgnum{65.5}{} & \avgnum{41.2}{} & \avgnum{89.9}{} & \avgnum{73.0}{} & \avgnum{90.6}{} & \avgnum{76.2}{} \\
+CD with gold    & \avgnum{\textbf{69.8}}{(+4.3)} & \avgnum{42.5}{(+1.3)} & \avgnum{89.2}{(-0.7)} & \avgnum{71.4}{(-1.6)} & \avgnum{94.1}{(+3.5)} & \avgnum{80.1}{(+3.9)} \\
+OPCD            & \avgnum{66.6}{} & \avgnum{43.8}{} & \avgnum{90.6}{} & \avgnum{74.9}{} & \avgnum{94.1}{} & \avgnum{85.5}{} \\
+OPCD with gold  & \avgnum{69.5}{(+2.9)} & \avgnum{\textbf{46.6}}{(+2.8)} & \avgnum{\textbf{91.0}}{(+0.4)} & \avgnum{\textbf{75.8}}{(+0.9)} & \avgnum{\textbf{96.0}}{(+2.4)} & \avgnum{\textbf{87.5}}{(+2.0)} \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Autoformalization results on ProverQA, ProofWriter and ProntoQA. We report accuracy@8 and pass$^4$. ProntoQA is scored under the closed-world assumption (not-provable $\Rightarrow$ False), using 16384-token rollouts for the re-evaluated (truncation-prone) cells; ProverQA and ProofWriter use open-world scoring at 8192 tokens. Gold-privileged rows show, in parentheses, the improvement over the corresponding non-gold run in each column.}
+\label{tab:autoformalization}
+\end{table}
