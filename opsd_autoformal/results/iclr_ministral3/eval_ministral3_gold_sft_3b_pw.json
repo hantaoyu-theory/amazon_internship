@@ -1,0 +1,33 @@
+{
+  "tag": "ministral3_gold_sft_3b_pw",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.7029166666666666,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.7033333333333334,
+    0.6933333333333334,
+    0.7066666666666667,
+    0.7066666666666667,
+    0.7233333333333334,
+    0.7233333333333334,
+    0.6566666666666666,
+    0.71
+  ],
+  "pass4": 0.3189047619047619,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.3466666666666667,
+  "committal_n": 1624,
+  "committal_acc": 0.6958128078817734,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.7029166666666666
+    }
+  }
+}

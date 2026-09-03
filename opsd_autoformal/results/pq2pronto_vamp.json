@@ -1,0 +1,212 @@
+{
+ "qwen3_1.7b_seeing_1.7b_base_sft": {
+  "vamp_acc": 40.7,
+  "vamp_pass4": 4.8,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_opd": {
+  "vamp_acc": 39.5,
+  "vamp_pass4": 5.3,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_gold_sft": {
+  "vamp_acc": 39.7,
+  "vamp_pass4": 4.9,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_gold_opd": {
+  "vamp_acc": 39.5,
+  "vamp_pass4": 5.6,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_syntax_sft": {
+  "vamp_acc": 35.5,
+  "vamp_pass4": 4.0,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_syntax_opd": {
+  "vamp_acc": 35.3,
+  "vamp_pass4": 2.5,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_xor_sft": {
+  "vamp_acc": 39.2,
+  "vamp_pass4": 4.7,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_xor_opd": {
+  "vamp_acc": 36.7,
+  "vamp_pass4": 3.6,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_fadrop_sft": {
+  "vamp_acc": 42.4,
+  "vamp_pass4": 5.4,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_fadrop_opd": {
+  "vamp_acc": 40.4,
+  "vamp_pass4": 5.6,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_fascope_sft": {
+  "vamp_acc": 32.5,
+  "vamp_pass4": 2.3,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_fascope_opd": {
+  "vamp_acc": 32.0,
+  "vamp_pass4": 2.7,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_coref_sft": {
+  "vamp_acc": 32.7,
+  "vamp_pass4": 2.2,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_coref_opd": {
+  "vamp_acc": 36.8,
+  "vamp_pass4": 4.3,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_sft": {
+  "vamp_acc": 50.0,
+  "vamp_pass4": 10.1,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_opd": {
+  "vamp_acc": 52.5,
+  "vamp_pass4": 13.8,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_gold_sft": {
+  "vamp_acc": 40.9,
+  "vamp_pass4": 4.6,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_gold_opd": {
+  "vamp_acc": 40.7,
+  "vamp_pass4": 7.0,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_syntax_sft": {
+  "vamp_acc": 50.8,
+  "vamp_pass4": 11.9,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_syntax_opd": {
+  "vamp_acc": 57.5,
+  "vamp_pass4": 17.0,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_xor_sft": {
+  "vamp_acc": 48.0,
+  "vamp_pass4": 9.9,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_xor_opd": {
+  "vamp_acc": 52.8,
+  "vamp_pass4": 14.7,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_fadrop_sft": {
+  "vamp_acc": 56.3,
+  "vamp_pass4": 17.0,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_fadrop_opd": {
+  "vamp_acc": 60.8,
+  "vamp_pass4": 22.6,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_fascope_sft": {
+  "vamp_acc": 51.7,
+  "vamp_pass4": 12.4,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_fascope_opd": {
+  "vamp_acc": 56.9,
+  "vamp_pass4": 17.2,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_coref_sft": {
+  "vamp_acc": 41.1,
+  "vamp_pass4": 3.4,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_4b_base_coref_opd": {
+  "vamp_acc": 55.4,
+  "vamp_pass4": 13.2,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_sft": {
+  "vamp_acc": 58.8,
+  "vamp_pass4": 16.6,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_opd": {
+  "vamp_acc": 64.4,
+  "vamp_pass4": 25.8,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_gold_sft": {
+  "vamp_acc": 50.4,
+  "vamp_pass4": 12.4,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_gold_opd": {
+  "vamp_acc": 50.5,
+  "vamp_pass4": 14.6,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_syntax_sft": {
+  "vamp_acc": 60.1,
+  "vamp_pass4": 20.7,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_syntax_opd": {
+  "vamp_acc": 63.8,
+  "vamp_pass4": 28.2,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_xor_sft": {
+  "vamp_acc": 57.6,
+  "vamp_pass4": 16.4,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_xor_opd": {
+  "vamp_acc": 61.7,
+  "vamp_pass4": 23.2,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_fadrop_sft": {
+  "vamp_acc": 61.1,
+  "vamp_pass4": 20.1,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_fadrop_opd": {
+  "vamp_acc": 60.9,
+  "vamp_pass4": 20.6,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_fascope_sft": {
+  "vamp_acc": 57.7,
+  "vamp_pass4": 17.8,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_fascope_opd": {
+  "vamp_acc": 61.6,
+  "vamp_pass4": 21.3,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_coref_sft": {
+  "vamp_acc": 46.7,
+  "vamp_pass4": 7.3,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_8b_base_coref_opd": {
+  "vamp_acc": 56.7,
+  "vamp_pass4": 15.0,
+  "n": 300
+ }
+}

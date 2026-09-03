@@ -1,0 +1,41 @@
+{
+  "tag": "phi3_base_fascope_sft_medium_s50",
+  "model": "microsoft/Phi-3-mini-128k-instruct",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_phi3/phi3_base_fascope_sft_medium/checkpoint-50",
+  "data": "data/proverqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.15666666666666668,
+  "executable_rate": 0.41375,
+  "per_sample_acc": [
+    0.15666666666666668,
+    0.15666666666666668,
+    0.17333333333333334,
+    0.15,
+    0.17,
+    0.16,
+    0.14666666666666667,
+    0.14
+  ],
+  "pass4": 0.005047619047619047,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.0,
+  "committal_n": 1504,
+  "committal_acc": 0.1023936170212766,
+  "by_difficulty": {
+    "hard": {
+      "n": 800,
+      "acc": 0.07875
+    },
+    "easy": {
+      "n": 800,
+      "acc": 0.2325
+    },
+    "medium": {
+      "n": 800,
+      "acc": 0.15875
+    }
+  }
+}

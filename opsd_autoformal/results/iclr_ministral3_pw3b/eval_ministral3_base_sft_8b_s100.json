@@ -1,0 +1,33 @@
+{
+  "tag": "ministral3_base_sft_8b_s100",
+  "model": "mistralai/Ministral-3-3B-Reasoning-2512",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_ministral3_pw3b/ministral3_base_sft_8b/checkpoint-100",
+  "data": "data/proofwriter_gold_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.60625,
+  "executable_rate": 0.8308333333333333,
+  "per_sample_acc": [
+    0.6033333333333334,
+    0.6033333333333334,
+    0.6233333333333333,
+    0.6,
+    0.6066666666666667,
+    0.6066666666666667,
+    0.6033333333333334,
+    0.6033333333333334
+  ],
+  "pass4": 0.2654761904761905,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.25333333333333335,
+  "committal_n": 1624,
+  "committal_acc": 0.541871921182266,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.60625
+    }
+  }
+}

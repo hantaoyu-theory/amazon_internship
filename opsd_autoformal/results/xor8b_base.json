@@ -1,0 +1,12 @@
+{
+ "8b base sft": {
+  "vamp_acc": 65.0,
+  "vamp_pass4": 38.9,
+  "n": 300
+ },
+ "8b base opd": {
+  "vamp_acc": 65.8,
+  "vamp_pass4": 43.1,
+  "n": 300
+ }
+}

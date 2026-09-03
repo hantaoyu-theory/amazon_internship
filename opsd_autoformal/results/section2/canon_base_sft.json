@@ -1,0 +1,165 @@
+{
+  "context": "base",
+  "traj": {
+    "50": {
+      "reason": {
+        "H_student": 0.3354,
+        "H_teacher": 0.3788,
+        "KL": 0.2418,
+        "tok": 398230
+      },
+      "fol": {
+        "H_student": 0.0317,
+        "H_teacher": 0.0353,
+        "KL": 0.1486,
+        "tok": 2778
+      },
+      "all": {
+        "H_student": 0.3333,
+        "H_teacher": 0.3764,
+        "KL": 0.2412,
+        "tok": 401008
+      }
+    },
+    "100": {
+      "reason": {
+        "H_student": 0.345,
+        "H_teacher": 0.3807,
+        "KL": 0.2356,
+        "tok": 371494
+      },
+      "fol": {
+        "H_student": 0.0154,
+        "H_teacher": 0.0197,
+        "KL": 0.18,
+        "tok": 1843
+      },
+      "all": {
+        "H_student": 0.3433,
+        "H_teacher": 0.3789,
+        "KL": 0.2353,
+        "tok": 373337
+      }
+    },
+    "150": {
+      "reason": {
+        "H_student": 0.3454,
+        "H_teacher": 0.3748,
+        "KL": 0.2255,
+        "tok": 365998
+      },
+      "fol": {
+        "H_student": 0.0143,
+        "H_teacher": 0.0137,
+        "KL": 0.1822,
+        "tok": 2035
+      },
+      "all": {
+        "H_student": 0.3435,
+        "H_teacher": 0.3728,
+        "KL": 0.2253,
+        "tok": 368033
+      }
+    },
+    "200": {
+      "reason": {
+        "H_student": 0.3647,
+        "H_teacher": 0.3927,
+        "KL": 0.2347,
+        "tok": 382476
+      },
+      "fol": {
+        "H_student": 0.0173,
+        "H_teacher": 0.0216,
+        "KL": 0.1658,
+        "tok": 2625
+      },
+      "all": {
+        "H_student": 0.3623,
+        "H_teacher": 0.3902,
+        "KL": 0.2342,
+        "tok": 385101
+      }
+    },
+    "250": {
+      "reason": {
+        "H_student": 0.3432,
+        "H_teacher": 0.3683,
+        "KL": 0.2239,
+        "tok": 411769
+      },
+      "fol": {
+        "H_student": 0.0726,
+        "H_teacher": 0.0721,
+        "KL": 0.1582,
+        "tok": 2299
+      },
+      "all": {
+        "H_student": 0.3417,
+        "H_teacher": 0.3666,
+        "KL": 0.2235,
+        "tok": 414068
+      }
+    },
+    "300": {
+      "reason": {
+        "H_student": 0.3651,
+        "H_teacher": 0.3862,
+        "KL": 0.2305,
+        "tok": 383647
+      },
+      "fol": {
+        "H_student": 0.0192,
+        "H_teacher": 0.0244,
+        "KL": 0.1391,
+        "tok": 2631
+      },
+      "all": {
+        "H_student": 0.3627,
+        "H_teacher": 0.3838,
+        "KL": 0.2299,
+        "tok": 386278
+      }
+    },
+    "350": {
+      "reason": {
+        "H_student": 0.3578,
+        "H_teacher": 0.3804,
+        "KL": 0.2284,
+        "tok": 406538
+      },
+      "fol": {
+        "H_student": 0.0438,
+        "H_teacher": 0.0457,
+        "KL": 0.2332,
+        "tok": 2832
+      },
+      "all": {
+        "H_student": 0.3556,
+        "H_teacher": 0.3781,
+        "KL": 0.2284,
+        "tok": 409370
+      }
+    },
+    "400": {
+      "reason": {
+        "H_student": 0.3602,
+        "H_teacher": 0.3825,
+        "KL": 0.2317,
+        "tok": 397361
+      },
+      "fol": {
+        "H_student": 0.1033,
+        "H_teacher": 0.1027,
+        "KL": 0.2396,
+        "tok": 2282
+      },
+      "all": {
+        "H_student": 0.3587,
+        "H_teacher": 0.3809,
+        "KL": 0.2318,
+        "tok": 399643
+      }
+    }
+  }
+}

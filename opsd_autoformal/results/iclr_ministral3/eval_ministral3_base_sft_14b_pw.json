@@ -1,0 +1,33 @@
+{
+  "tag": "ministral3_base_sft_14b_pw",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.8845833333333334,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.8933333333333333,
+    0.9,
+    0.8633333333333333,
+    0.8833333333333333,
+    0.8933333333333333,
+    0.8866666666666667,
+    0.87,
+    0.8866666666666667
+  ],
+  "pass4": 0.6955714285714286,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.69,
+  "committal_n": 1624,
+  "committal_acc": 0.875615763546798,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.8845833333333334
+    }
+  }
+}

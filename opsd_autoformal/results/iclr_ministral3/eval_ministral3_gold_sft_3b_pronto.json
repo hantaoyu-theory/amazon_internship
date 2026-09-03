@@ -1,0 +1,33 @@
+{
+  "tag": "ministral3_gold_sft_3b_pronto",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.6704166666666667,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.62,
+    0.6966666666666667,
+    0.6766666666666666,
+    0.6733333333333333,
+    0.6666666666666666,
+    0.6566666666666666,
+    0.6766666666666666,
+    0.6966666666666667
+  ],
+  "pass4": 0.22447619047619047,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.21666666666666667,
+  "committal_n": 2400,
+  "committal_acc": 0.6704166666666667,
+  "by_difficulty": {
+    "prontoqa": {
+      "n": 2400,
+      "acc": 0.6704166666666667
+    }
+  }
+}

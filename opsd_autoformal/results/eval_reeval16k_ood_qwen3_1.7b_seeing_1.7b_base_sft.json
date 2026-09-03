@@ -1,0 +1,33 @@
+{
+  "tag": "reeval16k_ood_qwen3_1.7b_seeing_1.7b_base_sft",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/reeval16k/ckpt/ood_qwen3_1.7b_seeing_1.7b_base_sft",
+  "data": "data/prontoqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 16384,
+  "answer_correct_mean": 0.40958333333333335,
+  "executable_rate": 0.8875,
+  "per_sample_acc": [
+    0.4266666666666667,
+    0.36666666666666664,
+    0.43333333333333335,
+    0.4066666666666667,
+    0.4066666666666667,
+    0.41333333333333333,
+    0.41333333333333333,
+    0.41
+  ],
+  "pass4": 0.05804761904761905,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.03666666666666667,
+  "committal_n": 2400,
+  "committal_acc": 0.40958333333333335,
+  "by_difficulty": {
+    "prontoqa": {
+      "n": 2400,
+      "acc": 0.40958333333333335
+    }
+  }
+}

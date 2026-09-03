@@ -1,0 +1,194 @@
+{
+ "PQ_1.7b_gold_sft": {
+  "n": 2400,
+  "z3": 63.2,
+  "vamp": 63.4,
+  "agree": 98.1,
+  "z3unk": 1478,
+  "fixed": 723
+ },
+ "PQ_1.7b_gold_ladder": {
+  "n": 2400,
+  "z3": 64.1,
+  "vamp": 63.9,
+  "agree": 98.4,
+  "z3unk": 1512,
+  "fixed": 754
+ },
+ "PQ_1.7b_gold_opd": {
+  "n": 2400,
+  "z3": 60.2,
+  "vamp": 60.2,
+  "agree": 99.0,
+  "z3unk": 1601,
+  "fixed": 767
+ },
+ "PQ_1.7b_base_sft": {
+  "n": 2400,
+  "z3": 53.0,
+  "vamp": 54.4,
+  "agree": 92.0,
+  "z3unk": 1629,
+  "fixed": 690
+ },
+ "PQ_1.7b_base_ladder": {
+  "n": 2400,
+  "z3": 51.5,
+  "vamp": 53.0,
+  "agree": 91.8,
+  "z3unk": 1625,
+  "fixed": 650
+ },
+ "PQ_1.7b_base_opd": {
+  "n": 2400,
+  "z3": 51.8,
+  "vamp": 53.0,
+  "agree": 91.2,
+  "z3unk": 1626,
+  "fixed": 650
+ },
+ "PQ_4b_gold_sft": {
+  "n": 2400,
+  "z3": 67.6,
+  "vamp": 67.8,
+  "agree": 98.0,
+  "z3unk": 1467,
+  "fixed": 766
+ },
+ "PQ_4b_gold_ladder": {
+  "n": 2400,
+  "z3": 72.1,
+  "vamp": 71.8,
+  "agree": 98.3,
+  "z3unk": 1408,
+  "fixed": 787
+ },
+ "PQ_4b_gold_opd": {
+  "n": 2400,
+  "z3": 65.8,
+  "vamp": 65.8,
+  "agree": 99.3,
+  "z3unk": 1512,
+  "fixed": 783
+ },
+ "PQ_4b_base_sft": {
+  "n": 2400,
+  "z3": 58.1,
+  "vamp": 58.4,
+  "agree": 95.5,
+  "z3unk": 1576,
+  "fixed": 694
+ },
+ "PQ_4b_base_ladder": {
+  "n": 2400,
+  "z3": 56.7,
+  "vamp": 56.5,
+  "agree": 96.6,
+  "z3unk": 1666,
+  "fixed": 717
+ },
+ "PQ_4b_base_opd": {
+  "n": 2400,
+  "z3": 62.2,
+  "vamp": 62.1,
+  "agree": 96.6,
+  "z3unk": 1530,
+  "fixed": 721
+ },
+ "PW_1.7b_gold_sft": {
+  "n": 2400,
+  "z3": 85.1,
+  "vamp": 85.6,
+  "agree": 98.5,
+  "z3unk": 895,
+  "fixed": 667
+ },
+ "PW_1.7b_gold_ladder": {
+  "n": 2400,
+  "z3": 83.2,
+  "vamp": 84.0,
+  "agree": 98.3,
+  "z3unk": 939,
+  "fixed": 686
+ },
+ "PW_1.7b_gold_opd": {
+  "n": 2400,
+  "z3": 84.3,
+  "vamp": 85.1,
+  "agree": 98.4,
+  "z3unk": 887,
+  "fixed": 667
+ },
+ "PW_1.7b_base_sft": {
+  "n": 2400,
+  "z3": 56.1,
+  "vamp": 56.3,
+  "agree": 91.4,
+  "z3unk": 1550,
+  "fixed": 623
+ },
+ "PW_1.7b_base_ladder": {
+  "n": 2400,
+  "z3": 56.0,
+  "vamp": 55.4,
+  "agree": 90.7,
+  "z3unk": 1554,
+  "fixed": 600
+ },
+ "PW_1.7b_base_opd": {
+  "n": 2400,
+  "z3": 55.2,
+  "vamp": 54.5,
+  "agree": 91.5,
+  "z3unk": 1589,
+  "fixed": 621
+ },
+ "PW_4b_gold_sft": {
+  "n": 2400,
+  "z3": 80.2,
+  "vamp": 81.0,
+  "agree": 98.1,
+  "z3unk": 995,
+  "fixed": 628
+ },
+ "PW_4b_gold_ladder": {
+  "n": 2400,
+  "z3": 83.8,
+  "vamp": 84.2,
+  "agree": 98.6,
+  "z3unk": 941,
+  "fixed": 646
+ },
+ "PW_4b_gold_opd": {
+  "n": 2400,
+  "z3": 82.9,
+  "vamp": 83.2,
+  "agree": 98.6,
+  "z3unk": 955,
+  "fixed": 634
+ },
+ "PW_4b_base_sft": {
+  "n": 2400,
+  "z3": 73.0,
+  "vamp": 73.2,
+  "agree": 97.3,
+  "z3unk": 1218,
+  "fixed": 684
+ },
+ "PW_4b_base_ladder": {
+  "n": 2400,
+  "z3": 65.2,
+  "vamp": 65.0,
+  "agree": 97.3,
+  "z3unk": 1359,
+  "fixed": 663
+ },
+ "PW_4b_base_opd": {
+  "n": 2400,
+  "z3": 79.4,
+  "vamp": 79.5,
+  "agree": 98.3,
+  "z3unk": 1112,
+  "fixed": 699
+ }
+}

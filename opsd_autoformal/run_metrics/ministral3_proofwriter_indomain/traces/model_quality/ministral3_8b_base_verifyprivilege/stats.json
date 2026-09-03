@@ -1,0 +1,10 @@
+{
+ "n": 1200,
+ "answer_correct_pct": 84.7,
+ "answer_correct": 1016,
+ "truncated_pct": 2.0,
+ "no_fol_block_pct": 1.8,
+ "max_new": 8192,
+ "prompt": "BARE",
+ "split": "train_1200"
+}

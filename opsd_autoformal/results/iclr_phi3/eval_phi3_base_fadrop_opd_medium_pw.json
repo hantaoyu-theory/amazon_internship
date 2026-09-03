@@ -1,0 +1,33 @@
+{
+  "tag": "phi3_base_fadrop_opd_medium_pw",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.265,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.26666666666666666,
+    0.24666666666666667,
+    0.23333333333333334,
+    0.29,
+    0.26666666666666666,
+    0.31,
+    0.25,
+    0.25666666666666665
+  ],
+  "pass4": 0.026571428571428572,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.016666666666666666,
+  "committal_n": 1624,
+  "committal_acc": 0.16194581280788178,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.265
+    }
+  }
+}

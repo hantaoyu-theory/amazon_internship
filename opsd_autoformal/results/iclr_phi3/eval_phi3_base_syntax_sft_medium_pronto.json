@@ -1,0 +1,33 @@
+{
+  "tag": "phi3_base_syntax_sft_medium_pronto",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.04416666666666667,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.043333333333333335,
+    0.03333333333333333,
+    0.03333333333333333,
+    0.043333333333333335,
+    0.04,
+    0.05333333333333334,
+    0.043333333333333335,
+    0.06333333333333334
+  ],
+  "pass4": 0.0,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.0,
+  "committal_n": 2400,
+  "committal_acc": 0.04416666666666667,
+  "by_difficulty": {
+    "prontoqa": {
+      "n": 2400,
+      "acc": 0.04416666666666667
+    }
+  }
+}

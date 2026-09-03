@@ -1,0 +1,33 @@
+{
+  "tag": "iclr_base_xor_opd_8b_folio",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr/iclr_base_xor_opd_8b/checkpoint-300",
+  "data": "data/folio_test.json",
+  "n_problems": 203,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.4445812807881773,
+  "executable_rate": 0.6834975369458128,
+  "per_sample_acc": [
+    0.42857142857142855,
+    0.458128078817734,
+    0.4236453201970443,
+    0.47783251231527096,
+    0.46798029556650245,
+    0.46798029556650245,
+    0.4039408866995074,
+    0.42857142857142855
+  ],
+  "pass4": 0.2474313863476425,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.2512315270935961,
+  "committal_n": 1072,
+  "committal_acc": 0.34421641791044777,
+  "by_difficulty": {
+    "folio": {
+      "n": 1624,
+      "acc": 0.4445812807881773
+    }
+  }
+}

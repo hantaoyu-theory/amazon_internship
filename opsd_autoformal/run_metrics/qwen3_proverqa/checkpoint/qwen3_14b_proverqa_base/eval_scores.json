@@ -1,0 +1,13 @@
+{
+  "acc_per_step": {
+    "0": 82.0
+  },
+  "committal_per_step": {},
+  "best_step": 0,
+  "acc_peak": 82.0,
+  "acc_vampire": 82.0,
+  "scorer": "base model no-adapter; fixed-z3 raw acc + vampire cross-check (greedy temp0, max-new 36864)",
+  "statted_at": "2026-07-27T14:49:39Z",
+  "vampire_acc": 82.0,
+  "vampire_note": "Vampire 4.9 on base test rollout (from trace/ folder)"
+}

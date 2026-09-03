@@ -1,0 +1,42 @@
+{
+ "q17base__s100": {
+  "vamp_acc": 53.8,
+  "vamp_pass4": 24.3,
+  "n": 300
+ },
+ "q17base__s150": {
+  "vamp_acc": 52.2,
+  "vamp_pass4": 22.5,
+  "n": 300
+ },
+ "q17base__s200": {
+  "vamp_acc": 52.2,
+  "vamp_pass4": 22.5,
+  "n": 300
+ },
+ "q17base__s250": {
+  "vamp_acc": 54.8,
+  "vamp_pass4": 24.7,
+  "n": 300
+ },
+ "q17base__s300": {
+  "vamp_acc": 52.8,
+  "vamp_pass4": 22.4,
+  "n": 300
+ },
+ "q17base__s350": {
+  "vamp_acc": 51.8,
+  "vamp_pass4": 23.1,
+  "n": 300
+ },
+ "q17base__s400": {
+  "vamp_acc": 52.4,
+  "vamp_pass4": 22.1,
+  "n": 300
+ },
+ "q17base__s50": {
+  "vamp_acc": 53.0,
+  "vamp_pass4": 24.9,
+  "n": 300
+ }
+}

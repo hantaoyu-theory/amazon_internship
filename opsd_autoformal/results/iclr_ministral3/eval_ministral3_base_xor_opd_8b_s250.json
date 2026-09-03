@@ -1,0 +1,41 @@
+{
+  "tag": "ministral3_base_xor_opd_8b_s250",
+  "model": "mistralai/Ministral-3-3B-Reasoning-2512",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_ministral3/ministral3_base_xor_opd_8b/checkpoint-250",
+  "data": "data/proverqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.4075,
+  "executable_rate": 0.7466666666666667,
+  "per_sample_acc": [
+    0.4066666666666667,
+    0.39666666666666667,
+    0.3933333333333333,
+    0.38666666666666666,
+    0.4066666666666667,
+    0.4266666666666667,
+    0.4533333333333333,
+    0.39
+  ],
+  "pass4": 0.12528571428571428,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.12666666666666668,
+  "committal_n": 1504,
+  "committal_acc": 0.24069148936170212,
+  "by_difficulty": {
+    "hard": {
+      "n": 800,
+      "acc": 0.255
+    },
+    "easy": {
+      "n": 800,
+      "acc": 0.5325
+    },
+    "medium": {
+      "n": 800,
+      "acc": 0.435
+    }
+  }
+}

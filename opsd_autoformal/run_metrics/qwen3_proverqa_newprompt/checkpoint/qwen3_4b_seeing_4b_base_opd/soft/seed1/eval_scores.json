@@ -1,0 +1,33 @@
+{
+ "acc_per_step": {
+  "50": 75.0,
+  "100": 72.0,
+  "150": 70.3,
+  "200": 72.0,
+  "250": 70.7,
+  "300": 72.7,
+  "350": 69.0,
+  "400": 70.0
+ },
+ "peak": 75.0,
+ "peak_step": 50,
+ "objective": "opd_on_policy",
+ "author_mode": "base",
+ "teacher": "frozen_<A>_base_opd",
+ "seed": 1,
+ "temperature": 0,
+ "n_test": 300,
+ "ood": {
+  "proofwriter": {
+   "overall": 82.3,
+   "committal": 79.3,
+   "n": 300
+  },
+  "folio": {
+   "overall": 55.2,
+   "committal": 47.8,
+   "n": 203
+  }
+ },
+ "ood_metric": "OOD overall/committal z3 acc (greedy temp0, peak in-domain ckpt); PW n=300(203 committal), FOLIO n=203(134 committal)"
+}

@@ -1,0 +1,6 @@
+{
+ "qwen3_1.7b_seeing_1.7b_base_xor_sft": "results/eval_pq2pronto_qwen3_1.7b_seeing_1.7b_base_xor_sft.jsonl",
+ "qwen3_1.7b_seeing_1.7b_base_sft": "results/eval_pq2pronto_qwen3_1.7b_seeing_1.7b_base_sft.jsonl",
+ "qwen3_1.7b_seeing_1.7b_base_xor_opd": "results/eval_pq2pronto_qwen3_1.7b_seeing_1.7b_base_xor_opd.jsonl",
+ "qwen3_1.7b_seeing_1.7b_base_opd": "results/eval_pq2pronto_qwen3_1.7b_seeing_1.7b_base_opd.jsonl"
+}

@@ -1,0 +1,52 @@
+{
+ "s100": {
+  "vamp_acc": 65.6,
+  "vamp_pass4": 44.2,
+  "n": 300
+ },
+ "s150": {
+  "vamp_acc": 67.9,
+  "vamp_pass4": 44.7,
+  "n": 300
+ },
+ "s200": {
+  "vamp_acc": 68.2,
+  "vamp_pass4": 45.6,
+  "n": 300
+ },
+ "s250": {
+  "vamp_acc": 69.7,
+  "vamp_pass4": 48.2,
+  "n": 300
+ },
+ "s300": {
+  "vamp_acc": 68.9,
+  "vamp_pass4": 48.6,
+  "n": 300
+ },
+ "s350": {
+  "vamp_acc": 69.5,
+  "vamp_pass4": 50.8,
+  "n": 300
+ },
+ "s400": {
+  "vamp_acc": 68.8,
+  "vamp_pass4": 49.6,
+  "n": 300
+ },
+ "s50": {
+  "vamp_acc": 68.1,
+  "vamp_pass4": 46.7,
+  "n": 300
+ },
+ "pw": {
+  "vamp_acc": 86.7,
+  "vamp_pass4": 65.7,
+  "n": 300
+ },
+ "pronto": {
+  "vamp_acc": 61.8,
+  "vamp_pass4": 17.2,
+  "n": 300
+ }
+}

@@ -1,0 +1,522 @@
+[
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_coref_sft",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base_coref",
+  "M": "sft",
+  "trunc": 5.8
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_fadrop_opd",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base_fadrop",
+  "M": "opd",
+  "trunc": 7.4
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_fadrop_sft",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base_fadrop",
+  "M": "sft",
+  "trunc": 6.1
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_fascope_opd",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base_fascope",
+  "M": "opd",
+  "trunc": 5.9
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_fascope_sft",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base_fascope",
+  "M": "sft",
+  "trunc": 5.9
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_opd",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base",
+  "M": "opd",
+  "trunc": 5.2
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_sft",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base",
+  "M": "sft",
+  "trunc": 5.5
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_syntax_opd",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base_syntax",
+  "M": "opd",
+  "trunc": 8.2
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_syntax_sft",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base_syntax",
+  "M": "sft",
+  "trunc": 8.1
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_xor_opd",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base_xor",
+  "M": "opd",
+  "trunc": 5.0
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_xor_sft",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "base_xor",
+  "M": "sft",
+  "trunc": 5.6
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_gold_opd",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "gold",
+  "M": "opd",
+  "trunc": 6.1
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_1.7b_gold_sft",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "1.7b",
+  "priv": "gold",
+  "M": "sft",
+  "trunc": 14.1
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_coref_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base_coref",
+  "M": "opd",
+  "trunc": 6.2
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_coref_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base_coref",
+  "M": "sft",
+  "trunc": 5.1
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_fadrop_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base_fadrop",
+  "M": "opd",
+  "trunc": 7.1
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_fadrop_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base_fadrop",
+  "M": "sft",
+  "trunc": 6.6
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_fascope_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base_fascope",
+  "M": "opd",
+  "trunc": 8.8
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_fascope_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base_fascope",
+  "M": "sft",
+  "trunc": 5.4
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base",
+  "M": "opd",
+  "trunc": 5.2
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base",
+  "M": "sft",
+  "trunc": 5.5
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_syntax_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base_syntax",
+  "M": "opd",
+  "trunc": 7.1
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_syntax_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base_syntax",
+  "M": "sft",
+  "trunc": 9.0
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_base_xor_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "base_xor",
+  "M": "sft",
+  "trunc": 6.0
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_gold_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "gold",
+  "M": "opd",
+  "trunc": 14.8
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_1.7b_gold_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "1.7b",
+  "priv": "gold",
+  "M": "sft",
+  "trunc": 17.8
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_coref_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base_coref",
+  "M": "opd",
+  "trunc": 7.4
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_coref_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base_coref",
+  "M": "sft",
+  "trunc": 13.1
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_fadrop_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base_fadrop",
+  "M": "opd",
+  "trunc": 5.0
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_fadrop_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base_fadrop",
+  "M": "sft",
+  "trunc": 5.9
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_fascope_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base_fascope",
+  "M": "opd",
+  "trunc": 8.5
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_fascope_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base_fascope",
+  "M": "sft",
+  "trunc": 7.9
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base",
+  "M": "opd",
+  "trunc": 7.5
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base",
+  "M": "sft",
+  "trunc": 9.1
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_syntax_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base_syntax",
+  "M": "opd",
+  "trunc": 7.2
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_syntax_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base_syntax",
+  "M": "sft",
+  "trunc": 8.6
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_xor_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base_xor",
+  "M": "opd",
+  "trunc": 8.5
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_base_xor_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "base_xor",
+  "M": "sft",
+  "trunc": 9.6
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_gold_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "gold",
+  "M": "opd",
+  "trunc": 19.1
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_4b_gold_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "4b",
+  "priv": "gold",
+  "M": "sft",
+  "trunc": 24.1
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_8b_base_coref_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "8b",
+  "priv": "base_coref",
+  "M": "opd",
+  "trunc": 7.5
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_8b_base_coref_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "8b",
+  "priv": "base_coref",
+  "M": "sft",
+  "trunc": 9.6
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_8b_base_fadrop_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "8b",
+  "priv": "base_fadrop",
+  "M": "opd",
+  "trunc": 6.5
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_8b_base_fascope_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "8b",
+  "priv": "base_fascope",
+  "M": "opd",
+  "trunc": 7.1
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_8b_base_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "8b",
+  "priv": "base",
+  "M": "sft",
+  "trunc": 5.0
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_8b_base_syntax_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "8b",
+  "priv": "base_syntax",
+  "M": "opd",
+  "trunc": 5.2
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_8b_gold_opd",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "8b",
+  "priv": "gold",
+  "M": "opd",
+  "trunc": 7.5
+ },
+ {
+  "reg": "qwen3_proverqa_newprompt",
+  "cell": "qwen3_1.7b_seeing_8b_gold_sft",
+  "target": "ProntoQA",
+  "kind": "ood",
+  "T": "8b",
+  "priv": "gold",
+  "M": "sft",
+  "trunc": 8.1
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_14b_base_sft",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "14b",
+  "priv": "base",
+  "M": "sft",
+  "trunc": null
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_14b_base_opd",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "14b",
+  "priv": "base",
+  "M": "opd",
+  "trunc": null
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_14b_gold_sft",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "14b",
+  "priv": "gold",
+  "M": "sft",
+  "trunc": null
+ },
+ {
+  "reg": "qwen3_prontoqa_indomain",
+  "cell": "qwen3_1.7b_seeing_14b_gold_opd",
+  "target": "ProntoQA",
+  "kind": "in",
+  "T": "14b",
+  "priv": "gold",
+  "M": "opd",
+  "trunc": null
+ }
+]

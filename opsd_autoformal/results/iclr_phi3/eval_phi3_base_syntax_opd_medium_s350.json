@@ -1,0 +1,41 @@
+{
+  "tag": "phi3_base_syntax_opd_medium_s350",
+  "model": "microsoft/Phi-3-mini-128k-instruct",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_phi3/phi3_base_syntax_opd_medium/checkpoint-350",
+  "data": "data/proverqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.18083333333333335,
+  "executable_rate": 0.40208333333333335,
+  "per_sample_acc": [
+    0.19,
+    0.19333333333333333,
+    0.17,
+    0.16333333333333333,
+    0.17333333333333334,
+    0.18333333333333332,
+    0.18666666666666668,
+    0.18666666666666668
+  ],
+  "pass4": 0.01338095238095238,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.01,
+  "committal_n": 1504,
+  "committal_acc": 0.12167553191489362,
+  "by_difficulty": {
+    "hard": {
+      "n": 800,
+      "acc": 0.09625
+    },
+    "easy": {
+      "n": 800,
+      "acc": 0.27875
+    },
+    "medium": {
+      "n": 800,
+      "acc": 0.1675
+    }
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "train_ds": "ProverQA",
+    "target": "ProofWriter",
+    "teacher": "4b",
+    "instr": "fadrop",
+    "mean_pass4": 53.19,
+    "se": 2.232,
+    "avg8": 79.88,
+    "out": "results/errorbars/green_PQ2PW_4b.json"
+  },
+  {
+    "train_ds": "ProofWriter",
+    "target": "ProverQA",
+    "teacher": "4b",
+    "instr": "coref",
+    "mean_pass4": 37.27,
+    "se": 2.402,
+    "avg8": 62.83,
+    "out": "results/errorbars/green_PW2PQ_4b.json"
+  },
+  {
+    "train_ds": "ProntoQA",
+    "target": "ProverQA",
+    "teacher": "4b",
+    "instr": "coref",
+    "mean_pass4": 28.86,
+    "se": 2.179,
+    "avg8": 55.62,
+    "out": "results/errorbars/green_PR2PQ_4b.json"
+  },
+  {
+    "train_ds": "ProofWriter",
+    "target": "ProverQA",
+    "teacher": "32b",
+    "instr": "fadrop",
+    "mean_pass4": 52.03,
+    "se": 2.524,
+    "avg8": 70.0,
+    "out": "results/errorbars/green_PW2PQ_olmo.json"
+  },
+  {
+    "train_ds": "ProverQA",
+    "target": "ProofWriter",
+    "teacher": "32b",
+    "instr": "coref",
+    "mean_pass4": 75.47,
+    "se": 2.014,
+    "avg8": 90.12,
+    "out": "results/errorbars/green_PQ2PW_olmo.json"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "tag": "iclr_pw_gold_ladder_14b_s400",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_pw/iclr_pw_gold_ladder_14b/checkpoint-400",
+  "data": "data/proofwriter_gold_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.8916666666666667,
+  "executable_rate": 0.965,
+  "per_sample_acc": [
+    0.88,
+    0.9133333333333333,
+    0.88,
+    0.89,
+    0.89,
+    0.9033333333333333,
+    0.8833333333333333,
+    0.8933333333333333
+  ],
+  "pass4": 0.7110952380952381,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.69,
+  "committal_n": 1624,
+  "committal_acc": 0.9082512315270936,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.8916666666666667
+    }
+  }
+}

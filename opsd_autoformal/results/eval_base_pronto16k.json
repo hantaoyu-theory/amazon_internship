@@ -1,0 +1,33 @@
+{
+  "tag": "base_pronto16k",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": null,
+  "data": "data/prontoqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 16384,
+  "answer_correct_mean": 0.40458333333333335,
+  "executable_rate": 0.8845833333333334,
+  "per_sample_acc": [
+    0.4266666666666667,
+    0.37666666666666665,
+    0.4066666666666667,
+    0.4266666666666667,
+    0.37333333333333335,
+    0.41333333333333333,
+    0.38666666666666666,
+    0.4266666666666667
+  ],
+  "pass4": 0.049761904761904764,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.07,
+  "committal_n": 2400,
+  "committal_acc": 0.40458333333333335,
+  "by_difficulty": {
+    "prontoqa": {
+      "n": 2400,
+      "acc": 0.40458333333333335
+    }
+  }
+}

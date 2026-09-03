@@ -1,0 +1,41 @@
+{
+  "tag": "olmo_base_coref_opd_32b_s150",
+  "model": "allenai/Olmo-3-7B-Think",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_olmo/olmo_base_coref_opd_32b/checkpoint-150",
+  "data": "data/proverqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 16384,
+  "answer_correct_mean": 0.69125,
+  "executable_rate": 0.9525,
+  "per_sample_acc": [
+    0.7,
+    0.6966666666666667,
+    0.6966666666666667,
+    0.6866666666666666,
+    0.7133333333333334,
+    0.6733333333333333,
+    0.7,
+    0.6633333333333333
+  ],
+  "pass4": 0.5207142857142857,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.52,
+  "committal_n": 1504,
+  "committal_acc": 0.5531914893617021,
+  "by_difficulty": {
+    "hard": {
+      "n": 800,
+      "acc": 0.4675
+    },
+    "easy": {
+      "n": 800,
+      "acc": 0.8125
+    },
+    "medium": {
+      "n": 800,
+      "acc": 0.79375
+    }
+  }
+}

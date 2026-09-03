@@ -1,0 +1,14 @@
+{
+  "acc_per_step": {
+    "0": 45.3
+  },
+  "committal_per_step": {
+    "0": 43.5
+  },
+  "best_step": 0,
+  "acc_peak": 45.3,
+  "scorer": "stored answer_correct (canonical z3)",
+  "statted_at": "2026-07-27T03:05:49Z",
+  "vampire_acc": 46.7,
+  "vampire_note": "Vampire 4.9, scored on the z3-best-step (s0) frozen rollout"
+}

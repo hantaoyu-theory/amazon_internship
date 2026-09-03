@@ -1,0 +1,23 @@
+#### pronto2pw (pair 6) scoring START 00:19:49 ####
+  qwen3_1.7b_seeing_1.7b_base_opd [{'proofwriter': 2400}]: avg8=55.3 pass4=26.2
+  qwen3_1.7b_seeing_1.7b_gold_opd [{'proofwriter': 2400}]: avg8=69.7 pass4=40.7
+  qwen3_1.7b_seeing_1.7b_base_syntax_opd [{'proofwriter': 2400}]: avg8=57.2 pass4=29.5
+  qwen3_1.7b_seeing_1.7b_base_xor_opd [{'proofwriter': 2400}]: avg8=56.5 pass4=29.2
+  qwen3_1.7b_seeing_1.7b_base_fadrop_opd [{'proofwriter': 2400}]: avg8=66.4 pass4=37.2
+  qwen3_1.7b_seeing_1.7b_base_fascope_opd [{'proofwriter': 2400}]: avg8=57.5 pass4=29.5
+  qwen3_1.7b_seeing_1.7b_base_coref_opd [{'proofwriter': 2400}]: avg8=57.0 pass4=28.1
+  qwen3_1.7b_seeing_4b_base_opd [{'proofwriter': 2400}]: avg8=62.1 pass4=33.4
+  qwen3_1.7b_seeing_4b_gold_opd [{'proofwriter': 2400}]: avg8=53.2 pass4=19.2
+  qwen3_1.7b_seeing_4b_base_syntax_opd [{'proofwriter': 2400}]: avg8=63.2 pass4=37.0
+  qwen3_1.7b_seeing_4b_base_xor_opd [{'proofwriter': 2400}]: avg8=59.8 pass4=30.3
+  qwen3_1.7b_seeing_4b_base_fadrop_opd [{'proofwriter': 2400}]: avg8=68.4 pass4=41.5
+  qwen3_1.7b_seeing_4b_base_fascope_opd [{'proofwriter': 2400}]: avg8=62.7 pass4=33.4
+  qwen3_1.7b_seeing_4b_base_coref_opd [{'proofwriter': 2400}]: avg8=56.5 pass4=24.9
+  qwen3_1.7b_seeing_8b_base_opd [{'proofwriter': 2400}]: avg8=64.2 pass4=35.3
+  qwen3_1.7b_seeing_8b_gold_opd [{'proofwriter': 2400}]: avg8=60.6 pass4=27.0
+  qwen3_1.7b_seeing_8b_base_syntax_opd [{'proofwriter': 2400}]: avg8=64.8 pass4=37.2
+  qwen3_1.7b_seeing_8b_base_xor_opd [{'proofwriter': 2400}]: avg8=62.7 pass4=32.3
+  qwen3_1.7b_seeing_8b_base_fadrop_opd [{'proofwriter': 2400}]: avg8=65.5 pass4=35.5
+  qwen3_1.7b_seeing_8b_base_fascope_opd [{'proofwriter': 2400}]: avg8=62.2 pass4=31.1
+  qwen3_1.7b_seeing_8b_base_coref_opd [{'proofwriter': 2400}]: avg8=61.3 pass4=29.3
+#### DONE 00:20:53 ####

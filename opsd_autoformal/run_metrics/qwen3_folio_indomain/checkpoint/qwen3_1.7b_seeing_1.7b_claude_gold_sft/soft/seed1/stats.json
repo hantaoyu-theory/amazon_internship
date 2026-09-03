@@ -1,0 +1,16 @@
+{
+  "cell": "qwen3_1.7b_seeing_1.7b_claude_gold_sft",
+  "dataset": "folio",
+  "in_domain": true,
+  "priv": "claude_gold",
+  "method": "sft",
+  "teacher": "1.7b",
+  "student": "1.7b",
+  "scorer": "vampire",
+  "peak_step": 350,
+  "metrics": {
+    "vampire_acc": 48.7,
+    "z3_acc": 0.4562807881773399,
+    "pass4": 0.2043631245601689
+  }
+}

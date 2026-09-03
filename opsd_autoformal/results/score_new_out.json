@@ -1,0 +1,87 @@
+{
+ "PW_1.7b_xor_sft": {
+  "vamp_acc": 57.5,
+  "vamp_pass4": 28.8,
+  "n": 300
+ },
+ "PW_1.7b_xor_opd": {
+  "vamp_acc": 59.0,
+  "vamp_pass4": 30.2,
+  "n": 300
+ },
+ "PW_4b_xor_sft": {
+  "vamp_acc": 73.6,
+  "vamp_pass4": 42.4,
+  "n": 300
+ },
+ "PW_4b_xor_opd": {
+  "vamp_acc": 79.8,
+  "vamp_pass4": 54.2,
+  "n": 300
+ },
+ "PW_8b_xor_sft": {
+  "vamp_acc": 88.8,
+  "vamp_pass4": 70.7,
+  "n": 300
+ },
+ "PW_8b_xor_opd": {
+  "vamp_acc": 90.2,
+  "vamp_pass4": 75.4,
+  "n": 300
+ },
+ "PT_4b_syntax_sft": {
+  "vamp_acc": 85.3,
+  "vamp_pass4": 57.2,
+  "n": 300
+ },
+ "PT_4b_syntax_opd": {
+  "vamp_acc": 90.3,
+  "vamp_pass4": 70.6,
+  "n": 300
+ },
+ "PT_4b_xor_sft": {
+  "vamp_acc": 81.1,
+  "vamp_pass4": 50.6,
+  "n": 300
+ },
+ "PT_4b_xor_opd": {
+  "vamp_acc": 87.4,
+  "vamp_pass4": 63.4,
+  "n": 300
+ },
+ "PT_4b_fascope_sft": {
+  "vamp_acc": 78.6,
+  "vamp_pass4": 44.3,
+  "n": 300
+ },
+ "PW_1.7b_base_sft": {
+  "vamp_acc": 56.5,
+  "vamp_pass4": 28.2,
+  "n": 300
+ },
+ "PW_1.7b_base_opd": {
+  "vamp_acc": 54.7,
+  "vamp_pass4": 25.9,
+  "n": 300
+ },
+ "PW_4b_base_sft": {
+  "vamp_acc": 73.5,
+  "vamp_pass4": 40.7,
+  "n": 300
+ },
+ "PW_4b_base_opd": {
+  "vamp_acc": 79.8,
+  "vamp_pass4": 53.2,
+  "n": 300
+ },
+ "PW_8b_base_sft": {
+  "vamp_acc": 85.8,
+  "vamp_pass4": 65.0,
+  "n": 300
+ },
+ "PW_8b_base_opd": {
+  "vamp_acc": 90.0,
+  "vamp_pass4": 73.6,
+  "n": 300
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "tag": "iclr_gold_opd_8b_s50",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr/iclr_gold_opd_8b/checkpoint-50",
+  "data": "data/proverqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.55375,
+  "executable_rate": 0.87125,
+  "per_sample_acc": [
+    0.57,
+    0.55,
+    0.55,
+    0.5266666666666666,
+    0.5566666666666666,
+    0.56,
+    0.54,
+    0.5766666666666667
+  ],
+  "pass4": 0.2715714285714286,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.26,
+  "committal_n": 1504,
+  "committal_acc": 0.4348404255319149,
+  "by_difficulty": {
+    "hard": {
+      "n": 800,
+      "acc": 0.3975
+    },
+    "easy": {
+      "n": 800,
+      "acc": 0.605
+    },
+    "medium": {
+      "n": 800,
+      "acc": 0.65875
+    }
+  }
+}

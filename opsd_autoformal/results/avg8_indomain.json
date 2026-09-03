@@ -1,0 +1,32 @@
+{
+ "PQ_CDgold": {
+  "vamp_acc": 68.5,
+  "vamp_pass4": 42.7,
+  "n": 300
+ },
+ "PQ_OPgold": {
+  "vamp_acc": 66.0,
+  "vamp_pass4": 42.0,
+  "n": 300
+ },
+ "PQ_OPcoref": {
+  "vamp_acc": 67.4,
+  "vamp_pass4": 46.3,
+  "n": 300
+ },
+ "PW_CDgold": {
+  "vamp_acc": 87.6,
+  "vamp_pass4": 67.7,
+  "n": 300
+ },
+ "PW_OPgold": {
+  "vamp_acc": 89.0,
+  "vamp_pass4": 73.6,
+  "n": 300
+ },
+ "PW_OPfadrop": {
+  "vamp_acc": 91.8,
+  "vamp_pass4": 79.4,
+  "n": 300
+ }
+}

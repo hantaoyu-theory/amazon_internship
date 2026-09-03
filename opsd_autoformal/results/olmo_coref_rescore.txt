@@ -1,0 +1,35 @@
+### OLMo CD re-score START 19:36:44  (W=96) ###
+== ProntoQA OOD (CWA: Unknown/None=>False) ==
+  pronto  base : CWA avg@8=77.6 pass4=53.9 (n_problems=300, n_rollouts=2400)
+  pronto  base_coref : CWA avg@8=78.2 pass4=53.4 (n_problems=300, n_rollouts=2400)
+  pronto  gold : CWA avg@8=69.0 pass4=46.9 (n_problems=300, n_rollouts=2400)
+== ProofWriter OOD (open-world) ==
+  pw      base : avg8=88.5 pass4=70.5
+  pw      base_coref : avg8=86.7 pass4=65.7
+  pw      gold : avg8=85.2 pass4=63.7
+== in-domain ProverQA (open-world), per step ==
+  indom   base s100 : avg8=66.2 pass4=42.3
+  indom   base s150 : avg8=66.5 pass4=42.2
+  indom   base s200 : avg8=68.5 pass4=45.1
+  indom   base s250 : avg8=68.3 pass4=47.2
+  indom   base s300 : avg8=66.3 pass4=45.2
+  indom   base s350 : avg8=68.2 pass4=45.0
+  indom   base s400 : avg8=68.3 pass4=45.3
+  indom   base s50 : avg8=66.8 pass4=43.5
+  indom   base_coref s100 : avg8=65.6 pass4=41.5
+  indom   base_coref s150 : avg8=67.9 pass4=42.5
+  indom   base_coref s200 : avg8=68.2 pass4=43.5
+  indom   base_coref s250 : avg8=69.7 pass4=46.1
+  indom   base_coref s300 : avg8=68.9 pass4=45.9
+  indom   base_coref s350 : avg8=69.5 pass4=48.3
+  indom   base_coref s400 : avg8=68.8 pass4=46.1
+  indom   base_coref s50 : avg8=68.1 pass4=44.3
+  indom   gold s100 : avg8=63.2 pass4=37.2
+  indom   gold s150 : avg8=66.5 pass4=41.6
+  indom   gold s200 : avg8=66.9 pass4=41.9
+  indom   gold s250 : avg8=68.0 pass4=42.4
+  indom   gold s300 : avg8=68.2 pass4=41.9
+  indom   gold s350 : avg8=69.0 pass4=42.9
+  indom   gold s400 : avg8=69.7 pass4=46.7
+  indom   gold s50 : avg8=65.4 pass4=41.4
+### DONE 19:37:28 ###

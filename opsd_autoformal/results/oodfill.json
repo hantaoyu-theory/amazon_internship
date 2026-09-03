@@ -1,0 +1,17 @@
+{
+ "A8_coref_opd": {
+  "vamp_acc": 74.8,
+  "vamp_pass4": 49.7,
+  "n": 300
+ },
+ "B4_coref_opd": {
+  "vamp_acc": 62.8,
+  "vamp_pass4": 37.3,
+  "n": 300
+ },
+ "A8_coref_sft": {
+  "vamp_acc": 72.0,
+  "vamp_pass4": 46.6,
+  "n": 300
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "tag": "iclr_base_complete_derive_sft_8b_s400",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_pronto_think/iclr_base_complete_derive_sft_8b/checkpoint-400",
+  "data": "data/prontoqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.82875,
+  "executable_rate": 0.9666666666666667,
+  "per_sample_acc": [
+    0.8166666666666667,
+    0.82,
+    0.8366666666666667,
+    0.8666666666666667,
+    0.7966666666666666,
+    0.81,
+    0.86,
+    0.8233333333333334
+  ],
+  "pass4": 0.5615714285714286,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.5766666666666667,
+  "committal_n": 2400,
+  "committal_acc": 0.82875,
+  "by_difficulty": {
+    "prontoqa": {
+      "n": 2400,
+      "acc": 0.82875
+    }
+  }
+}

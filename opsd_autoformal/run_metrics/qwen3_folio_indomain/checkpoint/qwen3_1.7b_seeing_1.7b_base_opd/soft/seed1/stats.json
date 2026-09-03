@@ -1,0 +1,16 @@
+{
+  "cell": "qwen3_1.7b_seeing_1.7b_base_opd",
+  "dataset": "folio",
+  "in_domain": true,
+  "priv": "base",
+  "method": "opd",
+  "teacher": "1.7b",
+  "student": "1.7b",
+  "scorer": "vampire",
+  "peak_step": 150,
+  "metrics": {
+    "vampire_acc": 40.5,
+    "z3_acc": 0.39285714285714285,
+    "pass4": 0.17178043631245601
+  }
+}

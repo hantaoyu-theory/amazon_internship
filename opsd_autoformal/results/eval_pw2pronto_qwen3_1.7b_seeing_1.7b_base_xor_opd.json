@@ -1,0 +1,33 @@
+{
+  "tag": "pw2pronto_qwen3_1.7b_seeing_1.7b_base_xor_opd",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/pw2pronto/qwen3_1.7b_seeing_1.7b_base_xor_opd",
+  "data": "data/prontoqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.39125,
+  "executable_rate": 0.8541666666666666,
+  "per_sample_acc": [
+    0.4,
+    0.38,
+    0.36333333333333334,
+    0.4033333333333333,
+    0.42333333333333334,
+    0.4033333333333333,
+    0.36,
+    0.39666666666666667
+  ],
+  "pass4": 0.04557142857142857,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.06,
+  "committal_n": 2400,
+  "committal_acc": 0.39125,
+  "by_difficulty": {
+    "prontoqa": {
+      "n": 2400,
+      "acc": 0.39125
+    }
+  }
+}

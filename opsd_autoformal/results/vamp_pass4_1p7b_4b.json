@@ -1,0 +1,122 @@
+{
+ "PQ_1.7b_gold_sft": {
+  "vamp_acc": 63.4,
+  "vamp_pass4": 39.1,
+  "n": 300
+ },
+ "PQ_1.7b_gold_ladder": {
+  "vamp_acc": 63.9,
+  "vamp_pass4": 39.0,
+  "n": 300
+ },
+ "PQ_1.7b_gold_opd": {
+  "vamp_acc": 60.2,
+  "vamp_pass4": 38.2,
+  "n": 300
+ },
+ "PQ_1.7b_base_sft": {
+  "vamp_acc": 54.4,
+  "vamp_pass4": 24.2,
+  "n": 300
+ },
+ "PQ_1.7b_base_ladder": {
+  "vamp_acc": 53.0,
+  "vamp_pass4": 22.2,
+  "n": 300
+ },
+ "PQ_1.7b_base_opd": {
+  "vamp_acc": 53.1,
+  "vamp_pass4": 21.9,
+  "n": 300
+ },
+ "PQ_4b_gold_sft": {
+  "vamp_acc": 67.8,
+  "vamp_pass4": 41.7,
+  "n": 300
+ },
+ "PQ_4b_gold_ladder": {
+  "vamp_acc": 71.8,
+  "vamp_pass4": 46.4,
+  "n": 300
+ },
+ "PQ_4b_gold_opd": {
+  "vamp_acc": 65.8,
+  "vamp_pass4": 41.7,
+  "n": 300
+ },
+ "PQ_4b_base_sft": {
+  "vamp_acc": 58.4,
+  "vamp_pass4": 27.9,
+  "n": 300
+ },
+ "PQ_4b_base_ladder": {
+  "vamp_acc": 56.6,
+  "vamp_pass4": 26.2,
+  "n": 300
+ },
+ "PQ_4b_base_opd": {
+  "vamp_acc": 62.2,
+  "vamp_pass4": 32.7,
+  "n": 300
+ },
+ "PW_1.7b_gold_sft": {
+  "vamp_acc": 85.6,
+  "vamp_pass4": 64.7,
+  "n": 300
+ },
+ "PW_1.7b_gold_ladder": {
+  "vamp_acc": 84.1,
+  "vamp_pass4": 61.6,
+  "n": 300
+ },
+ "PW_1.7b_gold_opd": {
+  "vamp_acc": 85.2,
+  "vamp_pass4": 64.7,
+  "n": 300
+ },
+ "PW_1.7b_base_sft": {
+  "vamp_acc": 56.3,
+  "vamp_pass4": 27.9,
+  "n": 300
+ },
+ "PW_1.7b_base_ladder": {
+  "vamp_acc": 55.4,
+  "vamp_pass4": 26.1,
+  "n": 300
+ },
+ "PW_1.7b_base_opd": {
+  "vamp_acc": 54.6,
+  "vamp_pass4": 25.6,
+  "n": 300
+ },
+ "PW_4b_gold_sft": {
+  "vamp_acc": 81.1,
+  "vamp_pass4": 51.7,
+  "n": 300
+ },
+ "PW_4b_gold_ladder": {
+  "vamp_acc": 84.2,
+  "vamp_pass4": 60.9,
+  "n": 300
+ },
+ "PW_4b_gold_opd": {
+  "vamp_acc": 83.3,
+  "vamp_pass4": 58.2,
+  "n": 300
+ },
+ "PW_4b_base_sft": {
+  "vamp_acc": 73.2,
+  "vamp_pass4": 40.1,
+  "n": 300
+ },
+ "PW_4b_base_ladder": {
+  "vamp_acc": 65.0,
+  "vamp_pass4": 31.4,
+  "n": 300
+ },
+ "PW_4b_base_opd": {
+  "vamp_acc": 79.5,
+  "vamp_pass4": 52.4,
+  "n": 300
+ }
+}

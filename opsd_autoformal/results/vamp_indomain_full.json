@@ -1,0 +1,89 @@
+{
+ "ProverQA": {
+  "1.7b": {
+   "base": 22.36,
+   "base_coref": 28.13,
+   "base_fadrop": 24.5,
+   "base_fascope": 25.38,
+   "base_syntax": 24.12,
+   "base_xor": 25.43,
+   "gold": 38.75
+  },
+  "4b": {
+   "base": 32.76,
+   "gold": 41.8,
+   "base_coref": 46.23,
+   "base_fadrop": 33.84,
+   "base_fascope": 38.51,
+   "base_syntax": 42.38,
+   "base_xor": 39.03
+  },
+  "8b": {
+   "base": 43.66,
+   "gold": 47.02,
+   "base_coref": 46.92,
+   "base_fadrop": 40.89,
+   "base_fascope": 44.08,
+   "base_syntax": 46.82,
+   "base_xor": 47.71
+  }
+ },
+ "ProofWriter": {
+  "1.7b": {
+   "base": 25.95,
+   "base_coref": 27.1,
+   "base_fadrop": 40.79,
+   "base_fascope": 28.17,
+   "base_syntax": 32.61,
+   "base_xor": 30.2,
+   "gold": 64.73
+  },
+  "4b": {
+   "base": 52.83,
+   "gold": 57.86,
+   "base_fadrop": 69.96,
+   "base_coref": 53.91,
+   "base_fascope": 54.06,
+   "base_syntax": 59.04,
+   "base_xor": 54.45
+  },
+  "8b": {
+   "base": 76.15,
+   "gold": 73.3,
+   "base_fadrop": 78.63,
+   "base_coref": 71.7,
+   "base_fascope": 75.65,
+   "base_syntax": 78.3,
+   "base_xor": 78.25
+  }
+ },
+ "ProntoQA": {
+  "1.7b": {
+   "base": 43.25,
+   "base_fadrop": 44.97,
+   "base_fascope": 42.23,
+   "base_syntax": 42.7,
+   "base_xor": 43.77,
+   "gold": 57.07,
+   "base_coref": null
+  },
+  "4b": {
+   "base": 82.05,
+   "gold": 88.53,
+   "base_syntax": 83.08,
+   "base_coref": 66.62,
+   "base_fadrop": 81.35,
+   "base_fascope": 79.51,
+   "base_xor": 82.0
+  },
+  "8b": {
+   "base": 79.39,
+   "gold": 88.96,
+   "base_syntax": 79.7,
+   "base_coref": 75.28,
+   "base_fadrop": 77.78,
+   "base_fascope": 75.83,
+   "base_xor": 77.95
+  }
+ }
+}

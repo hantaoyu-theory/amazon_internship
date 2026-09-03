@@ -1,0 +1,33 @@
+{
+  "tag": "iclr_folio_base_sft_8b_s50",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_folio/iclr_folio_base_sft_8b/checkpoint-50",
+  "data": "data/folio_test.json",
+  "n_problems": 203,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.3996305418719212,
+  "executable_rate": 0.6348522167487685,
+  "per_sample_acc": [
+    0.39408866995073893,
+    0.3793103448275862,
+    0.39408866995073893,
+    0.43349753694581283,
+    0.4088669950738916,
+    0.4039408866995074,
+    0.3793103448275862,
+    0.4039408866995074
+  ],
+  "pass4": 0.19950738916256158,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.20689655172413793,
+  "committal_n": 1072,
+  "committal_acc": 0.3041044776119403,
+  "by_difficulty": {
+    "folio": {
+      "n": 1624,
+      "acc": 0.3996305418719212
+    }
+  }
+}

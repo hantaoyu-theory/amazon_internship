@@ -1,0 +1,167 @@
+{
+ "PQ|1.7b|base|sft": {
+  "vamp_acc": 54.4,
+  "vamp_pass4": 24.2,
+  "n": 300
+ },
+ "PQ|1.7b|base|opd": {
+  "vamp_acc": 53.1,
+  "vamp_pass4": 21.9,
+  "n": 300
+ },
+ "PQ|1.7b|gold|sft": {
+  "vamp_acc": 63.4,
+  "vamp_pass4": 39.1,
+  "n": 300
+ },
+ "PQ|1.7b|gold|opd": {
+  "vamp_acc": 60.2,
+  "vamp_pass4": 38.2,
+  "n": 300
+ },
+ "PQ|4b|base|sft": {
+  "vamp_acc": 58.3,
+  "vamp_pass4": 27.9,
+  "n": 300
+ },
+ "PQ|4b|base|opd": {
+  "vamp_acc": 62.1,
+  "vamp_pass4": 32.5,
+  "n": 300
+ },
+ "PQ|4b|gold|sft": {
+  "vamp_acc": 67.8,
+  "vamp_pass4": 41.7,
+  "n": 300
+ },
+ "PQ|4b|gold|opd": {
+  "vamp_acc": 65.8,
+  "vamp_pass4": 41.7,
+  "n": 300
+ },
+ "PQ|8b|base|sft": {
+  "vamp_acc": 65.0,
+  "vamp_pass4": 39.1,
+  "n": 300
+ },
+ "PQ|8b|base|opd": {
+  "vamp_acc": 65.7,
+  "vamp_pass4": 43.1,
+  "n": 300
+ },
+ "PQ|8b|gold|sft": {
+  "vamp_acc": 67.4,
+  "vamp_pass4": 40.6,
+  "n": 300
+ },
+ "PQ|8b|gold|opd": {
+  "vamp_acc": 69.5,
+  "vamp_pass4": 47.0,
+  "n": 300
+ },
+ "PQ|14b|base|sft": {
+  "vamp_acc": 65.2,
+  "vamp_pass4": 40.8,
+  "n": 300
+ },
+ "PQ|14b|base|opd": {
+  "vamp_acc": 66.5,
+  "vamp_pass4": 43.7,
+  "n": 300
+ },
+ "PQ|14b|gold|sft": {
+  "vamp_acc": 69.2,
+  "vamp_pass4": 41.4,
+  "n": 300
+ },
+ "PQ|14b|gold|opd": {
+  "vamp_acc": 69.3,
+  "vamp_pass4": 46.1,
+  "n": 300
+ },
+ "PW|1.7b|base|sft": {
+  "vamp_acc": 56.3,
+  "vamp_pass4": 27.9,
+  "n": 300
+ },
+ "PW|1.7b|base|opd": {
+  "vamp_acc": 54.6,
+  "vamp_pass4": 25.6,
+  "n": 300
+ },
+ "PW|1.7b|gold|sft": {
+  "vamp_acc": 85.5,
+  "vamp_pass4": 64.7,
+  "n": 300
+ },
+ "PW|1.7b|gold|opd": {
+  "vamp_acc": 85.1,
+  "vamp_pass4": 64.6,
+  "n": 300
+ },
+ "PW|4b|base|sft": {
+  "vamp_acc": 73.2,
+  "vamp_pass4": 40.1,
+  "n": 300
+ },
+ "PW|4b|base|opd": {
+  "vamp_acc": 79.5,
+  "vamp_pass4": 52.4,
+  "n": 300
+ },
+ "PW|4b|gold|sft": {
+  "vamp_acc": 81.1,
+  "vamp_pass4": 51.7,
+  "n": 300
+ },
+ "PW|4b|gold|opd": {
+  "vamp_acc": 83.2,
+  "vamp_pass4": 58.1,
+  "n": 300
+ },
+ "PW|8b|base|sft": {
+  "vamp_acc": 87.5,
+  "vamp_pass4": 69.2,
+  "n": 300
+ },
+ "PW|8b|base|opd": {
+  "vamp_acc": 91.1,
+  "vamp_pass4": 76.4,
+  "n": 300
+ },
+ "PW|8b|gold|sft": {
+  "vamp_acc": 87.5,
+  "vamp_pass4": 67.3,
+  "n": 300
+ },
+ "PW|8b|gold|opd": {
+  "vamp_acc": 89.0,
+  "vamp_pass4": 73.5,
+  "n": 300
+ },
+ "PW|14b|base|sft": {
+  "vamp_acc": 89.8,
+  "vamp_pass4": 72.6,
+  "n": 300
+ },
+ "PW|14b|base|opd": {
+  "vamp_acc": 90.6,
+  "vamp_pass4": 74.9,
+  "n": 300
+ },
+ "PW|14b|gold|sft": {
+  "vamp_acc": 89.1,
+  "vamp_pass4": 71.0,
+  "n": 300
+ },
+ "PW|14b|gold|opd": {
+  "vamp_acc": 91.0,
+  "vamp_pass4": 75.7,
+  "n": 300
+ },
+ "PQ|base|-|-": {
+  "vamp_acc": 53.1,
+  "vamp_pass4": 22.0,
+  "n": 300
+ }
+}

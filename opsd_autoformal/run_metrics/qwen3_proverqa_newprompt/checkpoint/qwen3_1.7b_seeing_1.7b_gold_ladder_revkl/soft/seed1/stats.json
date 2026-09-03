@@ -1,0 +1,63 @@
+{
+  "cell": "qwen3_1.7b_seeing_1.7b_gold_ladder_revkl",
+  "privilege": "gold",
+  "teacher": "1.7b",
+  "student": "1.7b",
+  "method": "ladder",
+  "method_desc": "DPS: distill on the student's re-derivation tokens (off-policy-static)",
+  "objective": "reverse KL (beta=1.0) = KL(student||teacher)",
+  "kl_direction": "reverse",
+  "beta": 1.0,
+  "policy": "off",
+  "peak_step": 400,
+  "n_checkpoints": 8,
+  "z3_per_step": {
+    "50": 32.8,
+    "100": 56.1,
+    "150": 64.7,
+    "200": 64.4,
+    "250": 65.4,
+    "300": 66.2,
+    "350": 66.8,
+    "400": 67.8
+  },
+  "metrics": {
+    "z3_acc": 67.8,
+    "z3_per_sample": [
+      66.3,
+      67.7,
+      65.7,
+      67.7,
+      65.0,
+      70.3,
+      70.0,
+      69.7
+    ],
+    "pass4": 45.1,
+    "pass4_first4": 42.7,
+    "executable": 91.3,
+    "committal_acc": 60.0
+  },
+  "baseline_forward_kl": {
+    "z3_acc": 64.1,
+    "peak_step": 400,
+    "cell": "qwen3_1.7b_seeing_1.7b_gold_ladder"
+  },
+  "recipe": {
+    "steps": 400,
+    "save_steps": 50,
+    "lr": "5e-6",
+    "lora_r": 64,
+    "lora_alpha": 128,
+    "lora_targets": "all-linear",
+    "jsd_clip": "OFF",
+    "max_completion": 8192,
+    "train_rows": 1200,
+    "gold_filter": "off",
+    "eval_samples": 8,
+    "temperature": 0.7,
+    "prompt": "BARE (BARE_STMT=1)",
+    "trace": "registry canonical DPS re-derivation (reused from fwd baseline)"
+  },
+  "note": "ONLY change vs forward-KL gold_ladder baseline is --beta 0.0 -> 1.0. Same DPS trace, data, seed, protocol."
+}

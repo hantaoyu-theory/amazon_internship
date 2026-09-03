@@ -1,0 +1,71 @@
+{
+  "4b_table_2seed": {
+    "hard_sft": {
+      "4b": 85.7,
+      "8b": 84.7,
+      "14b": 83.7,
+      "32b": 82.7
+    },
+    "hard_ladder": {
+      "4b": 85.3,
+      "8b": 85.7,
+      "14b": 87.0,
+      "32b": 85.0
+    },
+    "soft_sft": {
+      "4b": [
+        86.3,
+        83.3
+      ],
+      "8b": [
+        87.0,
+        86.0
+      ],
+      "14b": [
+        86.0,
+        87.3
+      ],
+      "32b": [
+        83.0,
+        81.7
+      ]
+    },
+    "soft_ladder": {
+      "4b": [
+        84.0,
+        85.0
+      ],
+      "8b": [
+        85.3,
+        85.0
+      ],
+      "14b": [
+        86.7,
+        86.7
+      ],
+      "32b": [
+        84.3,
+        82.0
+      ]
+    },
+    "opsd": {
+      "4b": 84.7,
+      "8b": 84.0,
+      "14b": 84.7,
+      "32b": null
+    }
+  },
+  "snll_gap_direct_minus_ladder": {
+    "1.7b_student": {
+      "4b": 0.13,
+      "8b": 0.2,
+      "14b": 0.27,
+      "32b": 0.41
+    },
+    "4b_student": {
+      "4b": -0.017,
+      "8b": 0.044
+    }
+  },
+  "finding": "ladder benefit \u221d direct-trace off-support-ness \u221d student-author capacity gap. 1.7B: large gap -> ladder +14 (soft, author4b). 4B: gap~0 -> all methods ~85, ladder benefit vanishes. The 4B null is the mechanism control."
+}

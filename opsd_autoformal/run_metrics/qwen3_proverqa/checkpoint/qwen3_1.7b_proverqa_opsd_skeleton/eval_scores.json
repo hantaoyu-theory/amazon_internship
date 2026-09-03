@@ -1,0 +1,38 @@
+{
+  "acc_per_step": {
+    "300": 47.3,
+    "50": 34.7,
+    "150": 44.3,
+    "350": 45.0,
+    "100": 46.0,
+    "250": 47.0,
+    "200": 46.7,
+    "400": 48.3
+  },
+  "committal_per_step": {
+    "50": 27.2,
+    "150": 43.5,
+    "400": 45.7,
+    "100": 48.9,
+    "200": 47.8,
+    "250": 56.5,
+    "350": 46.7,
+    "300": 51.1
+  },
+  "best_step": 400,
+  "acc_peak": 48.3,
+  "scorer": "stored answer_correct (canonical z3) + per-step Vampire 4.9",
+  "recovered": "from S3 rollouts post-dup-corruption",
+  "vampire_acc": 50.3,
+  "vampire_note": "Vampire 4.9 per-checkpoint; vampire_acc=value at z3-best-step",
+  "vampire_per_step": {
+    "50": 35.3,
+    "150": 44.7,
+    "100": 47.7,
+    "250": 49.3,
+    "400": 50.3,
+    "200": 48.0,
+    "300": 49.0,
+    "350": 46.7
+  }
+}

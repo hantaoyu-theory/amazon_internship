@@ -1,0 +1,33 @@
+{
+  "tag": "phi3_gold_sft_mini_pw",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.3441666666666667,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.33,
+    0.30666666666666664,
+    0.3466666666666667,
+    0.36333333333333334,
+    0.3466666666666667,
+    0.33,
+    0.38333333333333336,
+    0.3466666666666667
+  ],
+  "pass4": 0.12071428571428572,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.10666666666666667,
+  "committal_n": 1624,
+  "committal_acc": 0.14039408866995073,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.3441666666666667
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "cell": "qwen3_1.7b_seeing_1.7b_vocab_sft",
+  "dataset": "folio",
+  "in_domain": true,
+  "priv": "vocab",
+  "method": "sft",
+  "teacher": "1.7b",
+  "student": "1.7b",
+  "scorer": "vampire",
+  "peak_step": 250,
+  "metrics": {
+    "vampire_acc": 37.7,
+    "z3_acc": 0.36637931034482757,
+    "pass4": 0.14215341308937368
+  }
+}

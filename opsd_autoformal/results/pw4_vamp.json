@@ -1,0 +1,57 @@
+{
+ "base_syntax_opd": {
+  "vamp_acc": 83.0,
+  "vamp_pass4": 59.0,
+  "n": 300
+ },
+ "gold_opd": {
+  "vamp_acc": 83.3,
+  "vamp_pass4": 58.2,
+  "n": 300
+ },
+ "base_fadrop_opd": {
+  "vamp_acc": 88.8,
+  "vamp_pass4": 70.5,
+  "n": 300
+ },
+ "base_fascope_opd": {
+  "vamp_acc": 80.5,
+  "vamp_pass4": 54.1,
+  "n": 300
+ },
+ "base_opd": {
+  "vamp_acc": 79.8,
+  "vamp_pass4": 53.2,
+  "n": 300
+ },
+ "base_sft": {
+  "vamp_acc": 73.5,
+  "vamp_pass4": 40.8,
+  "n": 300
+ },
+ "gold_sft": {
+  "vamp_acc": 81.1,
+  "vamp_pass4": 51.7,
+  "n": 300
+ },
+ "base_fadrop_sft": {
+  "vamp_acc": 80.6,
+  "vamp_pass4": 50.8,
+  "n": 300
+ },
+ "base_coref_sft": {
+  "vamp_acc": 72.2,
+  "vamp_pass4": 39.4,
+  "n": 300
+ },
+ "base_fascope_sft": {
+  "vamp_acc": 74.9,
+  "vamp_pass4": 43.0,
+  "n": 300
+ },
+ "base_syntax_sft": {
+  "vamp_acc": 76.0,
+  "vamp_pass4": 46.5,
+  "n": 300
+ }
+}

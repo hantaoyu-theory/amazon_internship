@@ -1,0 +1,41 @@
+{
+  "tag": "iclr_gold_sft_1.7b_cf",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr/iclr_gold_sft_1.7b/checkpoint-350",
+  "data": "data/proverqa_cf_final.json",
+  "n_problems": 763,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.6258191349934469,
+  "executable_rate": 0.8328964613368283,
+  "per_sample_acc": [
+    0.6081258191349934,
+    0.6277850589777195,
+    0.6290956749672346,
+    0.6422018348623854,
+    0.6068152031454783,
+    0.6225425950196593,
+    0.6317169069462647,
+    0.6382699868938401
+  ],
+  "pass4": 0.3201834862385321,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.3328964613368283,
+  "committal_n": 2080,
+  "committal_acc": 0.5302884615384615,
+  "by_difficulty": {
+    "hard": {
+      "n": 2760,
+      "acc": 0.55
+    },
+    "easy": {
+      "n": 1432,
+      "acc": 0.7660614525139665
+    },
+    "medium": {
+      "n": 1912,
+      "acc": 0.6302301255230126
+    }
+  }
+}

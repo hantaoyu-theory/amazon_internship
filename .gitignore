@@ -1,14 +1,16 @@
-results/
-data/
-registry/
-bin/
-checkpoint*/
+# large artifacts — NOT the numbers
 *.jsonl
 *.safetensors
 *.bin
 *.pt
 *.ckpt
+tokenizer.json
+tokenizer_config.json
+vocab.json
 merges.txt
+checkpoint-*/
+bin/
+data/
 __pycache__/
 .venv*/
 *.egg-info/

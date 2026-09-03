@@ -1,0 +1,33 @@
+{
+  "tag": "ministral3_base_coref_sft_3b_pronto",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.3304166666666667,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.29333333333333333,
+    0.32,
+    0.3333333333333333,
+    0.32,
+    0.34,
+    0.39666666666666667,
+    0.29,
+    0.35
+  ],
+  "pass4": 0.010904761904761905,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.006666666666666667,
+  "committal_n": 2400,
+  "committal_acc": 0.3304166666666667,
+  "by_difficulty": {
+    "prontoqa": {
+      "n": 2400,
+      "acc": 0.3304166666666667
+    }
+  }
+}

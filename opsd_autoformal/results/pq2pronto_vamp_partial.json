@@ -1,0 +1,22 @@
+{
+ "qwen3_1.7b_seeing_1.7b_base_xor_sft": {
+  "vamp_acc": 39.2,
+  "vamp_pass4": 4.7,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_sft": {
+  "vamp_acc": 40.7,
+  "vamp_pass4": 4.8,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_xor_opd": {
+  "vamp_acc": 36.7,
+  "vamp_pass4": 3.6,
+  "n": 300
+ },
+ "qwen3_1.7b_seeing_1.7b_base_opd": {
+  "vamp_acc": 39.5,
+  "vamp_pass4": 5.3,
+  "n": 300
+ }
+}

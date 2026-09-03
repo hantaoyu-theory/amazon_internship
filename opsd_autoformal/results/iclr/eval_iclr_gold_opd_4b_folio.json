@@ -1,0 +1,33 @@
+{
+  "tag": "iclr_gold_opd_4b_folio",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr/iclr_gold_opd_4b/checkpoint-400",
+  "data": "data/folio_test.json",
+  "n_problems": 203,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.3947044334975369,
+  "executable_rate": 0.7216748768472906,
+  "per_sample_acc": [
+    0.3694581280788177,
+    0.3842364532019704,
+    0.3793103448275862,
+    0.4236453201970443,
+    0.39408866995073893,
+    0.3793103448275862,
+    0.4088669950738916,
+    0.4187192118226601
+  ],
+  "pass4": 0.1896551724137931,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.18719211822660098,
+  "committal_n": 1072,
+  "committal_acc": 0.25466417910447764,
+  "by_difficulty": {
+    "folio": {
+      "n": 1624,
+      "acc": 0.3947044334975369
+    }
+  }
+}

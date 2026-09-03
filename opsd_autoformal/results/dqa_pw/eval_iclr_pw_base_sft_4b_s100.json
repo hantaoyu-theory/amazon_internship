@@ -1,0 +1,33 @@
+{
+  "tag": "iclr_pw_base_sft_4b_s100",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_dqa_pw/iclr_pw_base_sft_4b/checkpoint-100",
+  "data": "data/proofwriter_gold_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.785,
+  "executable_rate": 1.0,
+  "per_sample_acc": [
+    0.77,
+    0.7966666666666666,
+    0.7866666666666666,
+    0.81,
+    0.77,
+    0.7933333333333333,
+    0.7766666666666666,
+    0.7766666666666666
+  ],
+  "pass4": 0.6487142857142857,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.6733333333333333,
+  "committal_n": 1624,
+  "committal_acc": 0.7573891625615764,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.785
+    }
+  }
+}

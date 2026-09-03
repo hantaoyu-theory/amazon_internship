@@ -1,0 +1,33 @@
+{
+  "tag": "olmo_base_fadrop_opd_32b_s200",
+  "model": "allenai/Olmo-3-7B-Think",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_olmo_pw/olmo_base_fadrop_opd_32b/checkpoint-200",
+  "data": "data/proofwriter_gold_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 16384,
+  "answer_correct_mean": 0.9241666666666667,
+  "executable_rate": 0.9904166666666666,
+  "per_sample_acc": [
+    0.9266666666666666,
+    0.9333333333333333,
+    0.9133333333333333,
+    0.9233333333333333,
+    0.9233333333333333,
+    0.9266666666666666,
+    0.93,
+    0.9166666666666666
+  ],
+  "pass4": 0.8214761904761905,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.83,
+  "committal_n": 1624,
+  "committal_acc": 0.9304187192118226,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.9241666666666667
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+ "cell": "olmo3_7b_seeing_32b_base_coref_sft",
+ "privilege": "base_coref",
+ "teacher": "32b",
+ "student": "7b",
+ "method": "sft",
+ "method_desc": "off-policy soft-KL on the teacher's privileged trace tokens",
+ "objective": "soft-KL",
+ "policy": "off",
+ "peak_step": 350,
+ "n_checkpoints": 8,
+ "z3_per_step": {
+  "50": 0.0,
+  "100": 0.0,
+  "150": 0.0,
+  "200": 0.0,
+  "250": 0.0,
+  "300": 0.0,
+  "350": 0.0,
+  "400": 0.0
+ },
+ "metrics": {
+  "z3_acc": 69.5,
+  "z3_per_sample": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pass4": 50.8,
+  "pass4_first4": 0.0,
+  "executable": 0.0,
+  "pw_acc": 86.7,
+  "pw_committal": 0.0,
+  "folio_acc": null,
+  "folio_committal": null,
+  "pq_acc": null,
+  "pq_committal": null,
+  "pronto_acc": 61.8,
+  "pronto_committal": 0.0,
+  "pw_pass4": 65.7,
+  "pronto_pass4": 17.2
+ },
+ "recipe": {
+  "steps": 400,
+  "save_steps": 50,
+  "n_checkpoints": 8,
+  "effective_batch": 8,
+  "lr": "5e-6",
+  "lora_r": 64,
+  "lora_alpha": 128,
+  "lora_targets": "all-linear",
+  "objective": "forward KL (beta=0)",
+  "jsd_clip": "OFF (no clamp)",
+  "max_completion": 16384,
+  "max_new_gen": 16384,
+  "max_new_eval": 16384,
+  "train_rows": 1200,
+  "gold_filter": "off (ALL 1200 rows, incorrect traces included)",
+  "gen_temperature": 0.7,
+  "rollout_temperature": 0.7,
+  "eval_temperature": 0.7,
+  "eval_samples": 8,
+  "prompt": "BARE (BARE_STMT=1)"
+ },
+ "eval_protocol": "8 samples/problem at temp 0.7; the reported accuracy is the MEAN over the 8 (= the 8-seed average). Peak checkpoint = argmax of that mean on the in-domain test set (ProverQA-300, or ProofWriter-300 for the ProofWriter-native run). Transfer sets and pass^4 are computed at the peak checkpoint ONLY.",
+ "transfer_sets": "ProofWriter-300",
+ "cf_note": "CF-763 was NOT run for this table (deliberate, not a failure). Its truncation is concentrated in the manufactured gold=Unknown rows: 17.1% of CF-Unknown completions hit the 8192 cap vs 1.1% of ProverQA's native Unknown rows, because each CF Unknown was built by negating one premise of a provable problem. Those rows are excluded from the committal metric anyway.",
+ "scorer": "vampire (rescored 2026-08-19; .venv_olmo lacked z3 at eval time -> original in-process z3 scores were all 0.0)",
+ "per_checkpoint_vamp": {
+  "s100": {
+   "vamp_acc": 65.6,
+   "vamp_pass4": 44.2,
+   "n": 300
+  },
+  "s150": {
+   "vamp_acc": 67.9,
+   "vamp_pass4": 44.7,
+   "n": 300
+  },
+  "s200": {
+   "vamp_acc": 68.2,
+   "vamp_pass4": 45.6,
+   "n": 300
+  },
+  "s250": {
+   "vamp_acc": 69.7,
+   "vamp_pass4": 48.2,
+   "n": 300
+  },
+  "s300": {
+   "vamp_acc": 68.9,
+   "vamp_pass4": 48.6,
+   "n": 300
+  },
+  "s350": {
+   "vamp_acc": 69.5,
+   "vamp_pass4": 50.8,
+   "n": 300
+  },
+  "s400": {
+   "vamp_acc": 68.8,
+   "vamp_pass4": 49.6,
+   "n": 300
+  },
+  "s50": {
+   "vamp_acc": 68.1,
+   "vamp_pass4": 46.7,
+   "n": 300
+  }
+ }
+}

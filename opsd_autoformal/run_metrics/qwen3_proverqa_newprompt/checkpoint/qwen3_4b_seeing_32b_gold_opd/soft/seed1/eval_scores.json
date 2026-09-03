@@ -1,0 +1,21 @@
+{
+ "acc_per_step": {
+  "50": 68.0,
+  "100": 68.3,
+  "150": 74.3,
+  "200": 77.7,
+  "250": 74.7,
+  "300": 75.7,
+  "350": 78.7,
+  "400": 79.0
+ },
+ "peak": 79.0,
+ "peak_step": 400,
+ "objective": "soft_kl",
+ "policy": "on_policy_opsd",
+ "teacher": "frozen_32b+gold_tier3",
+ "seed": 1,
+ "temperature": 0,
+ "n_test": 300,
+ "note": "ga1/400 proper run (replaces deleted 150-step undertrained)"
+}

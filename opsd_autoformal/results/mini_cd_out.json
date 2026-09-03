@@ -1,0 +1,162 @@
+{
+ "Mbase_sft__s100": {
+  "vamp_acc": 38.0,
+  "vamp_pass4": 12.8,
+  "n": 300
+ },
+ "Mbase_sft__s150": {
+  "vamp_acc": 41.1,
+  "vamp_pass4": 14.9,
+  "n": 300
+ },
+ "Mbase_sft__s200": {
+  "vamp_acc": 42.5,
+  "vamp_pass4": 16.5,
+  "n": 300
+ },
+ "Mbase_sft__s250": {
+  "vamp_acc": 44.6,
+  "vamp_pass4": 16.9,
+  "n": 300
+ },
+ "Mbase_sft__s300": {
+  "vamp_acc": 43.4,
+  "vamp_pass4": 15.3,
+  "n": 300
+ },
+ "Mbase_sft__s350": {
+  "vamp_acc": 44.4,
+  "vamp_pass4": 17.4,
+  "n": 300
+ },
+ "Mbase_sft__s400": {
+  "vamp_acc": 44.8,
+  "vamp_pass4": 17.0,
+  "n": 300
+ },
+ "Mbase_sft__s50": {
+  "vamp_acc": 35.0,
+  "vamp_pass4": 10.1,
+  "n": 300
+ },
+ "Mgold_sft__s100": {
+  "vamp_acc": 70.0,
+  "vamp_pass4": 41.7,
+  "n": 300
+ },
+ "Mgold_sft__s150": {
+  "vamp_acc": 73.9,
+  "vamp_pass4": 47.0,
+  "n": 300
+ },
+ "Mgold_sft__s200": {
+  "vamp_acc": 76.2,
+  "vamp_pass4": 51.2,
+  "n": 300
+ },
+ "Mgold_sft__s250": {
+  "vamp_acc": 77.1,
+  "vamp_pass4": 52.4,
+  "n": 300
+ },
+ "Mgold_sft__s300": {
+  "vamp_acc": 75.7,
+  "vamp_pass4": 52.1,
+  "n": 300
+ },
+ "Mgold_sft__s350": {
+  "vamp_acc": 78.0,
+  "vamp_pass4": 56.2,
+  "n": 300
+ },
+ "Mgold_sft__s400": {
+  "vamp_acc": 77.1,
+  "vamp_pass4": 53.7,
+  "n": 300
+ },
+ "Mgold_sft__s50": {
+  "vamp_acc": 64.7,
+  "vamp_pass4": 33.6,
+  "n": 300
+ },
+ "Mgold_opd__s100": {
+  "vamp_acc": 67.5,
+  "vamp_pass4": 42.0,
+  "n": 300
+ },
+ "Mgold_opd__s150": {
+  "vamp_acc": 73.7,
+  "vamp_pass4": 49.4,
+  "n": 300
+ },
+ "Mgold_opd__s200": {
+  "vamp_acc": 75.3,
+  "vamp_pass4": 53.6,
+  "n": 300
+ },
+ "Mgold_opd__s250": {
+  "vamp_acc": 76.0,
+  "vamp_pass4": 55.4,
+  "n": 300
+ },
+ "Mgold_opd__s300": {
+  "vamp_acc": 76.4,
+  "vamp_pass4": 54.9,
+  "n": 300
+ },
+ "Mgold_opd__s350": {
+  "vamp_acc": 76.3,
+  "vamp_pass4": 54.1,
+  "n": 300
+ },
+ "Mgold_opd__s400": {
+  "vamp_acc": 77.3,
+  "vamp_pass4": 56.3,
+  "n": 300
+ },
+ "Mgold_opd__s50": {
+  "vamp_acc": 52.6,
+  "vamp_pass4": 21.0,
+  "n": 300
+ },
+ "Mcoref_sft__s100": {
+  "vamp_acc": 40.0,
+  "vamp_pass4": 14.1,
+  "n": 300
+ },
+ "Mcoref_sft__s150": {
+  "vamp_acc": 41.0,
+  "vamp_pass4": 14.1,
+  "n": 300
+ },
+ "Mcoref_sft__s200": {
+  "vamp_acc": 42.0,
+  "vamp_pass4": 15.4,
+  "n": 300
+ },
+ "Mcoref_sft__s250": {
+  "vamp_acc": 44.8,
+  "vamp_pass4": 18.8,
+  "n": 300
+ },
+ "Mcoref_sft__s300": {
+  "vamp_acc": 45.4,
+  "vamp_pass4": 18.9,
+  "n": 300
+ },
+ "Mcoref_sft__s350": {
+  "vamp_acc": 45.4,
+  "vamp_pass4": 19.2,
+  "n": 300
+ },
+ "Mcoref_sft__s400": {
+  "vamp_acc": 45.7,
+  "vamp_pass4": 20.6,
+  "n": 300
+ },
+ "Mcoref_sft__s50": {
+  "vamp_acc": 34.6,
+  "vamp_pass4": 8.8,
+  "n": 300
+ }
+}

@@ -1,0 +1,33 @@
+{
+  "tag": "iclr_gold_xor_sft_8b_pw",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr/iclr_gold_xor_sft_8b/checkpoint-400",
+  "data": "data/proofwriter_gold_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.7091666666666666,
+  "executable_rate": 0.9591666666666666,
+  "per_sample_acc": [
+    0.6833333333333333,
+    0.68,
+    0.75,
+    0.71,
+    0.7133333333333334,
+    0.7,
+    0.71,
+    0.7266666666666667
+  ],
+  "pass4": 0.438,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.43666666666666665,
+  "committal_n": 1624,
+  "committal_acc": 0.6434729064039408,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.7091666666666666
+    }
+  }
+}

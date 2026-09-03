@@ -1,0 +1,33 @@
+{
+  "tag": "ministral3_base_xor_sft_14b_pw",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.8766666666666667,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.88,
+    0.89,
+    0.8833333333333333,
+    0.8733333333333333,
+    0.8633333333333333,
+    0.8666666666666667,
+    0.8866666666666667,
+    0.87
+  ],
+  "pass4": 0.6662857142857143,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.69,
+  "committal_n": 1624,
+  "committal_acc": 0.8626847290640394,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.8766666666666667
+    }
+  }
+}

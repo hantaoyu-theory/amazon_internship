@@ -1,0 +1,33 @@
+{
+  "tag": "base17_pw_bare8192",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": null,
+  "data": "data/proofwriter_gold_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.5579166666666666,
+  "executable_rate": 0.9029166666666667,
+  "per_sample_acc": [
+    0.59,
+    0.5266666666666666,
+    0.5533333333333333,
+    0.58,
+    0.5733333333333334,
+    0.5433333333333333,
+    0.5466666666666666,
+    0.55
+  ],
+  "pass4": 0.2795238095238095,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.29,
+  "committal_n": 1624,
+  "committal_acc": 0.45689655172413796,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.5579166666666666
+    }
+  }
+}

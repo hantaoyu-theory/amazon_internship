@@ -1,0 +1,22 @@
+{
+ "ood_sft": {
+  "vamp_acc": 52.3,
+  "vamp_pass4": 21.0,
+  "n": 300
+ },
+ "ood_opd": {
+  "vamp_acc": 60.0,
+  "vamp_pass4": 32.4,
+  "n": 300
+ },
+ "indom_opd": {
+  "vamp_acc": 79.9,
+  "vamp_pass4": 54.5,
+  "n": 300
+ },
+ "indom_sft": {
+  "vamp_acc": 73.6,
+  "vamp_pass4": 42.4,
+  "n": 300
+ }
+}

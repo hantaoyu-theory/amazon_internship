@@ -1,0 +1,33 @@
+{
+  "tag": "iclr_base_fascope_sft_4b_folio",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr/iclr_base_fascope_sft_4b/checkpoint-300",
+  "data": "data/folio_test.json",
+  "n_problems": 203,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.41748768472906406,
+  "executable_rate": 0.6736453201970444,
+  "per_sample_acc": [
+    0.4039408866995074,
+    0.4039408866995074,
+    0.3793103448275862,
+    0.39901477832512317,
+    0.46798029556650245,
+    0.43842364532019706,
+    0.4187192118226601,
+    0.42857142857142855
+  ],
+  "pass4": 0.19422941590429274,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.18226600985221675,
+  "committal_n": 1072,
+  "committal_acc": 0.3162313432835821,
+  "by_difficulty": {
+    "folio": {
+      "n": 1624,
+      "acc": 0.41748768472906406
+    }
+  }
+}

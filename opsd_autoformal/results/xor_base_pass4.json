@@ -1,0 +1,42 @@
+{
+ "1.7b base sft": {
+  "vamp_acc": 54.4,
+  "vamp_pass4": 24.2,
+  "n": 300
+ },
+ "1.7b base+xor sft": {
+  "vamp_acc": 54.3,
+  "vamp_pass4": 23.3,
+  "n": 300
+ },
+ "1.7b base opd": {
+  "vamp_acc": 53.1,
+  "vamp_pass4": 21.9,
+  "n": 300
+ },
+ "1.7b base+xor opd": {
+  "vamp_acc": 54.4,
+  "vamp_pass4": 24.8,
+  "n": 300
+ },
+ "4b base sft": {
+  "vamp_acc": 58.4,
+  "vamp_pass4": 27.9,
+  "n": 300
+ },
+ "4b base+xor sft": {
+  "vamp_acc": 62.2,
+  "vamp_pass4": 33.5,
+  "n": 300
+ },
+ "4b base opd": {
+  "vamp_acc": 62.2,
+  "vamp_pass4": 32.7,
+  "n": 300
+ },
+ "4b base+xor opd": {
+  "vamp_acc": 66.2,
+  "vamp_pass4": 38.5,
+  "n": 300
+ }
+}

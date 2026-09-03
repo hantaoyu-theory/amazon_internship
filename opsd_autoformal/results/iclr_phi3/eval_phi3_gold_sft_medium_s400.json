@@ -1,0 +1,41 @@
+{
+  "tag": "phi3_gold_sft_medium_s400",
+  "model": "microsoft/Phi-3-mini-128k-instruct",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_phi3/phi3_gold_sft_medium/checkpoint-400",
+  "data": "data/proverqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.3491666666666667,
+  "executable_rate": 0.7429166666666667,
+  "per_sample_acc": [
+    0.36,
+    0.32666666666666666,
+    0.3466666666666667,
+    0.3566666666666667,
+    0.37666666666666665,
+    0.3333333333333333,
+    0.3466666666666667,
+    0.3466666666666667
+  ],
+  "pass4": 0.10414285714285715,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.09666666666666666,
+  "committal_n": 1504,
+  "committal_acc": 0.15226063829787234,
+  "by_difficulty": {
+    "hard": {
+      "n": 800,
+      "acc": 0.245
+    },
+    "easy": {
+      "n": 800,
+      "acc": 0.41625
+    },
+    "medium": {
+      "n": 800,
+      "acc": 0.38625
+    }
+  }
+}

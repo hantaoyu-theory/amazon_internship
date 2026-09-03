@@ -1,0 +1,41 @@
+{
+  "tag": "iclr_base_fadrop_sft_4b_s50",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr/iclr_base_fadrop_sft_4b/checkpoint-50",
+  "data": "data/proverqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.47458333333333336,
+  "executable_rate": 0.8108333333333333,
+  "per_sample_acc": [
+    0.44333333333333336,
+    0.46,
+    0.49333333333333335,
+    0.47,
+    0.5066666666666667,
+    0.5,
+    0.46,
+    0.4633333333333333
+  ],
+  "pass4": 0.15419047619047618,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.15,
+  "committal_n": 1504,
+  "committal_acc": 0.3882978723404255,
+  "by_difficulty": {
+    "hard": {
+      "n": 800,
+      "acc": 0.315
+    },
+    "easy": {
+      "n": 800,
+      "acc": 0.56875
+    },
+    "medium": {
+      "n": 800,
+      "acc": 0.54
+    }
+  }
+}

@@ -1,0 +1,254 @@
+{
+ "1.7b_base_sft": {
+  "vamp_pass4": 4.8,
+  "vamp_acc": 40.7,
+  "peak_step": 250,
+  "n": 300
+ },
+ "1.7b_base_opd": {
+  "vamp_pass4": 5.3,
+  "vamp_acc": 39.5,
+  "peak_step": 300,
+  "n": 300
+ },
+ "1.7b_gold_sft": {
+  "vamp_pass4": 4.9,
+  "vamp_acc": 39.7,
+  "peak_step": 350,
+  "n": 300
+ },
+ "1.7b_gold_opd": {
+  "vamp_pass4": 5.6,
+  "vamp_acc": 39.5,
+  "peak_step": 300,
+  "n": 300
+ },
+ "1.7b_base_syntax_sft": {
+  "vamp_pass4": 4.0,
+  "vamp_acc": 35.5,
+  "peak_step": 350,
+  "n": 300
+ },
+ "1.7b_base_syntax_opd": {
+  "vamp_pass4": 2.5,
+  "vamp_acc": 35.3,
+  "peak_step": 200,
+  "n": 300
+ },
+ "1.7b_base_xor_sft": {
+  "vamp_pass4": 4.7,
+  "vamp_acc": 39.2,
+  "peak_step": 150,
+  "n": 300
+ },
+ "1.7b_base_xor_opd": {
+  "vamp_pass4": 3.6,
+  "vamp_acc": 36.7,
+  "peak_step": 400,
+  "n": 300
+ },
+ "1.7b_base_fadrop_sft": {
+  "vamp_pass4": 5.4,
+  "vamp_acc": 42.4,
+  "peak_step": 400,
+  "n": 300
+ },
+ "1.7b_base_fadrop_opd": {
+  "vamp_pass4": 5.6,
+  "vamp_acc": 40.4,
+  "peak_step": 300,
+  "n": 300
+ },
+ "1.7b_base_fascope_sft": {
+  "vamp_pass4": 2.3,
+  "vamp_acc": 32.5,
+  "peak_step": 300,
+  "n": 300
+ },
+ "1.7b_base_fascope_opd": {
+  "vamp_pass4": 2.7,
+  "vamp_acc": 32.0,
+  "peak_step": 400,
+  "n": 300
+ },
+ "1.7b_base_coref_sft": {
+  "vamp_pass4": 2.2,
+  "vamp_acc": 32.7,
+  "peak_step": 250,
+  "n": 300
+ },
+ "1.7b_base_coref_opd": {
+  "vamp_pass4": 4.3,
+  "vamp_acc": 36.8,
+  "peak_step": 400,
+  "n": 300
+ },
+ "4b_base_sft": {
+  "vamp_pass4": 10.1,
+  "vamp_acc": 50.0,
+  "peak_step": 400,
+  "n": 300
+ },
+ "4b_base_opd": {
+  "vamp_pass4": 13.8,
+  "vamp_acc": 52.5,
+  "peak_step": 300,
+  "n": 300
+ },
+ "4b_gold_sft": {
+  "vamp_pass4": 4.6,
+  "vamp_acc": 40.9,
+  "peak_step": 350,
+  "n": 300
+ },
+ "4b_gold_opd": {
+  "vamp_pass4": 7.0,
+  "vamp_acc": 40.7,
+  "peak_step": 400,
+  "n": 300
+ },
+ "4b_base_syntax_sft": {
+  "vamp_pass4": 11.9,
+  "vamp_acc": 50.8,
+  "peak_step": 400,
+  "n": 300
+ },
+ "4b_base_syntax_opd": {
+  "vamp_pass4": 17.0,
+  "vamp_acc": 57.5,
+  "peak_step": 350,
+  "n": 300
+ },
+ "4b_base_xor_sft": {
+  "vamp_pass4": 9.9,
+  "vamp_acc": 48.0,
+  "peak_step": 350,
+  "n": 300
+ },
+ "4b_base_xor_opd": {
+  "vamp_pass4": 14.7,
+  "vamp_acc": 52.8,
+  "peak_step": 350,
+  "n": 300
+ },
+ "4b_base_fadrop_sft": {
+  "vamp_pass4": 17.0,
+  "vamp_acc": 56.3,
+  "peak_step": 350,
+  "n": 300
+ },
+ "4b_base_fadrop_opd": {
+  "vamp_pass4": 22.6,
+  "vamp_acc": 60.8,
+  "peak_step": 400,
+  "n": 300
+ },
+ "4b_base_fascope_sft": {
+  "vamp_pass4": 12.4,
+  "vamp_acc": 51.7,
+  "peak_step": 300,
+  "n": 300
+ },
+ "4b_base_fascope_opd": {
+  "vamp_pass4": 17.2,
+  "vamp_acc": 56.9,
+  "peak_step": 250,
+  "n": 300
+ },
+ "4b_base_coref_sft": {
+  "vamp_pass4": 3.4,
+  "vamp_acc": 41.1,
+  "peak_step": 200,
+  "n": 300
+ },
+ "4b_base_coref_opd": {
+  "vamp_pass4": 13.2,
+  "vamp_acc": 55.4,
+  "peak_step": 400,
+  "n": 300
+ },
+ "8b_base_sft": {
+  "vamp_pass4": 16.6,
+  "vamp_acc": 58.8,
+  "peak_step": 350,
+  "n": 300
+ },
+ "8b_base_opd": {
+  "vamp_pass4": 25.8,
+  "vamp_acc": 64.4,
+  "peak_step": 350,
+  "n": 300
+ },
+ "8b_gold_sft": {
+  "vamp_pass4": 12.4,
+  "vamp_acc": 50.4,
+  "peak_step": 400,
+  "n": 300
+ },
+ "8b_gold_opd": {
+  "vamp_pass4": 14.6,
+  "vamp_acc": 50.5,
+  "peak_step": 400,
+  "n": 300
+ },
+ "8b_base_syntax_sft": {
+  "vamp_pass4": 20.7,
+  "vamp_acc": 60.1,
+  "peak_step": 400,
+  "n": 300
+ },
+ "8b_base_syntax_opd": {
+  "vamp_pass4": 28.2,
+  "vamp_acc": 63.8,
+  "peak_step": 350,
+  "n": 300
+ },
+ "8b_base_xor_sft": {
+  "vamp_pass4": 16.4,
+  "vamp_acc": 57.6,
+  "peak_step": 350,
+  "n": 300
+ },
+ "8b_base_xor_opd": {
+  "vamp_pass4": 23.2,
+  "vamp_acc": 61.7,
+  "peak_step": 300,
+  "n": 300
+ },
+ "8b_base_fadrop_sft": {
+  "vamp_pass4": 20.1,
+  "vamp_acc": 61.1,
+  "peak_step": 300,
+  "n": 300
+ },
+ "8b_base_fadrop_opd": {
+  "vamp_pass4": 20.6,
+  "vamp_acc": 60.9,
+  "peak_step": 200,
+  "n": 300
+ },
+ "8b_base_fascope_sft": {
+  "vamp_pass4": 17.8,
+  "vamp_acc": 57.7,
+  "peak_step": 250,
+  "n": 300
+ },
+ "8b_base_fascope_opd": {
+  "vamp_pass4": 21.3,
+  "vamp_acc": 61.6,
+  "peak_step": 400,
+  "n": 300
+ },
+ "8b_base_coref_sft": {
+  "vamp_pass4": 7.3,
+  "vamp_acc": 46.7,
+  "peak_step": 350,
+  "n": 300
+ },
+ "8b_base_coref_opd": {
+  "vamp_pass4": 15.0,
+  "vamp_acc": 56.7,
+  "peak_step": 350,
+  "n": 300
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "tag": "phi3_gold_opd_mini_s150",
+  "model": "microsoft/Phi-3-mini-128k-instruct",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_phi3/phi3_gold_opd_mini/checkpoint-150",
+  "data": "data/proverqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.26708333333333334,
+  "executable_rate": 0.6508333333333334,
+  "per_sample_acc": [
+    0.3,
+    0.21666666666666667,
+    0.2733333333333333,
+    0.27,
+    0.27666666666666667,
+    0.29333333333333333,
+    0.24,
+    0.26666666666666666
+  ],
+  "pass4": 0.04014285714285714,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.043333333333333335,
+  "committal_n": 1504,
+  "committal_acc": 0.11436170212765957,
+  "by_difficulty": {
+    "hard": {
+      "n": 800,
+      "acc": 0.19
+    },
+    "easy": {
+      "n": 800,
+      "acc": 0.31375
+    },
+    "medium": {
+      "n": 800,
+      "acc": 0.2975
+    }
+  }
+}

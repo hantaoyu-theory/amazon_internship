@@ -1,0 +1,12 @@
+{
+ "PQ 8b base_xor sft": {
+  "acc": 65.5,
+  "p4_literal": 45.3,
+  "p4_Cest": 43.1
+ },
+ "PQ 8b base_xor opd": {
+  "acc": 67.5,
+  "p4_literal": 44.3,
+  "p4_Cest": 46.9
+ }
+}

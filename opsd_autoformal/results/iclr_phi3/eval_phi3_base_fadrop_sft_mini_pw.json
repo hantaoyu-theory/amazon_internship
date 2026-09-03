@@ -1,0 +1,33 @@
+{
+  "tag": "phi3_base_fadrop_sft_mini_pw",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.1925,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.21,
+    0.21,
+    0.2,
+    0.18,
+    0.18,
+    0.18333333333333332,
+    0.19,
+    0.18666666666666668
+  ],
+  "pass4": 0.014380952380952381,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.02,
+  "committal_n": 1624,
+  "committal_acc": 0.0979064039408867,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.1925
+    }
+  }
+}

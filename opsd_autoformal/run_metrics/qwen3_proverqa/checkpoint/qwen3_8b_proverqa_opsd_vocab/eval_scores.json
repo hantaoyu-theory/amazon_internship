@@ -1,0 +1,38 @@
+{
+  "acc_per_step": {
+    "100": 71.7,
+    "400": 73.0,
+    "200": 70.3,
+    "250": 72.7,
+    "300": 71.7,
+    "50": 73.0,
+    "150": 72.0,
+    "350": 74.0
+  },
+  "committal_per_step": {
+    "200": 66.3,
+    "350": 72.8,
+    "50": 65.2,
+    "250": 66.3,
+    "100": 65.2,
+    "400": 73.9,
+    "300": 70.7,
+    "150": 64.1
+  },
+  "best_step": 350,
+  "acc_peak": 74.0,
+  "scorer": "stored answer_correct (canonical z3) + per-step Vampire 4.9",
+  "statted_at": "2026-07-27T16:50:00Z",
+  "vampire_per_step": {
+    "100": 71.3,
+    "150": 72.0,
+    "200": 70.3,
+    "250": 73.0,
+    "50": 72.7,
+    "300": 71.7,
+    "350": 74.0,
+    "400": 72.7
+  },
+  "vampire_acc": 74.0,
+  "vampire_note": "Vampire 4.9 per-checkpoint; vampire_acc=value at z3-best-step"
+}

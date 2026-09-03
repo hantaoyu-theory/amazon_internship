@@ -1,0 +1,33 @@
+{
+  "tag": "iclr_folio_vocab_opd_8b_s200",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_folio/iclr_folio_vocab_opd_8b/checkpoint-200",
+  "data": "data/folio_test.json",
+  "n_problems": 203,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.43226600985221675,
+  "executable_rate": 0.6865763546798029,
+  "per_sample_acc": [
+    0.41379310344827586,
+    0.43349753694581283,
+    0.4236453201970443,
+    0.49261083743842365,
+    0.42857142857142855,
+    0.42857142857142855,
+    0.4433497536945813,
+    0.39408866995073893
+  ],
+  "pass4": 0.19190710767065447,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.1724137931034483,
+  "committal_n": 1072,
+  "committal_acc": 0.3302238805970149,
+  "by_difficulty": {
+    "folio": {
+      "n": 1624,
+      "acc": 0.43226600985221675
+    }
+  }
+}

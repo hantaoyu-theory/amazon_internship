@@ -1,0 +1,33 @@
+{
+  "tag": "phi3_base_opd_medium_pw",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.29333333333333333,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.27,
+    0.2966666666666667,
+    0.30666666666666664,
+    0.33666666666666667,
+    0.26,
+    0.29,
+    0.2866666666666667,
+    0.3
+  ],
+  "pass4": 0.06380952380952382,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.07666666666666666,
+  "committal_n": 1624,
+  "committal_acc": 0.13054187192118227,
+  "by_difficulty": {
+    "proofwriter": {
+      "n": 2400,
+      "acc": 0.29333333333333333
+    }
+  }
+}

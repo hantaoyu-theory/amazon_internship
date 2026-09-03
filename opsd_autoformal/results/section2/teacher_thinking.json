@@ -1,0 +1,14 @@
+{
+  "gold": {
+    "reason_len_tok": 1584.8,
+    "reason_entropy": 0.2546,
+    "frac_reach_fol": 0.91,
+    "n": 100
+  },
+  "base": {
+    "reason_len_tok": 1812.0,
+    "reason_entropy": 0.2899,
+    "frac_reach_fol": 0.92,
+    "n": 100
+  }
+}

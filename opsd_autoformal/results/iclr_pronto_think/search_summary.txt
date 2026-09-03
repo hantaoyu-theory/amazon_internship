@@ -1,0 +1,107 @@
+=== ProntoQA instruction search (8B teacher, CD) — target: beat gold CWA 95.1/84.2; base 90.9/77.3 ===
+################ CANDIDATE base_symcopy  START 18:59:52 ################
+  [gen] base_symcopy 8B teacher trace on ProntoQA-train 18:59:52
+  [trace] base_symcopy  acc=90.2%  no-fol-block=3.7%
+  [train+eval] CD base_symcopy (8B teacher) 19:03:15
+  [CWA] base_symcopy peak s300: CWA avg@8=88.8 pass4=70.8 (n_problems=300, n_rollouts=2400)
+################ CANDIDATE base_symcopy  DONE 20:36:44 ################
+################ CANDIDATE base_chain  START 20:36:44 ################
+  [gen] base_chain 8B teacher trace on ProntoQA-train 20:36:44
+  [trace] base_chain  acc=91.2%  no-fol-block=1.0%
+  [train+eval] CD base_chain (8B teacher) 20:40:07
+################ WAVE-2 waiting for wave-1 (pid 1315111) 21:43:43 ################
+  [CWA] base_chain peak s300: CWA avg@8=89.4 pass4=72.0 (n_problems=300, n_rollouts=2400)
+################ CANDIDATE base_chain  DONE 22:18:46 ################
+################ CANDIDATE base_complete  START 22:18:46 ################
+  [gen] base_complete 8B teacher trace on ProntoQA-train 22:18:46
+  [trace] base_complete  acc=91.7%  no-fol-block=0.3%
+  [train+eval] CD base_complete (8B teacher) 22:21:42
+  [CWA] base_complete peak s400: CWA avg@8=92.2 pass4=81.4 (n_problems=300, n_rollouts=2400)
+################ CANDIDATE base_complete  DONE 23:37:03 ################
+################ SEARCH COMPLETE 23:37:03 ################
+################ WAVE-2 START 23:38:43 ################
+--- re-scoring wave-1 cells across ALL checkpoints (best-step CWA) ---
+  [base_symcopy] best-step CWA pass4=72.1 (eval_iclr_base_symcopy_sft_8b_s400.jsonl)
+  [base_chain] best-step CWA pass4=74.1 (eval_iclr_base_chain_sft_8b_s400.jsonl)
+  [base_complete] best-step CWA pass4=81.4 (eval_iclr_base_complete_sft_8b_s400.jsonl)
+--- wave-2 candidates: base_combo base_derive base_all5 ---
+################ CAND base_combo START 23:39:05 ################
+  [gen] base_combo 8B trace 23:39:05
+  [trace] base_combo acc=91.6%
+  [train+eval] base_combo 23:42:31
+################ WAVE-3 waiting for wave-2 (pid 1432788) 00:46:24 ################
+  [CWA] base_combo best-step CWA pass4=73.5 (eval_iclr_base_combo_sft_8b_s350.jsonl)
+################ CAND base_combo DONE 01:12:27 ################
+################ CAND base_derive START 01:12:27 ################
+  [gen] base_derive 8B trace 01:12:27
+  [trace] base_derive acc=89.5%
+  [train+eval] base_derive 01:16:53
+################ WAVE-4 waiting for wave-3 (pid 1654846) 03:18:00 ################
+  [CWA] base_derive best-step CWA pass4=64.2 (eval_iclr_base_derive_sft_8b_s400.jsonl)
+################ CAND base_derive DONE 03:28:11 ################
+################ CAND base_all5 START 03:28:11 ################
+  [gen] base_all5 8B trace 03:28:11
+  [trace] base_all5 acc=91.2%
+  [train+eval] base_all5 03:31:47
+  [CWA] base_all5 best-step CWA pass4=69.5 (eval_iclr_base_all5_sft_8b_s400.jsonl)
+################ CAND base_all5 DONE 05:08:17 ################
+################ WAVE-2 COMPLETE 05:08:17 — target gold pass4=84.2 ################
+################ WAVE-3 START (completeness-centric) 05:11:24 ################
+################ CAND base_complete_fa START 05:11:24 ################
+  [gen] base_complete_fa 8B trace 05:11:24
+  [trace] base_complete_fa acc=91.0%
+  [train+eval] base_complete_fa 05:14:40
+################ WAVE-5 waiting for wave-4 (pid 1767884) 05:27:50 ################
+  [CWA] base_complete_fa best-step CWA pass4=79.5 (eval_iclr_base_complete_fa_sft_8b_s400.jsonl)
+################ CAND base_complete_fa DONE 06:32:48 ################
+################ CAND base_complete_all START 06:32:48 ################
+  [gen] base_complete_all 8B trace 06:32:48
+  [trace] base_complete_all acc=91.2%
+  [train+eval] base_complete_all 06:36:07
+  [CWA] base_complete_all best-step CWA pass4=78.5 (eval_iclr_base_complete_all_sft_8b_s350.jsonl)
+################ CAND base_complete_all DONE 07:56:59 ################
+################ CAND base_faithful START 07:56:59 ################
+  [gen] base_faithful 8B trace 07:56:59
+  [trace] base_faithful acc=91.3%
+  [train+eval] base_faithful 08:00:29
+  [CWA] base_faithful best-step CWA pass4=77.4 (eval_iclr_base_faithful_sft_8b_s300.jsonl)
+################ CAND base_faithful DONE 09:29:44 ################
+################ WAVE-3 COMPLETE 09:29:44 — target gold pass4=84.2 ################
+################ WAVE-4 START 09:33:01 — early-stop if any best-step pass4 > 84.2 ################
+  best pass4 recorded so far: 84.2 (gold 84.2)
+################ CAND base_onepremise START 09:33:01 ################
+  [gen] base_onepremise 8B trace 09:33:01
+  [trace] base_onepremise acc=91.2%
+  [train+eval] base_onepremise 09:36:17
+  [CWA] base_onepremise best-step CWA pass4=79.6 (gold 84.2)
+################ CAND base_onepremise DONE 10:46:15 ################
+################ CAND base_complete_derive START 10:46:15 ################
+  [gen] base_complete_derive 8B trace 10:46:15
+  [trace] base_complete_derive acc=92.3%
+  [train+eval] base_complete_derive 10:49:37
+  [CWA] base_complete_derive best-step CWA pass4=75.8 (gold 84.2)
+################ CAND base_complete_derive DONE 12:27:46 ################
+################ CAND base_maxfmt START 12:27:46 ################
+  [gen] base_maxfmt 8B trace 12:27:46
+  [trace] base_maxfmt acc=92.2%
+  [train+eval] base_maxfmt 12:31:12
+  [CWA] base_maxfmt best-step CWA pass4=76.9 (gold 84.2)
+################ CAND base_maxfmt DONE 13:57:46 ################
+################ WAVE-4 COMPLETE 13:57:46 — no candidate beat gold (84.2) yet ################
+################ WAVE-5 START 13:57:50 — best so far 84.2/gold 84.2 ################
+################ CAND base_complete_ground START 13:57:50 ################
+  [gen] base_complete_ground 8B trace 13:57:50
+  [trace] base_complete_ground acc=91.4%
+  [train+eval] base_complete_ground 14:01:13
+  [CWA] base_complete_ground best-step CWA pass4=77.3 (gold 84.2)
+################ CAND base_complete_ground DONE 15:34:14 ################
+################ CAND base_complete_neg START 15:34:14 ################
+  [gen] base_complete_neg 8B trace 15:34:14
+  [trace] base_complete_neg acc=91.6%
+  [train+eval] base_complete_neg 15:37:21
+  [CWA] base_complete_neg best-step CWA pass4=78.7 (gold 84.2)
+################ CAND base_complete_neg DONE 17:00:29 ################
+################ CAND base_complete_nohalluc START 17:00:29 ################
+  [gen] base_complete_nohalluc 8B trace 17:00:29
+  [trace] base_complete_nohalluc acc=92.7%
+  [train+eval] base_complete_nohalluc 17:03:47

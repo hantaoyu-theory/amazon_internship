@@ -1,0 +1,41 @@
+{
+  "tag": "iclr_base_derive_sft_8b_pw",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_pronto_think/iclr_base_derive_sft_8b/checkpoint-400",
+  "data": "data/proverqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.4270833333333333,
+  "executable_rate": 0.7416666666666667,
+  "per_sample_acc": [
+    0.44,
+    0.39,
+    0.42,
+    0.43,
+    0.43,
+    0.43666666666666665,
+    0.42,
+    0.45
+  ],
+  "pass4": 0.1367142857142857,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.14666666666666667,
+  "committal_n": 1504,
+  "committal_acc": 0.3211436170212766,
+  "by_difficulty": {
+    "hard": {
+      "n": 800,
+      "acc": 0.2525
+    },
+    "easy": {
+      "n": 800,
+      "acc": 0.575
+    },
+    "medium": {
+      "n": 800,
+      "acc": 0.45375
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "tag": "ministral3_gold_opd_8b_pronto",
+  "model": null,
+  "adapter": null,
+  "data": null,
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.6604166666666667,
+  "executable_rate": null,
+  "per_sample_acc": [
+    0.6233333333333333,
+    0.6766666666666666,
+    0.6233333333333333,
+    0.7033333333333334,
+    0.6666666666666666,
+    0.6533333333333333,
+    0.66,
+    0.6766666666666666
+  ],
+  "pass4": 0.23885714285714285,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); merged from shards",
+  "pass4_first4": 0.20333333333333334,
+  "committal_n": 2400,
+  "committal_acc": 0.6604166666666667,
+  "by_difficulty": {
+    "prontoqa": {
+      "n": 2400,
+      "acc": 0.6604166666666667
+    }
+  }
+}

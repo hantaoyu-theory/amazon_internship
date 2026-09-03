@@ -1,0 +1,33 @@
+{
+  "tag": "base17_folio_bare8192",
+  "model": "Qwen/Qwen3-1.7B",
+  "adapter": null,
+  "data": "data/folio_test.json",
+  "n_problems": 203,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 8192,
+  "answer_correct_mean": 0.3768472906403941,
+  "executable_rate": 0.6410098522167488,
+  "per_sample_acc": [
+    0.3645320197044335,
+    0.3842364532019704,
+    0.35467980295566504,
+    0.3694581280788177,
+    0.3891625615763547,
+    0.3793103448275862,
+    0.3891625615763547,
+    0.3842364532019704
+  ],
+  "pass4": 0.15798733286418015,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.1330049261083744,
+  "committal_n": 1072,
+  "committal_acc": 0.2966417910447761,
+  "by_difficulty": {
+    "folio": {
+      "n": 1624,
+      "acc": 0.3768472906403941
+    }
+  }
+}

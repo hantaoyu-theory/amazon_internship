@@ -1,0 +1,28 @@
+{
+  "name": "qwen3_32b_proverqa_base",
+  "dataset": "proverqa",
+  "family": "qwen3",
+  "size": "32b",
+  "objective": "base",
+  "privilege": "none",
+  "policy": "none",
+  "status": "valid",
+  "evaluated_at": "2026-07-27T12:42:40Z",
+  "metrics": {
+    "acc": 81.7,
+    "n_test": 300,
+    "cf_acc_all": 88.3,
+    "committal": 81.5,
+    "scorer": "stored answer_correct (canonical z3)",
+    "max_new": 8192,
+    "temperature": 0
+  },
+  "acc_peak": 81.7,
+  "best_step": 0,
+  "acc_per_step": {
+    "0": 81.7
+  },
+  "vampire_acc": 83.0,
+  "vampire_note": "Vampire 4.9 on base test rollout (from trace/ folder)",
+  "scorer": "stored answer_correct (canonical z3)"
+}

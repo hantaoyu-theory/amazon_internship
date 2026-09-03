@@ -1,0 +1,12 @@
+{
+ "base_coref_opd": {
+  "vamp_acc": 67.4,
+  "vamp_pass4": 47.1,
+  "n": 300
+ },
+ "base_coref_sft": {
+  "vamp_acc": 66.1,
+  "vamp_pass4": 44.2,
+  "n": 300
+ }
+}

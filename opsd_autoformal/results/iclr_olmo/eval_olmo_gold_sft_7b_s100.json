@@ -1,0 +1,41 @@
+{
+  "tag": "olmo_gold_sft_7b_s100",
+  "model": "allenai/Olmo-3-7B-Think",
+  "adapter": "/opt/dlami/nvme/ckpt_iclr_olmo/olmo_gold_sft_7b/checkpoint-100",
+  "data": "data/proverqa_test.json",
+  "n_problems": 300,
+  "n_samples": 8,
+  "temperature": 0.7,
+  "max_new": 16384,
+  "answer_correct_mean": 0.6904166666666667,
+  "executable_rate": 0.9554166666666667,
+  "per_sample_acc": [
+    0.69,
+    0.71,
+    0.6466666666666666,
+    0.6633333333333333,
+    0.7333333333333333,
+    0.7166666666666667,
+    0.68,
+    0.6833333333333333
+  ],
+  "pass4": 0.4785714285714286,
+  "pass4_note": "unbiased C(c,4)/C(n_samples,4); needs n_samples>=4",
+  "pass4_first4": 0.4533333333333333,
+  "committal_n": 1504,
+  "committal_acc": 0.5638297872340425,
+  "by_difficulty": {
+    "hard": {
+      "n": 800,
+      "acc": 0.48
+    },
+    "easy": {
+      "n": 800,
+      "acc": 0.8075
+    },
+    "medium": {
+      "n": 800,
+      "acc": 0.78375
+    }
+  }
+}
