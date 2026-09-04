@@ -1,0 +1,19 @@
+#### pronto2pq : ProntoQA-trained student evaluated on ProverQA (OOD, OPEN-WORLD) ####
+# Vampire OW re-score (p4_boot --mode ow) from registry qwen3_prontoqa_indomain eval_rollouts.
+# NOTE: the draft Table 8 ProntoQA->ProverQA row is from an earlier scoring snapshot; these
+# deltas agree within ~1pp (base pass4 differs ~3pp). Provided so every Table-8 pair has a
+# committed, reproducible source. cols: teacher_priv  avg8  pass4
+  4b_base       : avg8=58.4 pass4=30.7
+  4b_base_coref : avg8=55.6 pass4=28.9
+  4b_base_fadrop: avg8=56.3 pass4=29.0
+  4b_base_fascope: avg8=57.0 pass4=28.7
+  4b_base_syntax: avg8=58.4 pass4=33.4
+  4b_base_xor   : avg8=55.2 pass4=28.1
+  4b_gold       : avg8=47.7 pass4=21.4
+  8b_base       : avg8=55.5 pass4=29.0
+  8b_base_coref : avg8=57.8 pass4=34.2
+  8b_base_fadrop: avg8=55.2 pass4=27.9
+  8b_base_fascope: avg8=54.9 pass4=24.8
+  8b_base_syntax: avg8=54.9 pass4=26.6
+  8b_base_xor   : avg8=54.2 pass4=24.8
+  8b_gold       : avg8=48.3 pass4=18.5
