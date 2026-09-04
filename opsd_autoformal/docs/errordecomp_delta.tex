@@ -2,7 +2,7 @@
 \centering\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}
 \begin{tabular}{l l l | c | cccccc}
 \toprule
-Dataset & Teacher & Privilege & $\Delta$Acc & $\Delta$Unpars & $\Delta$XOR$\to\lor$ & $\Delta\forall$-drop & $\Delta\forall$-scope & $\Delta$Coref & $\Delta$Sem \\
+Dataset & Teacher & Privilege & $\Delta$Acc\,$\uparrow$ & $\Delta$Unpars\,$\downarrow$ & $\Delta$XOR$\to\lor$\,$\downarrow$ & $\Delta\forall$-drop\,$\downarrow$ & $\Delta\forall$-scope\,$\downarrow$ & $\Delta$Coref\,$\downarrow$ & $\Delta$Sem\,$\downarrow$ \\
 \midrule
 \multirow{6}{*}{ProverQA} & \multirow{3}{*}{4B} & None & +9.0 & -4.5 & -4.9 & -5.8 & +4.0 & +1.0 & -0.5 \\
  &  & +Gold & +12.7 & -7.0 & -20.6 & -11.4 & +2.5 & +12.6 & +3.7 \\
@@ -29,6 +29,6 @@ Dataset & Teacher & Privilege & $\Delta$Acc & $\Delta$Unpars & $\Delta$XOR$\to\l
  &  & +Unpars & +24.7 & -4.0 & 0.0 & -10.2 & -0.4 & -7.2 & -5.5 \\
 \bottomrule
 \end{tabular}
-\caption{Change in error decomposition after OPCD, relative to the no-distillation Qwen3-1.7B student (Table~\ref{tab:errordecomp-1p7b}). Each entry is the percentage-point change in that error type (or Acc), on the same 2400 evaluation rollouts; negative means the error became rarer. Matched instruction is Coref-split (ProverQA), $\forall$-drop (ProofWriter), Unparseable (ProntoQA). \textbf{Bold} marks the highest $\Delta$Acc per teacher block. ProntoQA under the closed-world assumption; all scored with Vampire.}
+\caption{Change in error decomposition after OPCD, relative to the no-distillation Qwen3-1.7B student (Table~\ref{tab:errordecomp-1p7b}). Each entry is the percentage-point change in that error type (or Acc), on the same 2400 evaluation rollouts. $\uparrow$: higher is better (accuracy); $\downarrow$: lower is better (all error types). Matched instruction is Coref-split (ProverQA), $\forall$-drop (ProofWriter), Unparseable (ProntoQA). \textbf{Bold} marks the highest $\Delta$Acc per teacher block. ProntoQA under the closed-world assumption; all scored with Vampire.}
 \label{tab:errordecomp-delta}
 \end{table}
