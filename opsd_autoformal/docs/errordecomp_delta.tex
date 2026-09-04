@@ -1,8 +1,8 @@
 \begin{table}[t]
-\centering\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.15}
-\begin{tabular}{l l l | c | cccccc}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}l l l | c | cccccc@{}}
 \hline
-Dataset & Teacher & Privilege & $\Delta$Acc\,$\uparrow$ & $\Delta$Unpars\,$\downarrow$ & $\Delta$XOR$\to\lor$\,$\downarrow$ & $\Delta\forall$-drop\,$\downarrow$ & $\Delta\forall$-scope\,$\downarrow$ & $\Delta$Coref\,$\downarrow$ & $\Delta$Sem\,$\downarrow$ \\
+Data & Tch. & Priv. & Acc\,$\uparrow$ & Unp.\,$\downarrow$ & XOR\,$\downarrow$ & $\forall$drop\,$\downarrow$ & $\forall$scp\,$\downarrow$ & Coref\,$\downarrow$ & Sem\,$\downarrow$ \\
 \hline
 \multirow{6}{*}{ProverQA} & \multirow{3}{*}{4B} & None & +9.0 & -4.5 & -4.9 & -5.8 & +4.0 & +1.0 & -0.5 \\
  &  & +Gold & +12.7 & -7.0 & -20.6 & -11.4 & +2.5 & +12.6 & +3.7 \\
@@ -14,21 +14,21 @@ Dataset & Teacher & Privilege & $\Delta$Acc\,$\uparrow$ & $\Delta$Unpars\,$\down
 \hline
 \multirow{6}{*}{ProofWriter} & \multirow{3}{*}{4B} & None & +23.1 & -6.5 & 0.0 & -12.4 & -3.7 & -0.6 & -0.8 \\
  &  & +Gold & +26.6 & -2.4 & 0.0 & -25.7 & -6.0 & -0.5 & +3.2 \\
- &  & +$\forall$-drop & \textbf{+32.1} & -6.6 & 0.0 & -21.9 & -2.9 & -0.6 & -0.8 \\
+ &  & +$\forall$drop & \textbf{+32.1} & -6.6 & 0.0 & -21.9 & -2.9 & -0.6 & -0.8 \\
 \cline{2-10}
  & \multirow{3}{*}{8B} & None & +34.4 & -8.0 & 0.0 & -21.3 & -5.0 & -0.7 & -0.9 \\
  &  & +Gold & +32.3 & -5.1 & 0.0 & -25.6 & -9.5 & -0.6 & +2.7 \\
- &  & +$\forall$-drop & \textbf{+35.1} & -7.5 & 0.0 & -22.8 & -4.9 & -0.6 & -0.8 \\
+ &  & +$\forall$drop & \textbf{+35.1} & -7.5 & 0.0 & -22.8 & -4.9 & -0.6 & -0.8 \\
 \hline
 \multirow{6}{*}{ProntoQA} & \multirow{3}{*}{4B} & None & +26.9 & -3.5 & 0.0 & -9.8 & -0.4 & -7.8 & -8.0 \\
  &  & +Gold & \textbf{+29.8} & -4.0 & 0.0 & -9.9 & -0.4 & -7.9 & -10.2 \\
- &  & +Unpars & +27.8 & -3.3 & 0.0 & -10.7 & -0.4 & -7.7 & -8.3 \\
+ &  & +Unp. & +27.8 & -3.3 & 0.0 & -10.7 & -0.4 & -7.7 & -8.3 \\
 \cline{2-10}
  & \multirow{3}{*}{8B} & None & +24.7 & -3.7 & 0.0 & -9.9 & -0.4 & -7.2 & -6.2 \\
  &  & +Gold & \textbf{+29.3} & -3.4 & 0.0 & -10.7 & -0.4 & -8.0 & -9.5 \\
- &  & +Unpars & +24.7 & -4.0 & 0.0 & -10.2 & -0.4 & -7.2 & -5.5 \\
+ &  & +Unp. & +24.7 & -4.0 & 0.0 & -10.2 & -0.4 & -7.2 & -5.5 \\
 \hline
 \end{tabular}
-\caption{Change in error decomposition after OPCD, relative to the no-distillation Qwen3-1.7B student (Table~\ref{tab:errordecomp-1p7b}). Each entry is the percentage-point change in that error type (or Acc), on the same 2400 evaluation rollouts. $\uparrow$: higher is better (accuracy); $\downarrow$: lower is better (all error types). Matched instruction is Coref-split (ProverQA), $\forall$-drop (ProofWriter), Unparseable (ProntoQA). \textbf{Bold} marks the highest $\Delta$Acc per teacher block. ProntoQA under the closed-world assumption; all scored with Vampire.}
+\caption{Change ($\Delta$, percentage points) in the error decomposition after OPCD, relative to the no-distillation Qwen3-1.7B student (Table~\ref{tab:errordecomp-1p7b}), on the same 2400 evaluation rollouts. All entries are deltas from that base. $\uparrow$: higher is better (Acc); $\downarrow$: lower is better (all error types). Priv.\ matched instruction is Coref-split (ProverQA), $\forall$-drop (ProofWriter), Unparseable (ProntoQA). \textbf{Bold} = highest $\Delta$Acc per teacher block. ProntoQA under the closed-world assumption; all scored with Vampire.}
 \label{tab:errordecomp-delta}
 \end{table}
