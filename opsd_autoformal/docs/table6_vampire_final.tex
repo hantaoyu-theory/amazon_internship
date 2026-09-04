@@ -1,0 +1,25 @@
+% Table 6, made Vampire-consistent: the two IN-DOMAIN columns (ProverQA col for the
+% ProverQA-trained rows; ProofWriter col for the ProofWriter-trained rows) were z3 in the
+% earlier draft and are now Vampire (from results/errorbars/*trained_olmo*__{ProverQA,ProofWriter}.json,
+% own-peak base). OOD columns were already Vampire and are unchanged. In-domain gains shrink vs the
+% z3 draft because Vampire reads the base (step-50) checkpoint higher than z3.
+\begin{table}[t]
+\centering\small
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{l l | c c | c c | c c}
+\hline
+\multicolumn{2}{l|}{} & \multicolumn{2}{c|}{ProverQA} & \multicolumn{2}{c|}{ProofWriter} & \multicolumn{2}{c}{ProntoQA} \\
+Trained on & Privilege & avg@8 & pass$^4$ & avg@8 & pass$^4$ & avg@8 & pass$^4$ \\
+\hline
+\multirow{2}{*}{ProverQA}
+ & +Gold           & +2.3 & +0.7 & -3.2 & -8.7 & -12.6 & -12.5 \\
+ & +Coref          & \textbf{+4.2} & \textbf{+4.7} & \textbf{+2.8} & \textbf{+7.9} & \textbf{-0.9} & \textbf{-1.3} \\
+\hline
+\multirow{2}{*}{ProofWriter}
+ & +Gold           & -4.6 & -10.0 & +6.6 & +17.3 & -0.6 & -1.0 \\
+ & +$\forall$-drop & \textbf{+3.4} & \textbf{+6.4} & \textbf{+7.2} & \textbf{+18.0} & \textbf{+3.7} & \textbf{+5.9} \\
+\hline
+\end{tabular}
+\caption{In-distribution and OOD pass$^4$ improvement over no privilege OPCD. Teacher is Olmo-32B-Thinking and student is Olmo-7B-Thinking.}
+\label{tab:olmo-crossfamily-grid}
+\end{table}
