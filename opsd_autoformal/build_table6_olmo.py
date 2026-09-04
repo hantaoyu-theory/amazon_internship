@@ -1,11 +1,19 @@
 #!/usr/bin/env python3
-"""Regenerate Table 6 (Olmo3-32B->7B in-domain + OOD pass^4/avg@8 improvement over base OPCD)
-from committed error-bar JSONs in results/errorbars/. Fully reproducible: every cell used here
-is a committed file. ProverQA/ProofWriter targets = open-world (ow); ProntoQA target = closed-world
-(cwa). Deltas are over the no-privilege base of the SAME trained-on set, using each cell's own
-in-domain peak checkpoint (the only step for which all three eval targets were rolled out; base
-peaks at step 50). Emits docs/table6_regen.tex and prints the table.
-Run: python3 build_table6_olmo.py"""
+"""ALL-VAMPIRE regeneration of Table 6 (Olmo3-32B->7B, pass^4/avg@8 improvement over base OPCD),
+from committed error-bar JSONs in results/errorbars/ (Vampire) + the 6 Vampire-CWA ProntoQA
+cells scored in this session. Every cell used here is a committed file, so it is fully reproducible.
+
+IMPORTANT solver note: the paper's Table 6 in the draft uses z3 for the ProverQA/ProofWriter
+IN-DOMAIN cells (committed in run_metrics/olmo3_*/checkpoint/*/soft/seed1/stats.json:
+metrics.z3_acc / metrics.pass4) -- those reconstruct the draft EXACTLY (e.g. PW base 78.5/54.4,
+gold 92.1/81.2, fadrop 93.1/83.6). This script instead scores those cells with Vampire (from the
+error-bar rollouts), which reads ProofWriter in-domain HIGHER than z3 (base pass^4 65.8 vs 54.4),
+so the in-domain gold/instruction gains here are SMALLER than the draft. The ->ProntoQA (CWA)
+column matches the draft either way. Use this table if you want Table 6 scored with the SAME solver
+(Vampire) as Tables 1/5/7; keep the draft's numbers if you want the z3 in-domain values.
+ProverQA/ProofWriter targets = open-world (ow); ProntoQA target = closed-world (cwa). Deltas are
+over the no-privilege base of the same trained-on set, at each cell's own in-domain peak checkpoint.
+Emits docs/table6_regen.tex and prints the table. Run: python3 build_table6_olmo.py"""
 import json, os
 E = "results/errorbars"
 def load(cell, tgt):
@@ -39,7 +47,9 @@ for train, tmpl, privs in SETS:
 
 # emit LaTeX
 lines = [
-    r"% Regenerated Table 6 (Olmo) from committed results/errorbars/ cells (own-peak base).",
+    r"% ALL-VAMPIRE Table 6 (Olmo) from committed results/errorbars/ cells + 6 Vampire-CWA ProntoQA cells.",
+    r"% NOTE: draft Table 6 in-domain uses z3 (run_metrics stats.json, reconstructs draft exactly);",
+    r"% this Vampire version reads ProofWriter in-domain higher, so in-domain gains are smaller here.",
     r"% ProverQA/ProofWriter = open-world; ProntoQA = closed-world (CWA). Deltas over no-priv base.",
     r"\begin{tabular}{ll cc cc cc}",
     r"\toprule",
