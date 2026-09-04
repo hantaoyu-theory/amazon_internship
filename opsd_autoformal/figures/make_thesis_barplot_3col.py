@@ -89,7 +89,7 @@ def panel(ax, t, pairs, ylim, lab_y, show_y=False, yticks=None):
     if show_y:
         ax.spines["left"].set_visible(True); ax.spines["left"].set_linewidth(2.2); ax.spines["left"].set_color("#555")
         ax.set_yticks(yticks); ax.tick_params(axis="y", length=9, width=2.2, labelsize=42, colors="#333")
-        ax.set_ylabel(r"$\Delta$ pass$^4$", fontsize=48)
+        ax.set_ylabel(r"$\Delta$ pass$^4$", fontsize=72)
     else:
         ax.set_yticks([]); ax.spines["left"].set_visible(False)
 
