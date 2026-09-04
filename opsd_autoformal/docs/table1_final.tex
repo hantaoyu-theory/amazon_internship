@@ -1,0 +1,39 @@
+% Table 1 (autoformalization) -- FINAL, colored version matching the Overleaf source.
+% 4B/8B distilled rows regenerated from the canonical Vampire+CWA cache (same source as Table 5),
+% so Table 1 / Table 5 / Figure 1 are mutually consistent. Requires \avgnum and the colors
+% posgreen / negred defined in the preamble.
+\begin{table}[t]
+\vspace{2ex}
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l cc cc cc}
+\toprule
+& \multicolumn{2}{c}{\textbf{ProverQA}} & \multicolumn{2}{c}{\textbf{ProofWriter}} &
+\multicolumn{2}{c}{\textbf{ProntoQA}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& \multicolumn{1}{c}{avg@8} & \multicolumn{1}{c}{pass$^4$}
+& \multicolumn{1}{c}{avg@8} & \multicolumn{1}{c}{pass$^4$}
+& \multicolumn{1}{c}{avg@8} & \multicolumn{1}{c}{pass$^4$} \\
+\midrule
+Base (no distillation) & \avgnum{53.3}{} & \avgnum{22.5}{} & \avgnum{56.7}{} & \avgnum{28.9}{} & \avgnum{67.0}{} & \avgnum{42.5}{} \\
+OPCD (temp=1.0)        & \avgnum{53.4}{} & \avgnum{22.4}{} & \avgnum{54.7}{} & \avgnum{25.9}{} & \avgnum{67.2}{} & \avgnum{43.3}{} \\
+\midrule
+\multicolumn{7}{l}{\textit{Teacher: Qwen3-4B}} \\
+CD              & \avgnum{58.7}{} & \avgnum{28.0}{} & \avgnum{73.5}{} & \avgnum{40.8}{} & \avgnum{90.1}{} & \avgnum{73.2}{} \\
+CD with gold    & \avgnum{\textcolor{posgreen}{\textbf{68.4}}}{\textcolor{posgreen}{(+9.7)}} & \avgnum{\textcolor{posgreen}{\textbf{42.7}}}{\textcolor{posgreen}{(+14.7)}} & \avgnum{\textcolor{posgreen}{81.0}}{\textcolor{posgreen}{(+7.5)}} & \avgnum{\textcolor{posgreen}{51.4}}{\textcolor{posgreen}{(+10.6)}} & \avgnum{\textcolor{posgreen}{90.4}}{\textcolor{posgreen}{(+0.3)}} & \avgnum{\textcolor{negred}{71.5}}{\textcolor{negred}{(-1.7)}} \\
+OPCD            & \avgnum{62.3}{} & \avgnum{33.2}{} & \avgnum{79.8}{} & \avgnum{53.2}{} & \avgnum{93.9}{} & \avgnum{82.5}{} \\
+OPCD with gold  & \avgnum{\textcolor{posgreen}{66.0}}{\textcolor{posgreen}{(+3.7)}} & \avgnum{\textcolor{posgreen}{42.0}}{\textcolor{posgreen}{(+8.8)}} & \avgnum{\textcolor{posgreen}{\textbf{83.3}}}{\textcolor{posgreen}{(+3.5)}} & \avgnum{\textcolor{posgreen}{\textbf{58.2}}}{\textcolor{posgreen}{(+5.0)}} & \avgnum{\textcolor{posgreen}{\textbf{96.7}}}{\textcolor{posgreen}{(+2.8)}} & \avgnum{\textcolor{posgreen}{\textbf{89.1}}}{\textcolor{posgreen}{(+6.6)}} \\
+\midrule
+\multicolumn{7}{l}{\textit{Teacher: Qwen3-8B}} \\
+CD              & \avgnum{65.5}{} & \avgnum{39.9}{} & \avgnum{87.7}{} & \avgnum{69.8}{} & \avgnum{90.9}{} & \avgnum{77.3}{} \\
+CD with gold    & \avgnum{\textcolor{posgreen}{68.0}}{\textcolor{posgreen}{(+2.5)}} & \avgnum{\textcolor{posgreen}{41.8}}{\textcolor{posgreen}{(+1.9)}} & \avgnum{\textcolor{negred}{87.6}}{\textcolor{negred}{(-0.1)}} & \avgnum{\textcolor{negred}{67.7}}{\textcolor{negred}{(-2.1)}} & \avgnum{\textcolor{posgreen}{95.1}}{\textcolor{posgreen}{(+4.2)}} & \avgnum{\textcolor{posgreen}{84.2}}{\textcolor{posgreen}{(+6.9)}} \\
+OPCD            & \avgnum{66.2}{} & \avgnum{43.8}{} & \avgnum{\textbf{91.0}}{} & \avgnum{\textbf{76.3}}{} & \avgnum{91.7}{} & \avgnum{79.4}{} \\
+OPCD with gold  & \avgnum{\textcolor{posgreen}{\textbf{69.4}}}{\textcolor{posgreen}{(+3.2)}} & \avgnum{\textcolor{posgreen}{\textbf{47.0}}}{\textcolor{posgreen}{(+3.2)}} & \avgnum{\textcolor{negred}{89.0}}{\textcolor{negred}{(-2.0)}} & \avgnum{\textcolor{negred}{73.6}}{\textcolor{negred}{(-2.7)}} & \avgnum{\textcolor{posgreen}{\textbf{96.3}}}{\textcolor{posgreen}{(+4.6)}} & \avgnum{\textcolor{posgreen}{\textbf{89.0}}}{\textcolor{posgreen}{(+9.6)}} \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Autoformalization results on ProverQA, ProofWriter and ProntoQA. Gold-privileged rows show, in parentheses, the improvement over the corresponding non-gold run in each column. Bold numbers are the best-performing technique in the same setting.}
+\label{tab:autoformalization}
+\end{table}
