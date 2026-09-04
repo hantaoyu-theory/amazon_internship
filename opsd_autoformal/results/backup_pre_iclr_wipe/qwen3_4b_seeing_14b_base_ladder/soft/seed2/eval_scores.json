@@ -1,0 +1,21 @@
+{
+ "acc_per_step": {
+  "50": 70.0,
+  "100": 71.0,
+  "150": 74.0,
+  "200": 71.3,
+  "250": 71.3,
+  "300": 70.0,
+  "350": 76.0,
+  "400": 73.3
+ },
+ "peak": 76.0,
+ "peak_step": 350,
+ "objective": "soft_kl",
+ "policy": "off_policy",
+ "author_mode": "base_no_gold",
+ "teacher": "frozen_<A>_base_opd",
+ "seed": 2,
+ "temperature": 0,
+ "n_test": 300
+}

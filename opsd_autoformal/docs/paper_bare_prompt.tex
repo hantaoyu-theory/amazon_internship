@@ -1,0 +1,35 @@
+% ===== Item 3: exact BARE prompt with a ProverQA (Paloma) example (add to Sec 3) =====
+% Requires: \usepackage[most]{tcolorbox}
+\paragraph{Prompt format (\textsc{Bare}).}
+Students and the no-privilege teacher receive the \textsc{Bare} prompt shown below: the
+ProverQA-style ``\emph{is the following statement true, false, or uncertain?}'' preamble is
+removed, so the model is asked to \emph{formalize} a bare statement rather than to decide its
+truth (the solver decides truth). We use \textsc{Bare} for all autoformalization runs because it
+removes a system-vs-question contradiction and yields a higher, less-truncated formalization ceiling.
+
+\begin{tcolorbox}[colback=gray!4, colframe=gray!55!black, boxrule=0.5pt, arc=2pt,
+  left=6pt, right=6pt, top=4pt, bottom=4pt, fonttitle=\bfseries,
+  title={\textsc{Bare} prompt (a ProverQA instance; gold verdict: \textsc{False}).}]
+\small
+\textbf{System.} You translate a natural-language logical-reasoning problem into a first-order
+logic (FOL) formalization. You are given PREMISES (context) and a STATEMENT (the question's claim).
+Produce FOL for each premise and for the statement. Think step by step about the predicates,
+entities, quantifiers, and connectives, then output one fenced \texttt{fol} code block: one FOL
+formula per premise (one per line), then a final line \texttt{$\vdash$ \textless conclusion-FOL\textgreater}
+giving the FOL of the STATEMENT. Use standard FOL syntax:
+$\forall\ \exists\ \land\ \lor\ \lnot\ \rightarrow\ \leftrightarrow\ \oplus$, predicates like
+\texttt{likes(Alice, Bob)}, constants capitalized. Do NOT decide whether the statement is
+true---a solver does that. Just translate faithfully.
+
+\medskip
+\textbf{User.}\\
+PREMISES:\\
+If Paloma is attentive to details, then she understands lighting and visualizes compositions.
+If someone understands lighting, then they may not necessarily compose framing well, and vice versa.
+Paloma either buys quality equipment or has a creative vision.
+If Paloma has a creative vision, then she either understands lighting or can edit images, but not both.
+If Paloma travels extensively and has a good camera, then she can become a professional photographer.
+Paloma is detail-oriented. \emph{[$\dots$ 15 further premises omitted]}\\[3pt]
+STATEMENT to formalize: Paloma travels extensively.\\[3pt]
+Produce the FOL formalization (premise formulas, then \texttt{$\vdash$ conclusion}).
+\end{tcolorbox}

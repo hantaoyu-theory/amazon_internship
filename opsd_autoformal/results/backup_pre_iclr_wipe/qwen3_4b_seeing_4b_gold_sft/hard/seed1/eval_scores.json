@@ -1,0 +1,55 @@
+{
+ "acc_per_step": {
+  "50": 71.7,
+  "100": 80.0,
+  "150": 83.7,
+  "200": 85.7,
+  "250": 82.7,
+  "300": 83.7,
+  "350": 84.7,
+  "400": 83.7,
+  "450": 84.3
+ },
+ "peak": 85.7,
+ "peak_step": 200,
+ "n_ckpts_uploaded": 9,
+ "source": "ckpt_hardsft_4bstu_golddirect",
+ "reeval_peak": {
+  "peak_step": 200,
+  "orig_seed0": 85.7,
+  "reeval_seeds": {
+   "1": 82.3,
+   "2": 80.7,
+   "3": 83.7,
+   "4": 83.7
+  },
+  "all_runs": [
+   85.7,
+   82.3,
+   80.7,
+   83.7,
+   83.7
+  ],
+  "n_runs": 5,
+  "mean": 83.22,
+  "std": 1.66,
+  "min": 80.7,
+  "max": 85.7
+ },
+ "temp1.1_resample": {
+  "checkpoint": "checkpoint-200",
+  "temperature": 1.1,
+  "n_test": 300,
+  "per_seed": {
+   "1": 83.3,
+   "2": 80.0,
+   "3": 82.0,
+   "4": 78.0,
+   "5": 81.3
+  },
+  "mean": 80.92,
+  "std": 1.81,
+  "n_runs": 5
+ },
+ "seed": 1
+}

@@ -1,0 +1,117 @@
+{
+ "metric": "CF-763 faithfulness (verdict-changing counterfactuals, 763 items, committal=260 True/False)",
+ "student": "4b",
+ "author_privilege": "base",
+ "columns": "C1 model-Q / C2 base-after-seeing / C3 direct-soft-KL / C4 ladder(DPS)-soft-KL / C5 OPD",
+ "each_cell": "{overall, committal(n=260), n} or null if not run",
+ "table": {
+  "4b": {
+   "C1_model_quality": {
+    "overall": 79.2,
+    "committal": 69.3,
+    "n": 763
+   },
+   "C2_base_after_seeing": {
+    "overall": 80.6,
+    "committal": 70.4,
+    "n": 763
+   },
+   "C3_sft_soft": {
+    "overall": 75.6,
+    "committal": 65.2,
+    "n": 763
+   },
+   "C4_ladder_soft": {
+    "overall": 77.2,
+    "committal": 65.6,
+    "n": 763
+   },
+   "C5_opsd_soft": {
+    "overall": 76.9,
+    "committal": 67.0,
+    "n": 763
+   }
+  },
+  "8b": {
+   "C1_model_quality": {
+    "overall": 83.7,
+    "committal": 72.6,
+    "n": 763
+   },
+   "C2_base_after_seeing": {
+    "overall": 84.4,
+    "committal": 73.3,
+    "n": 763
+   },
+   "C3_sft_soft": {
+    "overall": 77.6,
+    "committal": 62.2,
+    "n": 763
+   },
+   "C4_ladder_soft": {
+    "overall": 77.1,
+    "committal": 64.1,
+    "n": 763
+   },
+   "C5_opsd_soft": {
+    "overall": 79.9,
+    "committal": 70.4,
+    "n": 763
+   }
+  },
+  "14b": {
+   "C1_model_quality": {
+    "overall": 87.8,
+    "committal": 78.5,
+    "n": 763
+   },
+   "C2_base_after_seeing": {
+    "overall": 88.1,
+    "committal": 80.0,
+    "n": 763
+   },
+   "C3_sft_soft": {
+    "overall": 81.5,
+    "committal": 70.0,
+    "n": 763
+   },
+   "C4_ladder_soft": {
+    "overall": 81.1,
+    "committal": 69.6,
+    "n": 763
+   },
+   "C5_opsd_soft": {
+    "overall": 79.7,
+    "committal": 67.8,
+    "n": 763
+   }
+  },
+  "32b": {
+   "C1_model_quality": {
+    "overall": 89.5,
+    "committal": 82.2,
+    "n": 763
+   },
+   "C2_base_after_seeing": {
+    "overall": 89.5,
+    "committal": 83.0,
+    "n": 763
+   },
+   "C3_sft_soft": {
+    "overall": 77.2,
+    "committal": 70.7,
+    "n": 763
+   },
+   "C4_ladder_soft": {
+    "overall": 75.6,
+    "committal": 70.7,
+    "n": 763
+   },
+   "C5_opsd_soft": {
+    "overall": 76.5,
+    "committal": 75.9,
+    "n": 763
+   }
+  }
+ }
+}

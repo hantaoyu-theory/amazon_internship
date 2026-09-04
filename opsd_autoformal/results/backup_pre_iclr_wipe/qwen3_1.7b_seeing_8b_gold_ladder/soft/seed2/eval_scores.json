@@ -1,0 +1,21 @@
+{
+ "acc_per_step": {
+  "50": 58.3,
+  "100": 69.3,
+  "150": 72.0,
+  "200": 73.3,
+  "250": 78.0,
+  "300": 79.0,
+  "350": 77.0,
+  "400": 80.7
+ },
+ "peak": 80.7,
+ "peak_step": 400,
+ "objective": "soft_kl",
+ "policy": "off_policy",
+ "teacher": "frozen_8b+gold_tier3",
+ "seed": 2,
+ "temperature": 0,
+ "n_test": 300,
+ "n_ckpts_uploaded": 8
+}

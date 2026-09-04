@@ -1,0 +1,67 @@
+{
+ "acc_per_step": {
+  "50": 69.7,
+  "100": 79.7,
+  "150": 84.7,
+  "200": 80.0,
+  "250": 82.3,
+  "300": 83.7,
+  "350": 81.3,
+  "400": 83.3
+ },
+ "peak": 84.7,
+ "peak_step": 150,
+ "n_ckpts_uploaded": 8,
+ "source": "ckpt_opsd_4bstu_gold_teacher4b",
+ "reeval_peak": {
+  "peak_step": 150,
+  "orig_seed0": 84.7,
+  "reeval_seeds": {
+   "1": 81.7,
+   "2": 82.3,
+   "3": 78.3,
+   "4": 83.3
+  },
+  "all_runs": [
+   84.7,
+   81.7,
+   82.3,
+   78.3,
+   83.3
+  ],
+  "n_runs": 5,
+  "mean": 82.06,
+  "std": 2.14,
+  "min": 78.3,
+  "max": 84.7
+ },
+ "temp1.1_resample": {
+  "checkpoint": "checkpoint-150",
+  "temperature": 1.1,
+  "n_test": 300,
+  "per_seed": {
+   "1": 79.0,
+   "2": 77.7,
+   "3": 78.3,
+   "4": 76.3,
+   "5": 78.7
+  },
+  "mean": 78.0,
+  "std": 0.95,
+  "n_runs": 5
+ },
+ "seed": 1,
+ "ood": {
+  "proofwriter": {
+   "overall": 89.3,
+   "committal": 90.6,
+   "n": 300
+  },
+  "folio": {
+   "overall": 49.3,
+   "committal": 40.3,
+   "n": 203
+  }
+ },
+ "ood_metric": "OOD overall/committal z3 acc (greedy temp0, peak in-domain ckpt); PW n=300(203 committal), FOLIO n=203(134 committal)"
+}

@@ -1,0 +1,160 @@
+{
+ "metric": "OOD (greedy temp0, peak in-domain ckpt), z3 answer_correct; each cell={overall,committal,n}",
+ "ood_sets": {
+  "proofwriter": {
+   "n": 300,
+   "n_committal": 203
+  },
+  "folio": {
+   "n": 203,
+   "n_committal": 134
+  }
+ },
+ "note": "each cell = OOD acc of the checkpoint with highest in-domain ProverQA eval score",
+ "results": {
+  "proofwriter": {
+   "4b:gold": {
+    "4b": {
+     "sft": {
+      "overall": 92.0,
+      "committal": 94.1,
+      "n": 300
+     },
+     "ladder": {
+      "overall": 87.7,
+      "committal": 90.1,
+      "n": 300
+     },
+     "opd": {
+      "overall": 88.7,
+      "committal": 90.6,
+      "n": 300
+     }
+    },
+    "8b": {
+     "sft": {
+      "overall": 88.7,
+      "committal": 92.1,
+      "n": 300
+     },
+     "ladder": {
+      "overall": 89.3,
+      "committal": 91.6,
+      "n": 300
+     },
+     "opd": {
+      "overall": 89.7,
+      "committal": 93.6,
+      "n": 300
+     }
+    },
+    "14b": {
+     "sft": {
+      "overall": 94.7,
+      "committal": 95.6,
+      "n": 300
+     },
+     "ladder": {
+      "overall": 93.7,
+      "committal": 95.1,
+      "n": 300
+     },
+     "opd": {
+      "overall": 95.0,
+      "committal": 96.6,
+      "n": 300
+     }
+    },
+    "32b": {
+     "sft": {
+      "overall": 93.0,
+      "committal": 93.1,
+      "n": 300
+     },
+     "ladder": {
+      "overall": 92.7,
+      "committal": 94.6,
+      "n": 300
+     },
+     "opd": {
+      "overall": 91.3,
+      "committal": 94.1,
+      "n": 300
+     }
+    }
+   }
+  },
+  "folio": {
+   "4b:gold": {
+    "4b": {
+     "sft": {
+      "overall": 50.7,
+      "committal": 41.8,
+      "n": 203
+     },
+     "ladder": {
+      "overall": 50.2,
+      "committal": 38.8,
+      "n": 203
+     },
+     "opd": {
+      "overall": 52.7,
+      "committal": 42.5,
+      "n": 203
+     }
+    },
+    "8b": {
+     "sft": {
+      "overall": 50.7,
+      "committal": 40.3,
+      "n": 203
+     },
+     "ladder": {
+      "overall": 51.7,
+      "committal": 42.5,
+      "n": 203
+     },
+     "opd": {
+      "overall": 55.2,
+      "committal": 46.3,
+      "n": 203
+     }
+    },
+    "14b": {
+     "sft": {
+      "overall": 51.7,
+      "committal": 42.5,
+      "n": 203
+     },
+     "ladder": {
+      "overall": 55.7,
+      "committal": 47.8,
+      "n": 203
+     },
+     "opd": {
+      "overall": 56.7,
+      "committal": 44.8,
+      "n": 203
+     }
+    },
+    "32b": {
+     "sft": {
+      "overall": 50.2,
+      "committal": 42.5,
+      "n": 203
+     },
+     "ladder": {
+      "overall": 52.2,
+      "committal": 44.8,
+      "n": 203
+     },
+     "opd": {
+      "overall": 49.3,
+      "committal": 38.1,
+      "n": 203
+     }
+    }
+   }
+  }
+ }
+}

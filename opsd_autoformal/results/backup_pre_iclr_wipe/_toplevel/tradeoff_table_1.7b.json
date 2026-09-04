@@ -1,0 +1,105 @@
+{
+  "note": "box = (distill acc, s_nll, trace quality%). direct/ladder s_nll = base-1.7B(student) surprise at trace tokens; opsd s_nll = teacher(author+gold) surprise at base rollout. opsd quality = author gold-trace z3 (teacher quality). all soft-KL seed1, n=200 for s_nll.",
+  "table": {
+    "1.7b": {
+      "direct": {
+        "acc": 67.7,
+        "s_nll": 0.3447,
+        "quality": 88.5,
+        "snll_kind": "student"
+      },
+      "ladder": {
+        "acc": 67.7,
+        "s_nll": 0.5644,
+        "quality": 87.0,
+        "snll_kind": "student"
+      },
+      "opsd": {
+        "acc": 63.7,
+        "s_nll": 0.338,
+        "quality": 88.5,
+        "snll_kind": "teacher"
+      }
+    },
+    "4b": {
+      "direct": {
+        "acc": 66.7,
+        "s_nll": 0.7161,
+        "quality": 95.5,
+        "snll_kind": "student"
+      },
+      "ladder": {
+        "acc": 80.3,
+        "s_nll": 0.5834,
+        "quality": 94.0,
+        "snll_kind": "student"
+      },
+      "opsd": {
+        "acc": 72.0,
+        "s_nll": 0.5067,
+        "quality": 95.5,
+        "snll_kind": "teacher"
+      }
+    },
+    "8b": {
+      "direct": {
+        "acc": 76.7,
+        "s_nll": 0.787,
+        "quality": 98.0,
+        "snll_kind": "student"
+      },
+      "ladder": {
+        "acc": 78.3,
+        "s_nll": 0.5907,
+        "quality": 95.0,
+        "snll_kind": "student"
+      },
+      "opsd": {
+        "acc": 74.0,
+        "s_nll": 0.5001,
+        "quality": 98.0,
+        "snll_kind": "teacher"
+      }
+    },
+    "14b": {
+      "direct": {
+        "acc": 76.3,
+        "s_nll": 0.8699,
+        "quality": 98.5,
+        "snll_kind": "student"
+      },
+      "ladder": {
+        "acc": 78.3,
+        "s_nll": 0.5972,
+        "quality": 94.5,
+        "snll_kind": "student"
+      },
+      "opsd": {
+        "acc": 77.0,
+        "s_nll": 0.5195,
+        "quality": 98.5,
+        "snll_kind": "teacher"
+      }
+    },
+    "32b": {
+      "direct": {
+        "acc": 65.7,
+        "s_nll": 0.9992,
+        "quality": 95.5,
+        "snll_kind": "student"
+      },
+      "ladder": {
+        "acc": 67.7,
+        "s_nll": 0.5936,
+        "quality": 92.0,
+        "snll_kind": "student"
+      },
+      "opsd": {
+        "acc": null,
+        "s_nll": 0.5347,
+        "quality": 95.5,
+        "snll_kind": "teacher"
+      }
+    }
+  }
+}

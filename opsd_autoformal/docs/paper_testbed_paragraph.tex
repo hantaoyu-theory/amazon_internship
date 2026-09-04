@@ -1,0 +1,21 @@
+% ===== Item 1: "Why autoformalization is an ideal testbed" (add to Sec 2.3 or the Introduction) =====
+\paragraph{Why autoformalization is an ideal testbed for privilege design.}
+Autoformalization is uniquely suited to studying \emph{what makes a good privilege} because it
+pairs an objective verifier with a rich, decomposable privilege space. First, correctness is
+decided by a symbolic solver rather than a noisy judge: every rollout yields a discrete
+\textsc{True}/\textsc{False}/\textsc{Unknown} verdict, so accuracy and pass$^4$ are exact and
+computed automatically. Second, the failure modes are \emph{discrete and diagnosable}---a formula
+is unparseable, drops a $\forall$, mistranslates an exclusive-or, or names one concept two
+ways---so we can attribute each wrong verdict to a specific cause and write a one-line instruction
+that targets it (Table~\ref{tab:errordecomp-1p7b}); in free-form generation these errors are
+entangled and hard to isolate. Third, and most important for our question, the \emph{same}
+formatting rules govern all three datasets, so we can construct source$\to$target pairs whose
+correct privilege is \emph{known to be shared} and directly measure whether a privilege
+transfers---exactly the property that separates a reusable instruction from instance-specific gold.
+Finally, both privilege types arise naturally within the same task (a gold FOL formula per instance
+vs.\ a dataset-level formatting rule), enabling a clean, controlled head-to-head under identical
+training and evaluation. We therefore view autoformalization not as a narrow application but as a
+controlled microcosm in which a general question about privilege transferability becomes
+measurable; we expect the qualitative finding---reusable rules transfer where instance-specific
+answers over-specialize---to extend to other structured-generation tasks with identifiable, shared
+failure modes.

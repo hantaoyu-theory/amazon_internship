@@ -1,0 +1,144 @@
+{
+ "metric": "CF-763 faithfulness (verdict-changing counterfactuals, 763 items, committal=260 True/False)",
+ "student": "1.7b",
+ "author_privilege": "gold",
+ "columns": "C1 model-Q / C2 base-after-seeing / C3 direct-soft-KL / C4 ladder(DPS)-soft-KL / C5 OPD",
+ "each_cell": "{overall, committal(n=260), n} or null if not run",
+ "table": {
+  "1.7b": {
+   "C1_model_quality": {
+    "overall": 84.8,
+    "committal": 89.3,
+    "n": 763
+   },
+   "C2_base_after_seeing": {
+    "overall": 90.7,
+    "committal": 83.7,
+    "n": 763
+   },
+   "C3_sft_soft": {
+    "overall": 60.7,
+    "committal": 52.6,
+    "n": 763
+   },
+   "C4_ladder_soft": {
+    "overall": 62.9,
+    "committal": 58.5,
+    "n": 763
+   },
+   "C5_opsd_soft": {
+    "overall": 59.1,
+    "committal": 49.3,
+    "n": 763
+   }
+  },
+  "4b": {
+   "C1_model_quality": {
+    "overall": 94.8,
+    "committal": 95.6,
+    "n": 763
+   },
+   "C2_base_after_seeing": {
+    "overall": 95.3,
+    "committal": 93.0,
+    "n": 763
+   },
+   "C3_sft_soft": {
+    "overall": 57.7,
+    "committal": 57.8,
+    "n": 763
+   },
+   "C4_ladder_soft": {
+    "overall": 79.8,
+    "committal": 75.2,
+    "n": 763
+   },
+   "C5_opsd_soft": {
+    "overall": 73.7,
+    "committal": 63.7,
+    "n": 763
+   }
+  },
+  "8b": {
+   "C1_model_quality": {
+    "overall": 96.5,
+    "committal": 96.7,
+    "n": 763
+   },
+   "C2_base_after_seeing": {
+    "overall": 94.4,
+    "committal": 93.0,
+    "n": 763
+   },
+   "C3_sft_soft": {
+    "overall": 77.7,
+    "committal": 66.7,
+    "n": 763
+   },
+   "C4_ladder_soft": {
+    "overall": 81.7,
+    "committal": 73.7,
+    "n": 763
+   },
+   "C5_opsd_soft": {
+    "overall": 80.5,
+    "committal": 67.8,
+    "n": 763
+   }
+  },
+  "14b": {
+   "C1_model_quality": {
+    "overall": 98.6,
+    "committal": 97.0,
+    "n": 763
+   },
+   "C2_base_after_seeing": {
+    "overall": 96.3,
+    "committal": 93.7,
+    "n": 763
+   },
+   "C3_sft_soft": {
+    "overall": 80.3,
+    "committal": 71.9,
+    "n": 763
+   },
+   "C4_ladder_soft": {
+    "overall": 81.9,
+    "committal": 72.2,
+    "n": 763
+   },
+   "C5_opsd_soft": {
+    "overall": 84.0,
+    "committal": 70.4,
+    "n": 763
+   }
+  },
+  "32b": {
+   "C1_model_quality": {
+    "overall": 98.2,
+    "committal": 97.4,
+    "n": 763
+   },
+   "C2_base_after_seeing": {
+    "overall": 96.1,
+    "committal": 93.7,
+    "n": 763
+   },
+   "C3_sft_soft": {
+    "overall": 69.1,
+    "committal": 55.9,
+    "n": 763
+   },
+   "C4_ladder_soft": {
+    "overall": 73.9,
+    "committal": 67.8,
+    "n": 763
+   },
+   "C5_opsd_soft": {
+    "overall": 78.5,
+    "committal": 63.7,
+    "n": 763
+   }
+  }
+ }
+}
