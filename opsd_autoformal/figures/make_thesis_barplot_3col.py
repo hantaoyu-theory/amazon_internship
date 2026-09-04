@@ -61,8 +61,8 @@ YIN, YOOD = (-20.0, 32.0), (-33.0, 15.0)         # extra bottom room so the larg
 LAB_IN, LAB_OOD = -15.0, -28.0                   # dataset-name label y (below where the big negative numbers hang)
 TICKS_IN, TICKS_OOD = [-10, 0, 10, 20, 30], [-30, -20, -10, 0, 10]
 
-def numcol(v):  # magnitude coloring: >5 green, <-5 red, else black
-    return GREEN if v > 5 else (RED if v < -5 else DARK)
+def numcol(v):  # magnitude coloring: >=5 green, <=-5 red, else black
+    return GREEN if v >= 5 else (RED if v <= -5 else DARK)
 
 def put(ax, x, d, s, color):  # place number just beyond the +/-1 SE whisker
     if d >= 0:
