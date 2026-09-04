@@ -29,6 +29,18 @@ def priv(c):
         if k in c: return v
     return "base"
 IDX = {(teach(e["cell"]), e["train_ds"], e["target"], priv(e["cell"])): e for e in S}
+# In-domain Qwen (4B/8B) bars use the SAME cache as Table 5 (Vampire pass^4; ProntoQA under CWA), so
+# the figure and Table 5 are identical. Olmo in-domain and all OOD cells keep the bootstrap _summary
+# means (error bars come from _summary throughout). Differences elsewhere are <=0.4 pp.
+_V = json.load(open("results/qwen3_indomain_p4_vampire.json"))
+_C = json.load(open("results/qwen3_indomain_p4_prontoCWA_full.json"))
+_PKEY = {"gold": "gold", "coref": "base_coref", "fadrop": "base_fadrop", "unpars": "base_syntax",
+         "fascope": "base_fascope", "xor": "base_xor", "base": "base"}
+for (_t, _tr, _tg, _p), _e in IDX.items():
+    if _t in ("4b", "8b") and _tr == _tg:  # in-domain Qwen cells only
+        _k = f"ProntoQA|{_t}|{_PKEY[_p]}|opd" if _tg == "ProntoQA" else f"{_tg}|{_t}|{_PKEY[_p]}|opd"
+        _src = _C.get(_k, {}).get("cwa_pass4") if _tg == "ProntoQA" else _V.get(_k, {}).get("vamp_pass4")
+        if _src is not None: _e["mean"] = _src
 def m(t, tr, tg, p): return IDX[(t, tr, tg, p)]["mean"]
 def dlt(t, tr, tg, p): return round(round(m(t, tr, tg, p), 1) - round(m(t, tr, tg, "base"), 1), 1)  # round-then-subtract (matches deck/screenshot)
 def se(t, tr, tg, p): return IDX[(t, tr, tg, p)]["se"]
