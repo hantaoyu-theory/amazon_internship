@@ -1,0 +1,814 @@
+id	length	line	formula	reading_note
+proverqa:medium:486:q	12	6	work_in_private_practice(Julio) ⊕ present_at_conferences(Julio)	P6 forbids both where the English permits both.
+proverqa:easy:117:q	10	1	∀x (¬take_responsibility(x) → (miss_opportunities(x) ⊕ fail_to_thrive(x)))	P1 forbids both where the English permits both.
+proverqa:hard:74:q	14	1	have_good_jump(Twinkle) ⊕ agile(Twinkle)	P1 forbids both where the English permits both.
+proverqa:hard:423:q	11	5	love_foreign_languages(Aileen) ⊕ appreciate_argentine_culture(Aileen)	P5 forbids both where the English permits both.
+proverqa:hard:94:q	23	21	value_privacy(Rio) ∨ passionate_about_cultivating_rare_fruits(Rio)	P21 uses an inclusive disjunction where the English requires exactly one alternative.
+proverqa:medium:430:q	13	12	find_inner_peace(Natalie) ∨ appreciate_beauty(Natalie)	P12 uses an inclusive disjunction where the English requires exactly one alternative.
+proverqa:hard:487:q	19	12	theoretically_sound(Kenna) ∨ have_real_world_impact(Kenna)	P12 uses an inclusive disjunction where the English requires exactly one alternative.
+proverqa:hard:126:q	19	18	support_terraforming(Andy) ∨ oppose_terraforming(Andy)	P18 uses an inclusive disjunction where the English requires exactly one alternative.
+proverqa:hard:464:q	25	11	archaeologist(Abraham) → (cultural_vandal(Abraham) ∨ treasure_preserver(Abraham))	P11 uses an inclusive disjunction where the English requires exactly one alternative.
+proverqa:hard:464:q	25	22	historian(Abraham) → (treasure_preserver(Abraham) ∨ grave_robber(Abraham))	P22 uses an inclusive disjunction where the English requires exactly one alternative.
+proverqa:hard:293:q	22	20	roam_free(Saeedi) ∨ follow_training(Saeedi)	P20 uses an inclusive disjunction where the English requires exactly one alternative.
+proverqa:hard:259:q	27	9	(perform_rumba(Aileen) ∨ dance_samba(Aileen)) → teach_dance(Aileen)	P9 uses an inclusive disjunction where the English requires exactly one alternative.
+proverqa:medium:9:q	6	3	coordinated(Colten) ∨ clumsy(Colten)	P3 uses an inclusive disjunction where the English requires exactly one alternative.
+proverqa:hard:147:q	13	8	stay_calm(Ashton) ⊕ work_under_pressure(Ashton)	P8 requires one of the two to hold. Mutual exclusion alone permits neither.
+proverqa:hard:481:q	16	5	∀x (ossify_body_parts(x) → (gain_protection(x) ⊕ lose_agility(x)))	P5 generalizes a claim about a named individual to every individual.
+proverqa:hard:207:q	18	13	∀x (have_strong_work_ethic(x) → (strategic_thinker(x) ⊕ demonstrate_leadership(x)))	P13 generalizes a claim about a named individual to every individual.
+proverqa:hard:200:q	17	15	∀x (study_ecology(x) → (advocate_for_sustainability(x) ∨ educate_others(x)))	P15 generalizes a claim about a named individual to every individual.
+proverqa:easy:38:q	11	10	∀x (challenge_status_quo(x) → (hold_unconventional_views(x) ∨ socialist(x)))	P10 generalizes a claim about a named individual to every individual.
+proverqa:hard:465:q	27	4	(enjoy_adventure(Bear) ∧ have_curiosity(Bear)) → try_new_routes(Bear)	P4 turns a general conditional into a statement about one constant.
+proverqa:easy:351:q	6	1	seek_truth(Someone) → (gather_evidence(Someone) ∧ conduct_thorough_research(Someone))	P1 turns a general conditional into a statement about one constant.
+proverqa:hard:74:q	14	3	(patient(Horse) ∧ respect_rider(Horse)) → stand_still(Horse)	P3 turns a general conditional into a statement about one constant.
+proverqa:hard:126:q	19	5	(believe_in_space_exploration(andy) ⊕ value_environmental_engineering(andy)) → support_terraforming(andy)	P5 excludes overlap from an ordinary disjunction.
+proverqa:easy:117:q	10	8	¬lack_focus(Emerson)	P8 reverses the polarity of the English claim.
+proverqa:easy:117:q	10	5	¬lack_focus(Austin)	P5 reverses the polarity of the English claim.
+proverqa:easy:14:q	4	4	uninspired(Beckham)	The query reverses the polarity of the English claim.
+proverqa:medium:410:q	7	6	∀x (value_stability(x) → (¬take_risks(x) ∧ ¬take_risks(x)))	P6 drops the reverse implication expressed by vice versa.
+proverqa:medium:160:q	7	6	(have_unique_interests(Hunky) ∨ (enjoy_learning(Hunky) ∧ admire_rare_items(Hunky))) → passionate_about_numismatics(Hunky)	P6 replaces valuing history and art with different conditions about learning and rare items.
+proverqa:medium:175:q	8	7	∀x ((see_new_trends(x) ∨ adapt_quickly(x)) → retool_skills(x))	P7 drops the separate update requirement.
+proverqa:hard:193:q	18	3	∀x ((control_elements(x) ⊕ read_minds(x)))	P3 asserts the antecedent and leaves out the special-powers consequence.
+proverqa:medium:288:q	5	4	∀x (have_beard(x) ∨ have_hair(x))	P4 omits the claim that having a beard implies having hair.
+proverqa:medium:288:q	5	4	∀x (have_beard(x) ⊕ have_hair(x))	P4 omits the claim that having a beard implies having hair.
+proverqa:easy:10:q	11	5	(environmentalist(Sasha) ⊕ respected_leader(Sasha))	P5 replaces the environmentalist or industrialist condition and leadership consequence with an XOR about being a leader.
+proverqa:medium:303:q	7	7	(study_futuristic_concepts(Rio) ∨ build_innovative_devices(Rio))	The query loses the implication from studying or building to becoming a visionary.
+proverqa:medium:8:q	11	8	(¬(explore_ecosystems(Zain) ⊕ research_biodiversity(Zain)) → study_plant_adaptations(Zain))	P8 negates an exclusive disjunction in place of the positive inclusive antecedent.
+proverqa:hard:478:q	18	18	insane(Silent_Patient)	The query treats Dayana and the Silent Patient as separate individuals.
+proverqa:hard:241:q	36	10	curious(Aurora) ∨ explore_new_ideas(Aurora)	P10 attributes Michelle’s alternatives to Aurora.
+proverqa:easy:38:q	11	2	(independent_thinker(Harley) ∧ independent_thinker(Adalynn)) → (socialist(Harley) ⊕ libertarian(Harley))	P2 reverses the rule and introduces Adalynn in the condition.
+proverqa:hard:393:q	24	15	(take_risks(Valery) ∨ follow_passion(Jaziel)) → achieve_success(Jaziel)	P15 switches the subject from Valery to Jaziel mid-rule.
+proverqa:hard:393:q	24	18	develop_creative_skills(Jaziel) ∨ explore_new_ideas(Jaziel)	P18 assigns Valery’s interests to Jaziel.
+proverqa:hard:193:q	18	13	have_ancient_knowledge(Ashley) ∨ unique_physical_features(Ashley)	P13 assigns Anne’s alternatives to Ashley.
+proverqa:medium:445:q	11	9	participate_in_wassail(Kiddo) ⊕ stay_indoors(Kiddo)	P9 substitutes Kiddo for Beckham.
+proverqa:hard:430:q	21	5	passionate_about_printing(Ada)	P5 substitutes Ada for Dennis.
+proverqa:hard:293:q	22	14	(listen_carefully(Dilan) ⊕ react_quickly(Dilan)) → follow_training(Dilan)	P14 describes Dilan instead of Saeedi.
+proverqa:hard:259:q	27	24	have_stage_experience(Bunny)	P24 gives Bunny the stage experience ascribed to Aileen.
+proverqa:easy:259:q	4	3	study_wildlife_habitats(Elisha) ∨ explore_underbrush(Elisha)	P3 restricts a general disjunction to Elisha.
+proverqa:hard:192:q	23	13	rare_breed(Julie) → have_campanulate_ears(Julie)	P13 substitutes Julie for Puppy in the rule about ears.
+proverqa:hard:192:q	23	13	rare_breed(Julie) → campanulate_ears(Julie)	P13 substitutes Julie for Puppy in the rule about ears.
+proverqa:medium:356:q	20	4	(save_money(Button) ∧ plan_trips(Button)) → own_vehicle(She)	P4 makes the owner a new individual called She rather than Button.
+proverqa:hard:237:q	19	16	¬compromise_values(Daisy)	P16 substitutes Daisy for Raiden.
+proverqa:hard:94:q	23	9	take_risks(Rio) ⊕ visionary(Rio)	P9 substitutes taking risks for being a practical thinker.
+proverqa:hard:455:q	24	11	educated(Amelie) → value_intellect(Amelie)	P11 reverses Amelie’s rule. Valuing intellect is the condition.
+proverqa:medium:354:q	12	3	∀x (have_extensive_knowledge(x) → (collaborate_with_peers(x) ∨ contribute_to_field(x)))	P3 replaces expertise with peer collaboration.
+proverqa:medium:354:q	12	4	expert_in_ancient_artifacts(Norah) → (make_groundbreaking_discovery(Norah) ⊕ earn_international_recognition(Norah))	P4 substitutes expertise in ancient artifacts for the named field of archaeology.
+proverqa:medium:452:q	12	8	(value_family_tradition(Caroline) ∨ prefer_close_social_circle(Caroline)) → may_marry_within_family(Caroline)	P8 conflates valuing privacy with valuing family tradition.
+proverqa:medium:452:q	12	8	(value_family_tradition(Caroline) ∨ prefer_close_social_circle(Caroline)) → marry_within_family(Caroline)	P8 conflates valuing privacy with valuing family tradition.
+proverqa:hard:351:q	22	17	∀x (persevering(x) → (fearful(x) ∧ take_risks(x)))	P17 replaces bravery with fear in the rule about perseverance.
+proverqa:medium:101:q	9	5	performer(Sawyer) ⊕ poet(Sawyer)	P5 substitutes being a performer for being a musician.
+proverqa:hard:465:q	27	1	(find_honey(Damon) ⊕ difficult_to_find_honey(Damon)) → enjoy_journey(Damon)	P1 loses the contrast between finding honey easily and with difficulty.
+proverqa:medium:206:q	12	2	examine_predators(Ronan)	P2 replaces parasites with predators.
+proverqa:medium:370:q	11	4	have_long_snout(Huxley) → (follow_voice_commands(Huxley) ⊕ respond_to_hand_signals(Huxley))	P4 replaces the search dog condition with a long snout.
+proverqa:medium:263:q	13	8	care_about_environment(Astasia) → (study_damselflies(Astasia) ⊕ teach_at_university(Ben))	P8 changes Anastasia to Ben.
+proverqa:hard:464:q	25	14	preserve_artifacts(Abraham) → (explore_historical_sites(Abraham) ⊕ respect_cultural_sites(Abraham))	P14 replaces exploitation with exploration.
+proverqa:hard:89:q	14	1	have_noble_character(Wesson) → (perform_selfless_act(Wesson) ⊕ perform_selfless_act(Wesson))	P1 omits being considered a hero as an alternative to performing selfless acts.
+proverqa:hard:89:q	14	1	have_noble_character(Wesson) → (perform_selfless_act(Wesson) ⊕ perform_heroic_act(Wesson))	P1 omits being considered a hero as an alternative to performing selfless acts.
+proverqa:hard:89:q	14	1	have_noble_character(Wesson) → (perform_selfless_acts(Wesson) ⊕ stay_under_radar(Wesson))	P1 omits being considered a hero as an alternative to performing selfless acts.
+proverqa:hard:259:q	27	25	teach_dance(Bunny) → (love_salsa(Bunny) ⊕ love_waltz(Bunny))	P25 replaces enjoying tango with loving waltz.
+proverqa:hard:223:q	14	10	have_perfectionism(Say) → (set_high_standards(Say))	P10 reverses the implication from high standards to perfectionism.
+proverqa:hard:223:q	14	10	have_perfectionism(Say) → set_high_standards(Say)	P10 reverses the implication from high standards to perfectionism.
+proverqa:hard:101:q	26	8	have_career_interest(Lilian)	P8 replaces curiosity with a career interest.
+proverqa:hard:101:q	26	25	(¬(collaborate_with_colleagues(Lilian) ⊕ mentor_students(Lilian)) → advance_field(Lilian))	P25 negates the required exclusive condition for advancing her field.
+proverqa:hard:73:q	17	7	support_human_rights(Lilly) ⊕ promote_social_justice(Lilly)	P7 disallows both actions though the qualification only says overlap is unnecessary.
+proverqa:hard:100:q	19	3	∀x (have_vocal_cords(x) → (can_sing(x) → have_vocal_cords(x)))	P3 makes the vocal cords rule tautological by adding its conclusion as a condition.
+proverqa:easy:176:q	3	1	∀x ((make_groundbreaking_discovery(x) → challenge_conventional_wisdom(x)) ∧ earn_lasting_recognition(x))	P1 gives recognition to everyone regardless of discovery.
+proverqa:hard:241:q	36	1	(have_uncertainty(Alia) ⊕ think_outside_box(Alia)) → able_to_find_unique_solutions(Alia)	P1 changes embracing uncertainty to having uncertainty.
+proverqa:hard:441:q	28	8	become_symbol_of_elegance(Kohen) → prized_by_jenkins(Kohen)	P8 reverses the rule from being prized to becoming a symbol of elegance.
+proverqa:hard:116:q	19	9	organized(Alexia) → (productive(Alexia) ⊕ ¬stress_free(Alexia))	P9 negates being stress-free inside the exclusive alternative.
+proverqa:hard:116:q	19	9	organize(Alexia) → (productive(Alexia) ⊕ ¬stress_free(Alexia))	P9 negates being stress-free inside the exclusive alternative.
+proverqa:medium:263:q	13	12	research_insects(Anastasia) → (advocate_for_conservation(Anastasia) ∨ (study_damselflies(Anastasia) ∧ advocate_for_conservation(Anastasia)))	P12 rules out studying damselflies alone as the only consequence.
+proverqa:hard:182:q	17	13	have_curiosity(Joshua) → (pursue_advanced_degree(Joshua) ∧ (have_passion_for_learning(Joshua) ∧ passionate_about_nature(Joshua)))	P13 adds passion about nature to the consequences of curiosity.
+proverqa:medium:175:q	8	7	∀x ((see_new_trends(x) ∨ adapt_quickly(x)) → (retool(x) ∨ update_skills(x)))	P7 permits just one of retooling and updating skills when both are required.
+proverqa:hard:192:q	23	2	have_small_size(Puppy) ∨ have_distinct_sound(Puppy)	P2 loses the consequence about a rare breed and asserts just its condition.
+proverqa:medium:304:q	13	3	∀x (specialize_in_marine_life(x) ∨ (investigate_ocean(x) ∨ analyze_aquatic_life(x)))	P3 disjoins the condition with marine specialization instead of expressing the rule.
+proverqa:easy:10:q	11	5	(even_environmentalist(Sasha) ⊕ respected_leader(Sasha))	P5 loses the industrialist condition and leadership consequence.
+proverqa:hard:207:q	18	16	(strategic_thinker(Jase) ⊕ demonstrate_leadership(Jase))	P16 removes the condition on Jase’s work ethic.
+proverqa:hard:73:q	17	8	∀x (support_human_rights(x) ∨ promote_social_justice(x))	P8 generalizes the assertion about a named individual to everyone.
+proverqa:hard:135:q	17	11	∀x ((set_style_standards(x) ⊕ follow_trends(x)) → creative(x))	P11 generalizes the assertion about a named individual to everyone.
+proverqa:easy:259:q	4	3	∀x ((study_wildlife_habitats(x) ∨ explore_underbrush(x)) ∧ ¬(study_wildlife_habitats(x) ⊕ explore_underbrush(x)))	P3 pairs an inclusive OR with a negated XOR, requiring both activities.
+proverqa:easy:221:q	6	4	adapt_to_societal_changes(Addilynn) ⊕ adapt_to_societal_changes(Houston)	P4 replaces rejection of modern technology with adaptation by Houston.
+proverqa:medium:430:q	13	8	create_inspirational_art(Shane)	P8 assigns Natalie’s creation of inspirational art to Shane.
+proverqa:hard:393:q	24	15	(take_risks(Jaziel) ∨ follow_passion(Jaziel)) → achieve_success(Jaziel)	P15 replaces Valery with Jaziel throughout the conditional.
+proverqa:hard:382:q	10	3	listen_to_others(Myla) → (value_feedback(Myla) ⊕ down_to_earth(Myla))	P3 permits only one of two required consequences.
+proverqa:easy:331:q	6	4	value_connection(Gabrielle) → (enjoy_cooking(Gabrielle) ⊕ love_hosting_friends(Gabrielle))	P4 permits only one of two required consequences.
+proverqa:hard:498:q	19	12	∀x (suffer_injuries(x) → (face_obstacles(x) ⊕ develop_resilience(x)))	P12 permits only one of two required consequences.
+proverqa:hard:94:q	23	9	practical_thinker(Rio) ∨ visionary(Rio)	P9 permits both roles despite an explicit exclusion.
+proverqa:hard:129:q	36	35	(investigate_truth(Gavin) ⊕ challenge_status_quo(Gavin)) → spark_crusial_conversations(Gavin)	P35 replaces raising awareness with investigating the truth.
+proverqa:hard:455:q	24	11	educated(Amelie) → value_knowledge(Amelie)	P11 reverses the implication from valuing intellect to being educated.
+proverqa:hard:86:q	23	8	intelligent(Kehlani) → (have_stealth(Kehlani) ⊕ camouflaged(Kehlani))	P8 replaces the carnivore condition with intelligence.
+proverqa:hard:194:q	17	8	have_practical_experience(Payton) ∨ passionate_about_research(Payton)	P8 substitutes practical experience for knowledge of marine life.
+proverqa:hard:287:q	17	10	fast_learner(Noel) ⊕ communicate_effectively(Noel)	P10 substitutes fast learning for intelligence.
+proverqa:hard:101:q	26	14	∀x (scientist(x) → (develop_new_theories(x) ∨ conduct_experiments(x)))	P14 fails to entail improved understanding under either scientific activity.
+proverqa:hard:487:q	19	13	passionate(Kenna)	P13 asserts passion instead of enjoyment of problem solving.
+proverqa:medium:71:q	7	5	work_hard(Arlette)	P5 replaces making an impact with working hard.
+proverqa:hard:241:q	36	7	(pursue_passions(Michelle) ⊕ write_poetry(Michelle)) → bring_joy_to_adults(Michelle)	P7 substitutes pursuing passions for playing an instrument.
+proverqa:medium:384:q	7	2	∀x (scientist(x) → entomologist(x))	P2 loses the requirement for a scientist to study insects.
+proverqa:medium:427:q	15	2	value_privacy(Joey) ∨ have_extroverted(Joey)	P2 attributes extroversion in place of introversion.
+proverqa:hard:178:q	25	9	work_independently(Brendan) → value_freedom(Brendan)	P9 reverses the implication from valuing freedom to working independently.
+proverqa:hard:372:q	23	20	empathetic(Renata) ⊕ credible(Renata) → influential(Renata)	P20 replaces being charismatic with being empathetic.
+proverqa:hard:182:q	17	12	gain_experience(Joshua)	P12 substitutes gaining experience for developing skills.
+proverqa:easy:136:q	5	4	∀x (follow_structured_approach(x) ⊕ have_innovative_ideas(x))	P4 makes the exclusion mandatory though the wording explicitly makes it optional.
+proverqa:easy:184:q	5	4	∀x (have_disability(x) ⊕ ¬able_to_work(x))	P4 replaces able-bodied with an inability to work.
+proverqa:hard:129:q	36	28	∀x (have_passion(x) → (tenacious(x) ∧ report_investigatively(x)))	P28 extends Eduardo’s conditional to everyone.
+proverqa:medium:354:q	12	6	publish_research(Norah)	P6 asserts publication without the consequent about recognition and awards.
+proverqa:hard:223:q	14	10	have_perfectionism(Shay) → (set_high_standards(Shay))	P10 reverses the high standards rule for Shay.
+proverqa:hard:487:q	19	15	∀x (write_code(x) → software_engineer(x))	P15 extends a conditional about Caroline to everyone.
+proverqa:medium:360:q	10	10	tend_to_dangleberries(Rio) → bring_joy(Rio)	The query leaves playing pranks out of the condition for joy.
+proverqa:hard:100:q	19	3	∀x ((have_vocal_cords(x) → (sing(x) → have_vocal_cords(x))))	P3 makes the rule about vocal cords tautological.
+proverqa:hard:393:q	24	17	turn_unique_interest_into_art(Jaziel) ⊕ keep_private(Jaziel)	P17 substitutes Jaziel for Valery.
+proverqa:hard:465:q	27	1	enjoy_journey(Damon) → (find_honey(Damon) ⊕ have_easy_find_honey(Damon))	P1 reverses the direction of the implication about enjoying the journey.
+proverqa:medium:334:q	13	9	appreciate_aesthetics(Fallon)	P9 asserts appreciation of aesthetics in place of a disjunction with precision.
+proverqa:hard:454:q	18	11	∀x ((entrepreneur(x) → (take_calculated_risks(x) ⊕ have_adaptive_nature(x))) ∧ (have_strong_vision(x) ⊕ connect_with_others(x)))	P11 extends Lala’s conditional to everyone and adds an unconditional choice.
+proverqa:hard:278:q	16	10	principled(Luca)	P10 assigns Isabella’s principled nature to Luca.
+proverqa:medium:160:q	7	3	enjoy_learning(Hunky) → passionate_about_numismatics(Hunky)	P3 removes admiration of rare items from the joint condition.
+proverqa:medium:175:q	8	7	∀x ((see_new_trends(x) ∨ adapt_quickly(x)) → (retool(x) ⊕ update_skills(x)))	P7 makes retooling and updating skills exclusive, rather than retaining both.
+proverqa:hard:74:q	14	1	achieve_high_jumps(Twinkle) ⊕ agile(Twinkle)	P1 rules out the expressly permitted overlap in agility and high jumps.
+proverqa:hard:100:q	19	15	∀x (mimic_sounds(x) ⊕ understand_context(x))	P15 uses XOR for a pair of alternatives that explicitly permit overlap.
+proverqa:hard:209:q	14	7	∀x (work_under_pressure(x) → (exercise_self_control(x) ⊕ think_cautiously(x)))	P7 uses XOR for a pair of alternatives that explicitly permit overlap.
+proverqa:easy:202:q	5	2	speak_more_than_one_language(Mae) ⊕ value_cultural_diversity(Mae)	P2 uses XOR for a pair of alternatives that explicitly permit overlap.
+proverqa:easy:449:q	6	2	care_about_nature(Allyson) → (raise_awareness(Allyson) ⊕ reduce_plastic_use(Allyson))	P2 uses XOR for a pair of alternatives that explicitly permit overlap.
+proverqa:hard:464:q	25	23	disregard_rules(Abraham) → (exploit_historical_sites(Abraham) ⊕ face_consequences(Abraham))	P23 uses XOR for a pair of alternatives that explicitly permit overlap.
+proverqa:hard:423:q	11	5	love_foreign_languages(Aileen) ⊕ appreciate_argetine_culture(Aileen)	P5 uses XOR for a pair of alternatives that explicitly permit overlap.
+proverqa:medium:303:q	7	5	solve_complex_problems(Rio) ⊕ push_boundaries(Rio)	P5 drops the implication about becoming a visionary.
+proverqa:hard:94:q	23	19	public_figure(Mara) → (enjoy_socializing(Mara) ⊕ ¬value_privacy(Mara))	P19 negates the privacy alternative about Mara.
+proverqa:hard:129:q	36	28	dedicated(Eduardo) → (tenacious(Eduardo) ∧ report_investigatively(Eduardo))	P28 replaces Eduardo’s passion with dedication.
+proverqa:hard:455:q	24	11	value_intellect(Amelie)	P11 states a value without its conditional consequence of education.
+proverqa:hard:241:q	36	25	curious(Michelle) ⊕ explore_new_ideas(Michelle) → open_minded(Michelle)	P25 replaces learning and embracing change with curiosity and exploring ideas.
+proverqa:hard:116:q	19	9	organized(Alexia) → (productive(Alexia) ⊕ ¬productive(Alexia))	P9 replaces being stress-free with the negation of productivity.
+proverqa:easy:375:q	8	1	ignore_criticicism(Allyson) ∨ follow_intuition(Allyson) → stay_true_to_vision(Allyson)	P1 limits a general statement about anyone to Allyson.
+proverqa:medium:168:q	8	2	assess_situation(Mason) → set_realistic_goals(Mason)	P2 drops evaluating options as a sufficient condition for setting goals.
+proverqa:hard:293:q	22	9	follow_training(Saeedi)	P9 asserts following training and leaves out the alternative of performing tricks.
+proverqa:hard:215:q	16	1	(read_widely(Samantha) ⊕ attend_seminars(Samantha)) → (read_widely(Samantha) ⊕ attend_seminars(Samantha))	P1 repeats the condition as its own consequence instead of inferring formal education.
+proverqa:medium:356:q	20	5	enjoy_exploring(Alana) ⊕ free_spirited(Alana)	P5 replaces Maya with Alana.
+proverqa:medium:230:q	10	2	(investigate_symptoms(X) ⊕ examine_tissues(X)) → study_diseases(X)	P2 restricts the general rule to one constant.
+proverqa:hard:74:q	14	3	(patient(Twinkle) ∧ respect_rider(Twinkle)) → stand_still(Twinkle)	P3 restricts the general rule to one constant.
+proverqa:medium:370:q	11	3	respond_to_hand_signals(Huxley) ⊕ obey_commands(Huxley)	P3 forbids the stated possible overlap.
+proverqa:easy:259:q	4	3	∀x (study_wildlife_habitats(x) ⊕ explore_underbrush(x))	P3 forbids the stated possible overlap.
+proverqa:medium:303:q	7	5	(solve_complex_problems(Rio) ⊕ push_boundaries(Rio)) → become_visionary(Rio)	P5 excludes the case where both events occur although the disjunction is inclusive.
+proverqa:hard:464:q	25	11	archaeologist(Abraham) → (cultural_vandal(Abraham) ∨ protect_treasure_preserver(Abraham))	P11 permits overlap where the text forbids it.
+proverqa:easy:38:q	11	2	(independent_thinker(Harley) ↔ (socialist(Harley) ⊕ libertarian(Harley)))	P2 adds a converse to a one-way implication.
+proverqa:easy:38:q	11	6	socialist(Adalynn) ↔ advocate_economic_equality(Adalynn)	P6 adds a converse to a one-way implication.
+proverqa:easy:477:q	4	4	(witness_devastation(Rosalina) ∨ rescue_lives(Rosalina))	The query states only the alternatives and removes their consequence of earned respect.
+proverqa:hard:455:q	24	11	educated(Amelie)	P11 asserts education outright instead of making it conditional.
+proverqa:medium:8:q	11	10	have_career_in_science(Zain) → (research_biodiversity(Zain) ∧ pursue_sustainability(Zain))	P10 requires both research and sustainability in place of alternatives.
+proverqa:hard:94:q	23	13	∀x ((follow_them_and_help_others(x) → inspirational(x)))	P13 loses the separate condition of following one’s dreams.
+proverqa:hard:393:q	24	1	develop_creative_skills(Andrew) ∨ explore_new_ideas(Jaziel)	P1 switches the second alternative from Andrew to Jaziel.
+proverqa:easy:259:q	4	3	study_wildlife_habitats(Other_person) ⊕ explore_underbrush(Other_person)	P3 replaces the general statement with a choice about a single new individual and disallows both.
+proverqa:hard:215:q	16	6	∀x (self_teach(Samantha) → (read_wide(x) ∨ learn_through_apprenticeship(x)))	P6 tests Samantha’s background in a rule about every self-taught person.
+proverqa:easy:351:q	6	6	¬have_firsthand_experience(Malcolm)	The query replaces Maxton with Malcolm.
+proverqa:medium:430:q	13	7	creative_talent(Natalie)	P7 assigns Shane’s talent to Natalie.
+proverqa:medium:366:q	18	9	¬participate_in_academic_conferences(Noel)	P9 changes Mauricio’s lack of participation to Noel’s.
+proverqa:hard:193:q	18	13	have_ancient_knowledge(Ashley) ⊕ have_unique_physical_features(Ashley)	P13 attributes Anne’s alternatives to Ashley.
+proverqa:hard:372:q	23	19	(have_jargon(Devon) ⊕ use_complex_vocabulary(Devon)) → appear_intelligent(Devon)	P19 changes Ryker to Devon.
+proverqa:hard:129:q	36	34	think_critically(Gavin)	P34 assigns Eduardo’s critical thinking to Gavin.
+proverqa:medium:410:q	7	6	∀x (value_stability(x) → (¬take_risks(x) ∧ take_risks(x)))	P6 makes valuing stability imply both taking and avoiding risks.
+proverqa:medium:410:q	7	6	∀x (value_stability(x) → ¬take_risks(x))	P6 leaves out the implication in the opposite direction.
+proverqa:hard:147:q	13	8	stay_calm(Ashton) → (work_under_pressure(Ashton) ⊕ think_creatively(Ashton))	P8 adds a creativity alternative and fails to express mutual exclusion.
+proverqa:hard:287:q	17	12	conduct_research(Noel) → (have_good_memory(Noel) ∨ retain_information(Noel))	P12 replaces uncovering secrets with retaining information.
+proverqa:hard:287:q	17	10	fast_learn(Novel) ⊕ communicate_effectively(Novel)	P10 replaces intelligence with fast learning, a distinct property in this question.
+proverqa:medium:103:q	10	6	(conserve_resources(Natalie) ⊕ reduce_waste(Natalie)) → appreciate_beauty(Natalie)	P6 substitutes appreciating beauty for the environmental property.
+proverqa:medium:387:q	10	5	∀x ((respect_different_cultures(x) ∨ appreciate_individual_difficulties(x)) → value_diversity(x))	P5 confuses differences between people with individual difficulties.
+proverqa:easy:38:q	11	6	socialist(Adalynn) → advocate_economic_equality(Adalynn)	P6 reverses the implication from advocating equality to being socialist.
+proverqa:hard:72:q	15	12	develop_efficient_os(Bennett) ∨ advance_ai(Bennett)	P12 replaces software improvement with advancing AI.
+proverqa:easy:14:q	4	4	¬inspired(Beckham)	The query negates inspired in place of uninspired, changing the polarity of the property.
+proverqa:medium:206:q	12	5	specialize_in_beneficial_insects(Ronan) → protect_ecosystem(Ronan)	P5 reverses the ecosystem protection rule.
+proverqa:hard:178:q	25	19	¬make_groundbreaking_discoveries(Brendan)	P19 changes advancing scientific knowledge to making discoveries, a distinct property here.
+proverqa:hard:178:q	25	8	(study_unique_species(Brendan) ⊕ cultivate_rare_flowers(Brendan)) → make_groundbreaking_discoveries(Brendan)	P8 changes being a renowned botanist to making groundbreaking discoveries.
+proverqa:hard:464:q	25	5	exploit_historical_sites(Abraham) → (protect_heritage(Abraham) ∨ protect_heritage(Abraham))	P5 duplicates heritage protection and omits the vandal alternative.
+proverqa:hard:182:q	17	13	have_curiosity(Joshua) → (passionate_about_nature(Joshua) ∧ pursue_advanced_degree(Joshua))	P13 replaces passion for learning with passion for nature.
+proverqa:medium:175:q	8	5	(retrain(Amarie) ∧ adapt_quickly(Amarie)) → (stay_relevant(Amarie) ⊕ innovate_business(Amarie))	P5 conflates adapting skills with adapting quickly.
+proverqa:hard:478:q	18	18	insane(Silent_Patient) ∧ sane(Dayana)	The query separates the Silent Patient from Dayana and makes Dayana sane.
+proverqa:hard:194:q	17	13	(learn_from_mistakes(Payton) ⊕ read_scientific_articles(Payton)) → knowledgeable_about_marine_life(Payton)	P13 replaces ocean exploration with learning from mistakes.
+proverqa:medium:484:q	9	3	conduct_research(Charley)	P3 asserts research and omits the option of teaching.
+proverqa:hard:487:q	19	11	software_engineer(Kenna) → (have_theoretically_sound(Kenna) ⊕ have_real_world_impact(Kenna))	P11 substitutes real-world impact for practical experience.
+proverqa:hard:465:q	27	1	find_honey(Damon) → enjoy_journey(Damon)	P1 omits the distinction between easy and difficult as the stated condition.
+proverqa:hard:465:q	27	1	enjoy_journey(Damon) → (find_honey(Damon) ⊕ find_honey(Damon))	P1 reverses the rule and uses an XOR of identical predicates.
+proverqa:medium:304:q	13	3	∀x (biologist(x) → (investigate_ocean(x) ∨ analyze_aquatic_life(x)))	P3 fails to infer specialization in marine life from either activity.
+proverqa:hard:372:q	23	20	empathetic(Renata) → (credible(Renata) ⊕ charismatic(Renata))	P20 mistakes the antecedent and conclusion of Renata’s influence rule.
+proverqa:medium:160:q	7	1	have_unique_interests(Hunky) ∨ (have_history(Hunky) ∧ have_art(Hunky))	P1 weakens the history and art fact into a disjunction with having unique interests.
+proverqa:hard:241:q	36	1	embrace_uncertainty(Alia) ⊕ think_outside_box(Alia)	P1 asserts the antecedent alone and omits the implication and its consequence.
+proverqa:medium:69:q	7	1	face_challenges(Justin) ⊕ overcome_obstacles(Justin)	P1 asserts the antecedent alone and omits the implication and its consequence.
+proverqa:easy:165:q	5	2	(work_diligently(Emmett) ⊕ pay_attention_to_details(Emmett))	P2 asserts the antecedent alone and omits the implication and its consequence.
+proverqa:hard:455:q	24	11	educated(Amelie) ↔ value_knowledge(Amelie)	P11 adds a converse to the education rule and substitutes knowledge for intellect.
+proverqa:hard:193:q	18	9	∀x ((have_unique_physical_features(x) ∨ possess_special_powers(x)) → play_protective_role(x))	P9 generalizes the rule about Shorty to every individual.
+proverqa:medium:288:q	5	4	∀x ((have_beard(x) ∨ have_hair(x)) ⊕ (have_beard(x) → have_hair(x)))	P4 uses XOR between two required conditions, preventing them holding together.
+proverqa:medium:303:q	7	1	((create_blueprint(Rio) ⊕ design_prototype(Rio)) → become_visionary(Rio))	P1 changes Bryson to Rio.
+proverqa:hard:181:q	22	8	seek_perfection(Noel) ⊕ find_moments_of_beauty(Noel)	P8 changes Kaitlyn to Noel.
+proverqa:medium:445:q	11	9	participate_in_wassail(Kiddo) ⊕ stay_indoors_during_wassail(Kiddo)	P9 changes Beckham to Kiddo.
+proverqa:hard:207:q	18	11	have_strong_work_ethic(Jase)	P11 changes Avalynn to Jase.
+proverqa:hard:94:q	23	11	practical_thinker(Rio) ⊕ visionary(Rio)	P11 gives Mara’s alternatives to Rio.
+proverqa:hard:293:q	22	16	roam_free(Dilan) ⊕ follow_training(Dilan)	P16 substitutes Dilan for Fiona.
+proverqa:hard:478:q	18	18	insane(Static)	The query substitutes a new constant Static for Dayana.
+proverqa:hard:192:q	23	19	excitable(Puppy) → high_pitched_bark(Puppy)	P19 applies Julie’s rule to Puppy.
+proverqa:hard:181:q	22	11	passionate_artist(Dallas) → (seek_perfection(Dallas) ⊕ strive_for_recognition(Dallas))	P11 replaces demanding high standards with recognition seeking and drops the conjunction.
+proverqa:easy:14:q	4	4	creative(Beckham)	The query replaces the denial of being uninspired with a claim of creativity.
+proverqa:easy:93:q	6	6	environmentally_indifferent(Reign)	The query reverses Reign’s negative assertion of environmental indifference.
+proverqa:medium:480:q	12	1	((lecture_globally(Devin) ⊕ write_best_sellers(Devin)) → internationally_recognized(Devin))	P1 restricts the general rule to Devin.
+proverqa:medium:325:q	10	9	∀x ((explore_cities(x) ∨ take_up_hobbies(x)) → try_new_things(x))	P9 incorrectly permits both activities in the condition.
+proverqa:easy:38:q	11	6	socialist(Adalynn) → advocate_for_economic_equality(Adalynn)	P6 reverses Adalynn’s economic equality rule.
+proverqa:medium:414:q	8	5	(examine_environmental_impact(Brinley) ⊕ lead_laboratory_teams(Brinley)) → focused_on_microbiology(Brinley)	P5 substitutes environmental impact for publishing research papers.
+proverqa:hard:465:q	27	25	have_curiosity(Pooh) → (find_honey_quickly(Pooh) ⊕ find_honey_easy(Pooh))	P25 substitutes curiosity for love of nature.
+proverqa:hard:441:q	28	19	have_intimidating_appearance(Kohen) → have_large_build(Kohen)	P19 reverses the implication from a large build to an intimidating appearance.
+proverqa:hard:193:q	18	6	have_unique_physical_features(Ashley) → play_protecing_role(Ashley)	P6 loses the sufficient condition of possessing special powers.
+proverqa:easy:221:q	6	1	reject_moderate_technology(Addilynn) → find_solace_in_traditions(Addilynn)	P1 changes modern technology to moderate technology.
+proverqa:easy:136:q	5	4	∀x ((follow_structured_approach(x) ⊕ have_innovative_ideas(x)) ⊕ ¬must_follow_structured_approach(x))	P4 adds a new necessity predicate and applies XOR to it, losing the ordinary disjunction.
+proverqa:medium:486:q	12	9	work_in_private_practice(Julio) ∨ present_at_conferences(Julio)	P9 transfers Karla’s alternatives to Julio.
+proverqa:hard:73:q	17	8	∀x ((support_human_rights(x) ∨ promote_social_judgment(x)) → (support_human_rights(x) ∨ promote_social_judgment(x)))	P8 turns a claim about Lovie into a tautology.
+proverqa:hard:393:q	24	17	turn_into_art(Jaziel) ⊕ keep_private(Jaziel)	P17 substitutes Jaziel for Valery.
+proverqa:hard:441:q	28	5	∀x ((agile(x) ∨ have_speed(x)) → perform_well(x))	P5 replaces athleticism with performing well.
+proverqa:medium:445:q	11	9	participate_in_wassail(Kiddo) ⊕ stay_in_doors(Kiddo)	P9 changes Beckham to Kiddo in the wassail rule.
+proverqa:hard:372:q	23	19	(speak_jargon(Chanel) ⊕ use_complex_vocabulary(Chanel)) → appear_intellectual(Chanel)	P19 assigns Ryker’s conditional to Chanel.
+proverqa:hard:464:q	25	11	archaeologist(Abraham) → (cultural_vandal(Abraham) ⊕ treasure_looter(Abraham))	P11 replaces a treasure preserver with a treasure looter.
+proverqa:medium:175:q	8	5	(retrain(Amar) ∧ adapt_quickly(Amar)) → (stay_relevant(Amar) ⊕ innovate_business(Amar))	P5 substitutes adapting quickly for adapting skills.
+proverqa:medium:356:q	20	5	enjoy_exploring(Alana) ∨ free_spirited(Alana)	P5 assigns Maya’s alternatives to Alana.
+proverqa:easy:297:q	3	1	respected_community_leader(Samuel) → (preserve_cultural_traditions(Samuel) ∧ share_wisdom(Samuel))	P1 replaces a general conditional with a rule about one named individual.
+proverqa:medium:480:q	12	1	lecture_global(Devin) ⊕ write_best_sellers(Devin) → become_internationally_recognized(Devin)	P1 replaces a general conditional with a rule about one named individual.
+proverqa:easy:176:q	3	1	make_groundbreaking_discovery(Ernesto) → (challenge_conventional_wisdom(Ernesto) ∧ earn_lasting_recognition(Ernesto))	P1 replaces a general conditional with a rule about one named individual.
+proverqa:medium:101:q	9	1	practice_waltz(Sawyer) ⊕ master_tango(Sawyer) → have_good_dance_skills(Sawyer)	P1 replaces a general conditional with a rule about one named individual.
+proverqa:hard:135:q	17	1	passionate(Johanna) → (push_boundaries(Johanna) ∧ experimental_approach(Johanna))	P1 replaces a general conditional with a rule about one named individual.
+proverqa:easy:375:q	8	1	ignore_criticism(Allyson) ∨ follow_intuition(Allyson) → stay_true_to_vision(Allyson)	P1 replaces a general conditional with a rule about one named individual.
+proverqa:hard:193:q	18	1	possess_wisdom(Ashley) ∨ understand_nature(Ashley) → have_ancient_knowledge(Ashley)	P1 replaces a general conditional with a rule about one named individual.
+proverqa:easy:351:q	6	1	seek_truth(Alfred) → (gather_evidence(Alfred) ∧ conduct_research(Alfred))	P1 replaces a general conditional with a rule about one named individual.
+proverqa:easy:117:q	10	1	refuse_to_take_responsibility(Braylon) → (miss_opportunities(Braylon) ∨ ¬thrive(Braylon))	P1 replaces a general conditional with a rule about one named individual.
+proverqa:medium:324:q	7	1	have_empathy(Marie) ∧ encourage_open_communication(Marie) → mediate_disputes(Marie)	P1 replaces a general conditional with a rule about one named individual.
+proverqa:easy:292:q	8	3	have_skin_issues(Luca) ⊕ avoid_social_gatherings(Luca)	P3 drops Luca’s poor health as the condition.
+proverqa:hard:455:q	24	11	educate(Amelie)	P11 omits the rule from valuing intellect to being educated.
+proverqa:hard:454:q	18	1	take_calculated_risks(Mira) ∨ have_strong_vision(Mira)	P1 restricts the statement about everyone to Mira.
+proverqa:easy:235:q	3	1	domesticated(Anakin) ∨ wild(Anakin)	P1 limits the statement about elephants to Anakin and permits both alternatives.
+proverqa:medium:427:q	15	12	have_imaginative_mind(Joy) → (have_outgoing(Joy) ⊕ have_extroverted(Joy))	P12 transfers the condition about an imaginative mind from Joey to Joy.
+proverqa:medium:138:q	17	17	¬seek_spiritual_enlightenment(Aria)	The query changes the subject of the query and replaces rejecting spiritual enlightenment with seeking it.
+proverqa:hard:293:q	22	19	trained(Saeedi)	P19 transfers Sloan’s training to Saeedi.
+proverqa:medium:160:q	7	1	have_unique_interests(Hunky) ∧ value_history(Hunky) ∧ value_art(Hunky) → passionate_about_numismatics(Hunky)	P1 replaces a fact about history and art with a conditional about numismatics.
+proverqa:hard:100:q	19	2	∀x ((make_noise(x) ∨ learn_speak(x)) → (have_vocal_cords(x) ∨ learn_speak(x)))	P2 replaces the disjunction about all parrots with a conditional involving vocal cords.
+proverqa:medium:288:q	5	4	∀x (have_beard(x) → have_hair(x))	P4 keeps the beard implication but omits the required disjunction of beard or hair.
+proverqa:hard:465:q	27	1	find_honey(Damon) ⊕ easy_find_honey(Damon) → enjoy_journey(Damon)	P1 replaces the difficulty of finding honey with simply finding honey.
+proverqa:hard:278:q	16	1	support_others(Isabella) ⊕ challenge_wrongs(Isabella)	P1 substitutes Isabella for Faith.
+proverqa:hard:89:q	14	10	(recognized_by_governments(Wesson) ∨ respected_by_peers(Wesson)) → have_noble_character(Wesson)	P10 substitutes noble character for being considered a hero.
+proverqa:hard:86:q	23	1	have_strong_insects(Kendra)	P1 changes Kendra's strong instincts into strong insects.
+proverqa:hard:287:q	17	10	fast_learner(Noel) → (communicate_effectively(Noel) ⊕ intelligent(Noel))	P10 makes the unconditional exclusive choice depend on Noel being a fast learner.
+proverqa:hard:207:q	18	12	pursue_personal_interests(Cuddles)	P12 gives Slick’s pursuit of personal interests to Cuddles.
+proverqa:hard:223:q	14	2	∀x ((have_imaginations(x) → (enjoy_creating_things(x) ⊕ think_outside_box(x))))	P2 replaces the required combination of creativity and unconventional thinking with an exclusive choice.
+proverqa:hard:73:q	17	1	foster_peace(Lovie)	P1 asserts that Lovie fosters peace even though the premise also allows preaching understanding alone.
+proverqa:easy:292:q	8	6	¬avoid_social_gatherings(Luca)	P6 substitutes Luca for Boy in the denial of avoidance.
+proverqa:medium:366:q	18	7	respect_history(Mauricio) → (make_groundbreaking_discoveries(Mauricio) ⊕ publish_research_findings(Mauricio))	P7 substitutes publishing research findings for earning recognition.
+proverqa:hard:241:q	36	33	value_diversity(Aurora)	P33 replaces Michelle with Aurora in the diversity question.
+proverqa:easy:167:q	2	1	create_street_art(Reign) → (create_street_art(Reign) ∨ pursue_dreams(Reign))	P1 replaces having passion with creating street art as the condition of the rule.
+proverqa:hard:200:q	17	3	∀x ((embrace_self_reflection(x) ∧ nurture_curiosity(x)) → appreciate_beauty(x))	P3 changes pursuing personal growth to appreciating beauty.
+proverqa:medium:414:q	8	5	publish_research_papers(Brinley) ⊕ lead_laboratory_teams(Brinley)	P5 removes the implication to microbiology and directly asserts the exclusive antecedent.
+proverqa:hard:465:q	27	1	enjoy_journey(Damon) → (find_honey(Damon) ⊕ find_honey_difficult(Damon))	P1 reverses the condition for enjoying the journey.
+proverqa:easy:288:q	6	1	¬understand_curiosity(Landen)	P1 changes having curiosity into understanding curiosity.
+proverqa:medium:138:q	17	17	¬seek_spiritual_enlightenment(Alisson)	The query changes a denial of rejecting enlightenment to a denial of seeking it.
+proverqa:easy:235:q	3	1	∀x ((domesticated_electric_horse(x) ⊕ wild_electric_horse(x)))	P1 replaces elephants with electric horses throughout the classification.
+proverqa:hard:89:q	14	1	have_noble_character(Wesson) → (perform_selfless_acts(Wesson) ⊕ perform_selfless_acts(Wesson))	P1 uses performing selfless acts on both sides of the exclusive choice and drops being considered a hero.
+proverqa:hard:192:q	23	1	rare_breed(Puppy) → campanulate_ears(Puppy)	P1 substitutes Puppy for Julie in the rule about ears.
+proverqa:medium:303:q	7	1	(create_blueprints(Rio) ⊕ design_prototypes(Rio)) → become_visionary(Rio)	P1 gives Bryson's blueprint and prototype rule to Rio.
+proverqa:medium:288:q	5	4	∀x ((have_beard(x) ⊕ have_hair(x)) ∧ (have_beard(x) → have_hair(x)))	P4 excludes overlap even though the source explains that a beard implies hair.
+proverqa:medium:64:q	10	3	(investigate_diseases(Myles) ∧ develop_treatments(Myles)) → study_urology(Myles)	P3 assigns Cyrus's urology rule to Myles.
+proverqa:hard:147:q	13	8	stay_calm(Ashton) → work_under_pressure(Ashton)	P8 makes calmness imply working under pressure even though the two are mutually exclusive.
+proverqa:hard:287:q	17	13	¬retain_information(Evander)	P13 assigns Cielo’s claim to Evander.
+proverqa:hard:181:q	22	2	strive_for_recognition(Noel)	P2 asserts the pursuit of recognition despite its explicit denial.
+proverqa:easy:477:q	4	4	witnessed_devastation(Rosalina) ∨ earned_respect(Rosalina)	The query omits rescuing lives and substitutes a disjunction for the conditional about respect.
+proverqa:hard:241:q	36	10	curious(Alia) ∨ explore_new_ideas(Alia)	P10 moves Michelle's choice to Alia.
+proverqa:medium:103:q	10	10	environmentally_ignorant(Natalie)	The query loses the denial of environmental ignorance.
+proverqa:easy:38:q	11	1	(challenge_status_quo(Adalynn) → (hold_unconventional_views(Adalynn) ⊕ socialist(Adalynn)))	P1 replaces the socialist or libertarian condition with challenging the status quo and drops independent thought.
+proverqa:easy:38:q	11	2	independent_thinker(Harley) ⊕ socialist(Harley)	P2 replaces the implication to independent thought with an exclusive choice.
+proverqa:hard:393:q	24	17	turn_interest_into_art(Jaziel) ⊕ keep_private(Jaziel)	P17 assigns Valery's art and privacy alternatives to Jaziel.
+proverqa:hard:465:q	27	1	(finding_honey(Damon) ⊕ difficult_honey(Damon)) → enjoy_journey(Damon)	P1 changes ease of finding honey into simply finding it. Easy and difficult are the alternatives in the English.
+proverqa:hard:126:q	19	11	have_innovative_ideas(Andy) → (believe_in_space_exploration(Andy) ⊕ curious_about_ecosystems(Andy))	P11 excludes the simultaneous belief and curiosity required by the conjunction.
+proverqa:hard:126:q	19	17	pursue_sustainable_living(Andy) ∨ value_environmental_engineering(Andy)	P17 allows both alternatives despite explicit exclusion.
+proverqa:easy:375:q	8	1	ignore_criticism(A) ∨ follow_intuition(A) → stay_true_to_vision(A)	P1 restricts a universal rule to an individual.
+proverqa:easy:375:q	8	1	ignore_criticism(Amy) ∨ follow_intuition(Amy) → stay_true_to_vision(Amy)	P1 restricts a universal rule to an individual.
+proverqa:easy:444:q	2	2	capable_crisis_manager(Joel)	The query drops the negation of being a capable crisis manager.
+proverqa:hard:278:q	16	12	support_others(Faith) ⊕ challenge_wrong(Faith)	P12 moves the exclusive choice from Isabella to Faith.
+proverqa:hard:193:q	18	4	have_ancient_knowledge(Ashley) ⊕ control_elements(Ashley)	P4 substitutes ancient knowledge for the ability to transform.
+proverqa:medium:160:q	7	6	(value_history(Hunky) ∨ (value_art(Hunky) ∧ have_unique_interests(Hunky))) → passionate_about_numismatics(Hunky)	P6 makes valuing history alone sufficient and moves the unique interests requirement into the other branch.
+proverqa:medium:206:q	12	11	examine_predators(Ronan)	P11 asserts that Ronan examines predators in place of Brendan examining parasites.
+proverqa:medium:445:q	11	9	participate_in_wassail(Kiddo) ⊕ stay_inside_during_wassail(Kiddo)	P9 gives Beckham's alternatives to Kiddo.
+proverqa:medium:445:q	11	9	playful(Beckham) ⊕ stay_indoors_during_wassail(Beckham)	P9 substitutes being playful for participating in wassail.
+proverqa:hard:150:q	14	2	diplomatic(Monroe) ⊕ think_critically(Monroe)	P2 substitutes thinking critically for being impulsive.
+proverqa:hard:372:q	23	5	humble(Renata)	P5 changes the individual from Chanel to Renata and substitutes humility for humor.
+proverqa:hard:464:q	25	22	historian(Abraham) → (treasure_looter(Abraham) ⊕ grave_robber(Abraham))	P22 replaces preserving treasure with looting it in Abraham's historian rule.
+proverqa:hard:464:q	25	15	explore_historical_sites(Tommy) → (protect_heritage(Tommy) ∨ cultural_vandal(Tommy))	P15 replaces exploiting historical sites with exploring them.
+proverqa:hard:89:q	14	1	have_noble_character(Wesson) → (perform_selfless_acts(Wesson) ⊕ perform_heroic_act(Wesson))	P1 substitutes an act of heroism for the condition of being considered a hero.
+proverqa:medium:175:q	8	7	∀x ((see_new_trends(x) ∨ adapt_quickly(x)) → (retool_skills(x) ⊕ update_skills(x)))	P7 excludes the simultaneous retooling and updating of skills required in the English.
+proverqa:easy:259:q	4	3	study_wildlife_habitats(Someone) ∨ explore_underbrush(Someone)	P3 restricts the general statement about a person to a single named constant.
+proverqa:hard:192:q	23	1	have_campanulate_ears(Julie) → rare_breed(Julie)	P1 reverses the conditional on Julie's rare breed and ears.
+proverqa:medium:366:q	18	6	¬lack_empathy(Victor)	P6 denies lacking empathy when the source asserts that Victor lacks it.
+proverqa:hard:465:q	27	1	(find_honey(Damon) → (find_honey(Damon) ⊕ find_honey(Damon)))	P1 uses the same predicate on both sides of the exclusive alternative and drops enjoying the journey.
+proverqa:hard:454:q	18	16	drive_business_growth(Mira)	P16 replaces making a positive impact with driving business growth.
+proverqa:hard:193:q	18	13	have_ancient_knowledge(Ashley) ∨ have_unique_physical_features(Ashley)	P13 assigns Anne's alternatives to Ashley.
+proverqa:hard:150:q	14	2	listen_actively(Monroe) → (diplomatic(Monroe) ⊕ impulsive(Monroe))	P2 makes the unconditional alternative depend on active listening.
+proverqa:medium:356:q	20	17	live_independently(Rowan) → (own_vehicle(Rowan) ⊕ have_home_gym(Rowan))	P17 assigns Alana's conditional to Rowan.
+proverqa:easy:437:q	4	3	conduct_research(Beckham) → contribute_to_science(Beckham)	P3 restricts a general rule to an individual.
+proverqa:medium:303:q	7	2	have_creative_ideas(Rio) ∧ draw_sketches(Rio) → create_blueprints(Rio)	P2 restricts a general rule to an individual.
+proverqa:hard:94:q	23	13	follow_dreams(Rio) ∧ help_others(Rio) → inspirational(Rio)	P13 restricts a general rule to an individual.
+proverqa:hard:86:q	23	13	unique_characteristics(Forest) → attract_scientific_attention(Forest)	P13 restricts a general rule to an individual.
+proverqa:medium:354:q	12	8	lead_project(Norah) → (contribute_to_field(Norah) ∨ collaborate_with_peers(Norah))	P8 restricts a general rule to an individual.
+proverqa:hard:287:q	17	8	fast_learner(Noel) → (good_memory(Noel) ∨ retain_information(Noel))	P8 restricts a general rule to an individual.
+proverqa:medium:59:q	12	6	specialize_in_culex(Lara) → (study_mosquitoes(Lara) ∨ investigate_disease_spread(Lara))	P6 restricts a general rule to an individual.
+proverqa:medium:452:q	12	10	inheriting_weak_genes(Caroline) ∧ marry_within_family(Caroline) → carry_recessive_genes(Caroline)	P10 restricts a general rule to an individual.
+proverqa:hard:101:q	26	24	make_breakthroughs(Lilian) ∧ win_prestigious_awards(Lilian) → gain_international_recognition(Lilian)	P24 restricts a general rule to an individual.
+proverqa:hard:487:q	19	16	read_widely(Kenna) ∧ think_critically(Kenna) → intelligent(Kenna)	P16 restricts a general rule to an individual.
+proverqa:hard:351:q	22	19	face_challenges(Isabela) ∧ help_others(Isabela) → brave(Isabela)	P19 restricts a general rule to an individual.
+proverqa:easy:477:q	4	3	risk_own_life(Rosalina) ∨ help_others(Rosalina) → rescue_lives(Rosalina)	P3 restricts a general rule to an individual.
+proverqa:medium:69:q	7	3	refuse_quit(Justin) → remain_determined(Justin) ∧ face_challenges(Justin)	P3 restricts a general rule to an individual.
+proverqa:medium:71:q	7	4	have_natural_talent(Arlette) ∨ work_hard(Arlette) → achieve_success(Arlette)	P4 restricts a general rule to an individual.
+proverqa:medium:407:q	9	6	actively_listen(Wilson) ∧ speak_clearly(Wilson) → communicative(Wilson)	P6 restricts a general rule to an individual.
+proverqa:hard:200:q	17	8	practise_mindfulness(Anastasia) → pursue_personal_growth(Anastasia)	P8 restricts a general rule to an individual.
+proverqa:medium:387:q	10	5	respect_different_cultures(Analia) ∨ appreciate_individual_differences(Analia) → value_diversity(Analia)	P5 restricts a general rule to an individual.
+proverqa:medium:334:q	13	11	have_creative_talent(Jenna) → appreciate_aesthetics(Jenna)	P11 restricts a general rule to an individual.
+proverqa:easy:52:q	9	3	respect_legacy(Ryland) ∧ master_grape_cultivation(Ryland) → produce_traditional_wines(Ryland)	P3 restricts a general rule to an individual.
+proverqa:hard:72:q	15	8	understand_algorithms(Bennett) ∧ design_system_architecture(Bennett) → develop_efficient_os(Bennett)	P8 restricts a general rule to an individual.
+proverqa:medium:304:q	13	3	investigate_ocean(Madilynn) ∨ analyze_aquatic_life(Madilynn) → specialize_marine_life(Madilynn)	P3 restricts a general rule to an individual.
+proverqa:medium:8:q	11	4	work_in_nature(Zain) ∨ have_curiosity(Zain) → study_plant_adaptations(Zain)	P4 restricts a general rule to an individual.
+proverqa:hard:209:q	14	7	work_under_pressure(Timothy) → (exercise_self_control(Timothy) ∨ think_cautiously(Timothy))	P7 restricts a general rule to an individual.
+proverqa:hard:116:q	19	18	face_challenges(Stone) → (find_creative_solutions(Stone) ∨ resourceful(Stone))	P18 restricts a general rule to an individual.
+proverqa:easy:351:q	6	1	seek_truth(Maxton) → (gather_evidence(Maxton) ∧ thorough_research(Maxton))	P1 restricts a general rule to an individual.
+proverqa:easy:117:q	10	6	lack_focus(Austin) ∧ procrastinate_frequently(Austin) → miss_opportunities(Austin)	P6 restricts a general rule to an individual.
+proverqa:medium:433:q	10	4	hook(P) ∨ sucker(P) → parasitic(P)	P4 restricts a general rule to an individual.
+proverqa:medium:437:q	12	9	follow_recipes(Gabrielle) ∧ try_new_ingredients(Gabrielle) → enjoy_cooking(Gabrielle)	P9 restricts a general rule to an individual.
+proverqa:medium:138:q	17	12	set_goals(Aria) ∧ work_hard(Aria) → pursue_worldly_success(Aria)	P12 restricts a general rule to an individual.
+proverqa:hard:430:q	21	17	value_perfection(Dennis) → seek_unique_results(Dennis) ∧ invest_time_and_effort(Dennis)	P17 restricts a general rule to an individual.
+proverqa:hard:150:q	14	9	listen_actively(Monroe) → (build_strong_relationships(Monroe) ∨ find_common_ground(Monroe))	P9 restricts a general rule to an individual.
+proverqa:hard:293:q	22	2	participate_in_parades(Saeedi) → (execute_maneuvers(Saeedi) ⊕ respond_to_cues(Saeedi))	P2 restricts a general rule to an individual.
+proverqa:hard:89:q	14	6	strong_convictions(Wesson) → (perform_selfless_acts(Wesson) ∧ stand_up_for_others(Wesson))	P6 restricts a general rule to an individual.
+proverqa:hard:51:q	14	9	collect_fossil_samples(Makenzie) ⊕ analyze_rocks(Makenzie) → further_understanding(Makenzie)	P9 restricts a general rule to an individual.
+proverqa:hard:215:q	16	6	self_taught(Samantha) → (read_widely(Samantha) ∨ learn_through_apprenticeship(Samantha))	P6 restricts a general rule to an individual.
+proverqa:medium:324:q	7	6	listen_actively(Marie) ∨ speak_gently(Marie) → encourage_open_communication(Marie)	P6 restricts a general rule to an individual.
+proverqa:hard:237:q	19	5	young_soldier(Eren) → follow_orders(Eren) ∧ respect_superiors(Eren)	P5 restricts a general rule to an individual.
+proverqa:medium:288:q	5	4	have_beard(Clay) ⊕ have_hair(Clay)	P4 limits the beard and hair statement to Clay and bars the overlap implied by the explanation.
+proverqa:medium:160:q	7	2	become_respected_expert_in_numismatics(Hunky)	P2 assigns Cain's expertise to Hunky.
+proverqa:easy:235:q	3	1	domesticated(Anakin) ⊕ wild(Anakin)	P1 restricts a statement about every elephant to Anakin.
+proverqa:easy:136:q	5	4	∀x (structured_approach(x) ⊕ innovative_ideas(x))	P4 enforces exclusion even though the English says exclusion is optional.
+proverqa:hard:129:q	36	10	telling_impactful_stories(Gavin) → (build_trust(Gavin) ∨ dedicated(Gavin))	P10 restricts a generalization to one individual.
+proverqa:hard:481:q	16	13	thicken_scales(Dash) ∨ gain_protection(Dash) → become_formidable(Dash)	P13 restricts a generalization to one individual.
+proverqa:hard:455:q	24	21	want_to_improve_self(Amelie) → (seek_feedback(Amelie) ∨ attend_workshops(Amelie))	P21 restricts a generalization to one individual.
+proverqa:hard:478:q	18	9	critical_thinking(Dayana) → (understand_others(Dayana) ∧ solve_complex_problems(Dayana))	P9 restricts a generalization to one individual.
+proverqa:hard:194:q	17	15	willing_to_get_hands_dirty(Payton) ∧ learn_from_mistakes(Payton) → practical_experience(Payton)	P15 restricts a generalization to one individual.
+proverqa:hard:287:q	17	6	significantly_contribute(Noel) → intelligent(Noel)	P6 restricts a generalization to one individual.
+proverqa:hard:223:q	14	13	value_quality(Shay) → (take_pride(Shay) ∨ perfectionism(Shay))	P13 restricts a generalization to one individual.
+proverqa:medium:452:q	12	10	inherit_weak_genes(Caroline) ∧ marry_within_family(Caroline) → carry_recessive_genes(Caroline)	P10 restricts a generalization to one individual.
+proverqa:medium:484:q	9	2	(writing_articles(Mathias) ⊕ teaching_students(Mathias) → share_knowledge(Mathias))	P2 restricts a generalization to one individual.
+proverqa:medium:360:q	10	7	playful(Rio) ∧ love_tricks(Rio) → cause_mischief(Rio)	P7 restricts a generalization to one individual.
+proverqa:hard:204:q	18	14	see_details(Noel) ∨ love_nature(Noel) → find_beauty(Noel)	P14 restricts a generalization to one individual.
+proverqa:hard:100:q	19	16	vocal_cords(Josue) ∧ communicative(Josue) → make_humans_laugh(Josue)	P16 restricts a generalization to one individual.
+proverqa:medium:325:q	10	9	(explore_cities(Mckenna) ⊕ take_up_hobbies(Mckenna) → try_new_things(Mckenna))	P9 restricts a generalization to one individual.
+proverqa:medium:69:q	7	3	refuse_quit(Justin) → (determined(Justin) ∧ facing_challenges(Justin))	P3 restricts a generalization to one individual.
+proverqa:medium:71:q	7	4	natural_talent(Arlette) ∨ work_hard(Arlette) → achieve_success(Arlette)	P4 restricts a generalization to one individual.
+proverqa:hard:465:q	27	4	(enjoy_adventure(Pooh) ∧ curiosity(Pooh) → try_new_routes(Pooh))	P4 restricts a generalization to one individual.
+proverqa:medium:334:q	13	11	creative_talent(Jenna) → appreciate_aesthetics(Jenna)	P11 restricts a generalization to one individual.
+proverqa:hard:441:q	28	17	tall_height(Kannon) ∧ well_proportioned(Kannon) → large_build(Kannon)	P17 restricts a generalization to one individual.
+proverqa:hard:116:q	19	8	stress_free(Stone) ∧ clarity(Stone) → live_harmoniously(Stone)	P8 restricts a generalization to one individual.
+proverqa:medium:138:q	17	12	(set_goals(Alishon) ∧ work_hard(Alishon) → pursue_worldly_success(Alishon))	P12 restricts a generalization to one individual.
+proverqa:medium:427:q	15	11	enjoy_parties(Joey) ∨ thrive_socially(Joey) → extroverted(Joey)	P11 restricts a generalization to one individual.
+proverqa:hard:498:q	19	17	recognize_ability(Saul) ∧ make_progress(Saul) → regain_confidence(Saul)	P17 restricts a generalization to one individual.
+proverqa:hard:182:q	17	14	collect_data(Joshua) ∧ analyze_results(Joshua) → publish_findings(Joshua)	P14 restricts a generalization to one individual.
+proverqa:medium:175:q	8	7	see_new_trends(Amari) ∨ adapt_quickly(Amari) → retool_skills(Amari)	P7 restricts a generalization to one individual.
+proverqa:hard:192:q	23	15	turn_heads(Puppy) → (distinct_features(Puppy) ∨ captivate_audiences(Puppy))	P15 restricts a generalization to one individual.
+proverqa:hard:237:q	19	5	young_soldier(Someone) → follow_orders(Someone) ∧ respect_superiors(Someone)	P5 restricts a generalization to one individual.
+proverqa:easy:437:q	4	3	contribute_to_science(Beckham)	P3 drops the general research condition and asserts a contribution for Beckham.
+proverqa:medium:410:q	7	6	value_stability(Robert) → ¬take_risks(Robert)	P6 gives only one direction of a general biconditional and restricts that direction to Robert.
+proverqa:hard:372:q	23	19	(influential(Ryker) ⊕ complex_vocabulary(Ryker)) → intellectual(Ryker)	P19 substitutes influence for speaking jargon in Ryker's condition.
+proverqa:medium:230:q	10	2	investigate_symptoms(Cyrus) ⊕ examine_tissues(Cyrus) → study_diseases(Cyrus)	P2 restricts a general rule to a single person or animal.
+proverqa:hard:101:q	26	24	(make_breakthroughs(Lilian) ∧ win_awards(Lilian)) → gain_recognition(Lilian)	P24 restricts a general rule to a single person or animal.
+proverqa:hard:487:q	19	9	(learn_programming(Kenna) ∧ enjoy_problem_solving(Kenna)) → write_code(Kenna)	P9 restricts a general rule to a single person or animal.
+proverqa:hard:465:q	27	4	enjoy_adventure(Pooh) ∧ have_curiosity(Pooh) → try_new_routes(Pooh)	P4 restricts a general rule to a single person or animal.
+proverqa:medium:486:q	12	9	work_in_private_practice(Karla) ⊕ present_conferences(Karla)	P9 forbids the overlap expressly allowed by the premise.
+proverqa:easy:202:q	5	2	speak_language(Mae) ⊕ value_cultural_diversity(Mae)	P2 forbids the overlap expressly allowed by the premise.
+proverqa:hard:49:q	15	1	speak_directly(Juliet) ⊕ have_empathy(Juliet)	P1 forbids the overlap expressly allowed by the premise.
+proverqa:hard:241:q	36	34	open_minded(Aurora) → (curious(Aurora) ∨ able_to_find_unique_solutions(Aurora))	P34 allows both alternatives despite explicit exclusion.
+proverqa:hard:464:q	25	11	archaeologist(Abraham) → (become_vandal(Abraham) ∨ protect_treasure_preserver(Abraham))	P11 allows both alternatives despite explicit exclusion.
+proverqa:medium:430:q	13	6	have_creative_talent(Natalie) → (create_inspirational_art(Natalie) ⊕ educate_environment(Natalie))	P6 substitutes creative talent for connecting with nature as the condition.
+proverqa:hard:129:q	36	29	(raise_awareness(Gavin) ⊕ challenge_status_quo(Gavin)) → spark_conversations(Gavin)	P29 assigns Antonio’s rule to Gavin.
+proverqa:hard:86:q	23	16	live_in_rainforest(Forest) → (carpenter(Forest) ⊕ venomous(Forest))	P16 changes carnivorous to carpenter in the rainforest implication.
+proverqa:hard:194:q	17	10	make_discovery(Payton) → (receive_recognition(Payton) ∧ earn_prestigious_grant(Payton))	P10 changes the person in the discovery implication from Eithan to Payton.
+proverqa:easy:292:q	8	6	¬avoid_gatherings(Luca)	P6 changes Boy to Luca in the negated claim.
+proverqa:medium:366:q	18	7	expert(Mauricio) → (make_discoveries(Mauricio) ⊕ publish_findings(Mauricio))	P7 replaces respect for history with expertise and earning recognition with publishing findings.
+proverqa:medium:103:q	10	6	(conserve_resources(Natalie) ⊕ reduce_waste(Natalie)) → love_nature(Natalie)	P6 changes the consequence from being environmentally conscious to loving nature.
+proverqa:easy:38:q	11	6	socialist(Adalynn) ↔ advocate_equality(Adalynn)	P6 adds a reverse implication from socialism to advocating equality.
+proverqa:hard:454:q	18	1	∀x ((take_risks(x) ∨ strong_vision(x)) ∧ ¬(take_risks(x) ↔ strong_vision(x)))	P1 constrains every individual to have exactly one trait. Lack of a necessary correlation allows overlap.
+proverqa:medium:8:q	11	8	(document_findings(Zain) ∨ research_biodiversity(Zain)) → study_plant_adaptations(Zain)	P8 changes exploring ecosystems to documenting findings in the plant adaptation condition.
+proverqa:medium:160:q	7	2	become_respected_expert(Hunky)	P2 assigns Cain's expertise to Hunky.
+proverqa:medium:427:q	15	8	(introverted(Joy) ⊕ extroverted(Joy)) → creative(Joy)	P8 transfers Jenna's conditional about introversion and creativity to Joy.
+proverqa:hard:259:q	27	6	have_rhythm(Aileen) → (perform_movement(Aileen) ∧ share_passion(Aileen))	P6 changes instructing movement to performing movement.
+proverqa:easy:259:q	4	3	study_habitats(Elisha) ⊕ explore_underbrush(Elisha)	P3 replaces a general inclusive alternative with an exclusive statement about Elisha.
+proverqa:hard:100:q	19	16	have_vocal_cords(Josue) ∧ communicative(Josue) → make_humans_laugh(Josue)	P16 restricts a universal rule to an individual.
+proverqa:hard:72:q	15	2	improve_software(Someone) → enhance_computing_capabilities(Someone)	P2 restricts a universal rule to an individual.
+proverqa:easy:117:q	10	1	refuse_responsibility(Austin) → (miss_opportunities(Austin) ∨ ¬thrive(Austin))	P1 restricts a universal rule to an individual.
+proverqa:hard:51:q	14	9	(collect_fossil_samples(Makenzie) ⊕ analyze_rocks(Makenzie)) → further_undertaking(Makenzie)	P9 restricts a universal rule to an individual.
+proverqa:medium:387:q	10	8	∀x (value_diversity(x) → (build_community(x) ⊕ foster_understanding(x)))	P8 extends a condition about a particular individual to everyone.
+proverqa:medium:499:q	8	4	∀x (handle_valuables(x) ⊕ keep_confidences(x) → trusted(x))	P4 extends a condition about a particular individual to everyone.
+proverqa:hard:237:q	19	2	∀x (fearless_leader(x) ⊕ inspire_others(x) → lead_by_example(x))	P2 extends a condition about a particular individual to everyone.
+proverqa:medium:486:q	12	9	work_private_practice(Karla) ⊕ present_conferences(Karla)	P9 forbids overlap despite explicitly permitted overlap.
+proverqa:hard:478:q	18	14	¬intuitive(Flame)	P14 switches Dayana to Flame in the denial of intuition.
+proverqa:hard:194:q	17	4	∀x (study_hard(x) ⊕ think_creatively(x) → make_discovery(x))	P4 replaces jointly studying hard and thinking creatively with an exclusive choice.
+proverqa:hard:181:q	22	19	set_high_goals(Kaitlyn)	P19 assigns Noel's high goals to Kaitlyn.
+proverqa:hard:351:q	22	5	have_ambition(Isabela) ⊕ set_goals(Isabela)	P5 loses the conditional on ambition and leaves out achieving success.
+proverqa:medium:366:q	18	10	ignore_empathy(Noel) → (ignore_cultural_significance(Noel) ∧ disregard_traditions(Noel))	P10 uses ignoring empathy instead of the lack of empathy expressed in the Noel query.
+proverqa:medium:414:q	8	8	focused_on_microbiology(Brinley) ∨ distinguished_field(Kyler)	The query changes Brinley to Kyler in the second query alternative.
+proverqa:hard:393:q	24	15	take_risks(Valery) ∨ follow_passion(Jaziel) → achieve_success(Valery)	P15 substitutes Jaziel for Valery in the condition about following her passion.
+proverqa:medium:334:q	13	6	∀x (have_good_memory(x) → pay_attention_details(x))	P6 drops being organized from the antecedent about attention to detail.
+proverqa:easy:52:q	9	4	produce_traditional_wine(Ryland) ⊕ create_innovative_wine(Ryland)	P4 drops the condition that Ryland is a vintner.
+proverqa:hard:126:q	19	14	support_terraforming(Andy) ⊕ oppose_terraforming(Andy)	P14 assigns Heath's choice concerning terraforming to Andy.
+proverqa:medium:8:q	11	8	explore_ecosystems(Zain) → study_plant_adaptations(Zain)	P8 removes biodiversity research as an alternative sufficient condition.
+proverqa:medium:138:q	17	14	pursue_worldly_success(Alisson) ∨ seek_spiritual_enlightenment(Alisson)	P14 changes Kashton to Alisson in the worldly success alternative.
+proverqa:hard:89:q	14	10	recognized_by_governments(Wesson) → hero(Wesson)	P10 loses respect from peers as an alternative sufficient condition for being considered a hero.
+proverqa:medium:175:q	8	7	∀x (see_new_trends(x) ∨ adapt_quickly(x) → retool_skill(x))	P7 loses updating skills as a second required consequence alongside retooling.
+proverqa:easy:184:q	5	4	∀x (have_disability(x) ⊕ ¬physically_active(x))	P4 changes being able-bodied into a denial of physical activity.
+proverqa:medium:356:q	20	4	save_money(Button) ∧ plan_trips(Button) → own_vehicle(Sheila)	P4 changes the owner of the vehicle from Button to Sheila in the consequence.
+proverqa:medium:288:q	5	4	∀x ((have_beard(x) ∨ have_hair(x)) ∧ ¬(have_beard(x) ⊕ have_hair(x)))	P4 requires both hair and beard by ruling out the case where only one holds.
+proverqa:hard:455:q	24	11	educate(Amelie) ↔ value_intellect(Amelie)	P11 imposes a converse on the claim that valuing intellect suffices for education.
+proverqa:medium:452:q	12	2	inherit_weak_genes(Caroline) → (prone_to_rare_genetic_traits(Caroline) ⊕ physical_deformity(Caroline))	P2 replaces having a genetic disorder with inheriting weak genes.
+proverqa:hard:181:q	22	17	(innovate_recipes(Dallas) ⊕ perfect_techniques(Dallas)) → pursue_excellence(Dallas)	P17 assigns the recipe condition to Dallas instead of Noel.
+proverqa:hard:100:q	19	2	∀x ((make_noise(x) ⊕ learn_to_speak(x)) → (make_noise(x) ∨ learn_to_speak(x)))	P2 becomes a tautology and no longer requires either ability of parrots.
+proverqa:hard:465:q	27	1	find_honey(Damon) ⊕ find_honey(Damon) → enjoy_journey(Damon)	P1 takes an exclusive choice between two copies of the same predicate, losing the easy and difficult alternatives.
+proverqa:hard:278:q	16	1	challenge_wrongs(Faith)	P1 simply asserts that Faith challenges wrongs, losing the alternative of supporting others.
+proverqa:hard:193:q	18	9	∀x ((have_unique_physical_features(x) ∨ possess_special_powers(x)) → play_protection_role(x))	P9 generalizes a conditional about Shorty to every individual.
+proverqa:medium:206:q	12	4	specialize_in_beneficial_insects(Ronan) ⊕ specialize_in_harmful_insects(Ronan)	P4 replaces Brendan with Ronan in the specialization alternatives.
+proverqa:medium:445:q	11	6	(have_energy(trey) ∧ love_social_events(trey)) → participate_in_wassail(kiddo)	P6 switches from Trey to Kiddo in the consequence of the rule.
+proverqa:medium:303:q	7	5	(create_complex_problems(Rio) ∨ push_boundaries(Rio)) → become_visionary(Rio)	P5 replaces solving complex problems with creating them.
+proverqa:medium:288:q	5	4	∀x ((have_beard(x) → have_hair(x)) ∧ ¬(have_hair(x) ⊕ have_beard(x)))	P4 equates beard and hair status and even permits having neither.
+proverqa:hard:147:q	13	8	stay_calm(Ashton) ↔ work_under_pressure(Ashton)	P8 states equivalence between keeping calm and working under pressure, contrary to the exclusion.
+proverqa:medium:360:q	10	3	live_in_forest(Rio) → (like_surprises(Rio) ⊕ fond_of_surprises(Rio))	P3 replaces having a curious mind with another expression for liking surprises.
+proverqa:hard:278:q	16	1	¬(support_others(Faith) ∧ challenge_wrong(Faith))	P1 allows Faith to do neither despite an explicit exclusive choice.
+proverqa:hard:193:q	18	15	live_in_harmony(Ashley) → (communicate_telepathically(Ashley) ⊕ read_minds(Ashley))	P15 forbids the expressly permitted combination of telepathy and mind reading.
+proverqa:medium:138:q	17	15	motivated(Aria)	P15 asks about Aria in place of Alisson.
+proverqa:hard:464:q	25	22	archaeologist(Abraham) → (treasure_preserver(Abraham) ⊕ grave_robber(Abraham))	P22 makes being an archaeologist the condition instead of being a historian.
+proverqa:easy:136:q	5	4	∀x (structured_approach(x) ⊕ have_innovative_ideas(x))	P4 imposes exclusion where it is explicitly optional.
+proverqa:hard:192:q	23	16	(good_pitch(Daniela) ⊕ campanulate_ears(Daniela)) → charismatic(Daniela)	P16 substitutes good pitch for a musical bark.
+proverqa:medium:356:q	20	10	save_money(Alana) → (enjoy_exploring(Alana) ⊕ like_photography(Alana))	P10 replaces vehicle ownership with saving money.
+proverqa:hard:478:q	18	7	(trust_influences(Dayana) ⊕ value_objectivity(Dayana)) → empathetic(Dayana)	P7 changes trust in one's instinct into trust in influences.
+proverqa:medium:230:q	10	2	(investigate_symptoms(Scientist) ⊕ examine_tissues(Scientist)) → study_diseases(Scientist)	P2 turns the scientific generalization into a condition on one individual named Scientist.
+proverqa:hard:73:q	17	7	(support_human_rights(Lilly) ∨ promote_social_justice(Lilly)) ∧ ¬(support_human_rights(Lilly) ∧ promote_social_justice(Lilly))	P7 forbids having both commitments although the sentence only says that both are unnecessary.
+proverqa:hard:100:q	19	2	∀x ( (make_noise(x) ∨ learn_to_speak(x)) → (make_noise(x) ∨ learn_to_speak(x)) )	P2 is tautological and does not assert either ability.
+proverqa:hard:100:q	19	16	(have_vocal_cords(Josue) ∧ communicative(Josue)) → can_make_humans_laugh(Josue)	P16 applies a general rule to Josue only.
+proverqa:hard:241:q	36	18	curious(Michelle) ∨ explore_new_ideas(Michelle)	P18 replaces Clementine with Michelle.
+proverqa:easy:38:q	11	9	challenge_status_quo(Landon)	P9 substitutes Landon for Harley.
+proverqa:easy:52:q	9	4	produce_traditional_wines(Ryland) ∨ create_innovative_wines(Ryland)	P4 loses the condition about being a vintner and drops the required exclusion.
+proverqa:medium:8:q	11	3	document_findings(Zain) ∨ investigate_species(Zain)	P3 substitutes Zain for Reagan.
+proverqa:easy:117:q	10	1	∀x (refuse_to_take_responsibility(x) → (miss_opportunities(x) ⊕ fail_to_thrive(x)))	P1 forbids the expressly permitted combination of missing opportunities and failing to thrive.
+proverqa:medium:206:q	12	4	specialized_in_beneficial_insects(Ronan) ⊕ specialized_in_harmful_insects(Ronan)	P4 assigns Brendan's specialization to Ronan.
+proverqa:hard:259:q	27	1	perform_ballet(Aileen)	P1 changes Bunny into Aileen.
+proverqa:hard:237:q	19	2	(fearless_leader(Eren) ⊕ inspire_others(Eren)) → lead_by_example(Eren)	P2 replaces Marco with Eren.
+proverqa:hard:147:q	13	8	respect_nature(Ashton) ⊕ embrace_challenge(Ashton)	P8 replaces calm and performance under pressure with a choice about respecting nature and embracing a challenge.
+proverqa:hard:194:q	17	10	make_new_discovery(Payton) → (receive_recognition(Payton) ∧ earn_prestigious_grant(Payton))	P10 assigns the discovery rule to Payton instead of Eithan.
+proverqa:hard:101:q	26	18	curious(Lilian) ∧ advance_field(Lilian) → develop_new_theories(Lilian)	P18 narrows the scientist rule to Lilian.
+proverqa:hard:193:q	18	8	have_ancient_knowledge(Ashley) ⊕ have_unique_physical_features(Ashley)	P8 forbids both ancient knowledge and distinctive features together although the source only says they need not be related.
+proverqa:hard:178:q	25	9	work_independently(Brendan) → value_freedoms(Brendan)	P9 reverses the direction between valuing freedom and working independently.
+proverqa:hard:89:q	14	1	have_noble_character(Wesson) → (perform_selfless_act(Wesson) ⊕ stay_under_radar(Wesson))	P1 replaces being considered a hero with staying under the radar.
+proverqa:easy:10:q	11	5	environmentalist(Sasha) ⊕ respected_leader(Sasha) → respected_leader(Sasha)	P5 uses respected leader instead of industrialist in the antecedent.
+proverqa:hard:194:q	17	3	have_practical_experience(Payton) ⊕ have_knowledgeable(Payton)	P3 disallows coexistence of practical experience and marine knowledge despite the lack of a required relationship.
+proverqa:medium:230:q	10	2	investigate_symptoms(S) ⊕ examine_tissue(S) → study_disease(S)	P2 limits the rule for scientists to a named individual S.
+proverqa:medium:410:q	7	6	∀x ((value_stability(x)) → (take_risk(x) ⊕ value_stability(x)))	P6 loses the converse required by the words vice versa.
+proverqa:hard:101:q	26	18	curious(Lilian) ∧ advance_field(Lilian) → develop_new_theory(Lilian)	P18 restricts a generalization to Lilian.
+proverqa:medium:366:q	18	7	respect_history(Mauricio) → (make_groundbreaking_discovery(Mauricio) ⊕ publish_research(Mauricio))	P7 replaces earning recognition with publishing research.
+proverqa:medium:206:q	12	5	specialize_beneficial_insects(Ronan) → protect_ecosystem(Ronan)	P5 reverses the condition on protecting the ecosystem.
+proverqa:hard:182:q	17	12	gain_experience(Joshua) ∨ develop_skills(Joshua)	P12 replaces the direct assertion of developing skills with a weaker disjunction.
+proverqa:hard:487:q	19	16	∀x (read_widely(x) → intelligent(x))	P16 drops a required condition and thereby makes the rule too strong.
+proverqa:medium:366:q	18	5	∀x (value_culture(x) → respect_history(x))	P5 drops a required condition and thereby makes the rule too strong.
+proverqa:medium:325:q	10	4	∀x (try_new_things(x) → adventurous(x))	P4 drops a required condition and thereby makes the rule too strong.
+proverqa:hard:465:q	27	4	∀x (enjoy_adventure(x) → try_new_routes(x))	P4 drops a required condition and thereby makes the rule too strong.
+proverqa:easy:52:q	9	3	∀x (respect_legacy(x) → produce_traditional_wines(x))	P3 drops a required condition and thereby makes the rule too strong.
+proverqa:hard:209:q	14	4	∀x (face_challenges(x) → stay_calm(x))	P4 drops a required condition and thereby makes the rule too strong.
+proverqa:easy:117:q	10	6	∀x (lack_focus(x) → miss_opportunities(x))	P6 drops a required condition and thereby makes the rule too strong.
+proverqa:hard:150:q	14	13	remain_calm(Monroe) → leadership_skills(Monroe)	P13 drops a required condition and thereby makes the rule too strong.
+proverqa:hard:129:q	36	28	∀x (passion(x) → (tenacious(x) ∧ report_investigatively(x)))	P28 generalizes a rule for one specific individual.
+proverqa:easy:146:q	5	1	∀x ((physically_fit(x) ∧ well_prepared(x)) → succeed_climbing(x))	P1 generalizes a rule for one specific individual.
+proverqa:easy:38:q	11	10	∀x (challenge_status_quo(x) → (unconventional_views(x) ∨ socialist(x)))	P10 generalizes a rule for one specific individual.
+proverqa:medium:410:q	7	6	∀x (value_stability(x) → (¬take_risks(x) ∧ ¬inspire_others(x)))	P6 adds a prohibition on inspiring others and loses the converse about risk.
+proverqa:medium:138:q	17	15	stay_motivated(Aria)	P15 replaces Alisson with Aria.
+proverqa:medium:160:q	7	6	(unique_interests(Hunky) ∨ value_history(Hunky) ∨ value_art(Hunky)) → passionate_about_numismatics(Hunky)	P6 allows either history or art alone where the rule requires both in that branch.
+proverqa:medium:270:q	10	9	∀x (investigate_earth(x) → study_geology(x) ⊕ explore_landscapes(x))	P9 excludes overlap explicitly permitted by the English.
+proverqa:hard:481:q	16	2	grow_in_size(Dash) → strengthen_body(Dash) ⊕ develop_horns(Dash)	P2 excludes overlap explicitly permitted by the English.
+proverqa:easy:450:q	6	6	kind(Niklaus) → receive_community_support(Niklaus) ⊕ repay_kindness(Niklaus)	The query excludes overlap explicitly permitted by the English.
+proverqa:hard:194:q	17	11	know_marine_life(Rosalee) ⊕ passionate_about_research(Rosalee)	P11 excludes overlap explicitly permitted by the English.
+proverqa:hard:287:q	17	12	conduct_research(Noel) → uncover_secrets(Noel) ⊕ retain_information(Noel)	P12 excludes overlap explicitly permitted by the English.
+proverqa:medium:59:q	12	6	∀x (specialize_in_culex(x) → study_mosquitoes(x) ⊕ investigate_disease_spread(x))	P6 excludes overlap explicitly permitted by the English.
+proverqa:medium:410:q	7	3	∀x (imaginative(x) → pursue_dreams(x) ⊕ free_spirited(x))	P3 excludes overlap explicitly permitted by the English.
+proverqa:hard:101:q	26	20	study_microorganisms(Lilian) → contribute_to_sustainable_agriculture(Lilian) ⊕ win_prestigious_awards(Lilian)	P20 excludes overlap explicitly permitted by the English.
+proverqa:hard:204:q	18	3	∀x (seek_new_experiences(x) → live_in_present(x) ⊕ embrace_change(x))	P3 excludes overlap explicitly permitted by the English.
+proverqa:easy:211:q	6	1	have_compassion(Adam) ⊕ provide_good_care(Adam)	P1 excludes overlap explicitly permitted by the English.
+proverqa:hard:241:q	36	28	∀x (ask_questions(x) → love_learning(x) ⊕ curious(x))	P28 excludes overlap explicitly permitted by the English.
+proverqa:hard:200:q	17	16	pursue_personal_growth(Anastasia) ⊕ contribute_to_sci(Anastasia)	P16 excludes overlap explicitly permitted by the English.
+proverqa:medium:103:q	10	9	practice_mindfulness(Natalie) → love_nature(Natalie) ⊕ appreciate_beauty(Natalie)	P9 excludes overlap explicitly permitted by the English.
+proverqa:hard:393:q	24	4	have_unique_interest(Jaziel) → (turn_unique_interest(Jaziel) ⊕ make_successful_business(Jaziel))	P4 excludes overlap explicitly permitted by the English.
+proverqa:medium:334:q	13	9	appreciate_aesthetics(Fallon) ⊕ value_precision(Fallon)	P9 excludes overlap explicitly permitted by the English.
+proverqa:hard:209:q	14	7	∀x (work_under_pressure(x) → exercise_self_control(x) ⊕ think_cautionally(x))	P7 excludes overlap explicitly permitted by the English.
+proverqa:medium:138:q	17	6	∀x (meditate_regularly(x) → seek_spiritual_enlightenment(x) ⊕ find_inner_calm(x))	P6 excludes overlap explicitly permitted by the English.
+proverqa:medium:263:q	13	12	research_insects(Anastasia) → advocate_conservancy(Anastasia) ⊕ study_damselflies(Anastasia)	P12 excludes overlap explicitly permitted by the English.
+proverqa:hard:372:q	23	12	sound_convincing(Chanel) → real_insight(Chanel) ⊕ speak_jargon(Chanel)	P12 excludes overlap explicitly permitted by the English.
+proverqa:easy:165:q	5	4	meticulous(Jasiah) ⊕ research_dedicated(Jasiah)	P4 excludes overlap explicitly permitted by the English.
+proverqa:hard:215:q	16	6	∀x (self_taught(x) → read_widely(x) ⊕ learn_through_apprenticeship(x))	P6 excludes overlap explicitly permitted by the English.
+proverqa:hard:237:q	19	18	face_adversity(Daisy) → stand_by_principles(Daisy) ⊕ cowardly_deserter(Daisy)	P18 excludes overlap explicitly permitted by the English.
+proverqa:hard:487:q	19	6	∀x (intelligent(x) ⊕ practical_experience(x))	P6 imposes exclusion where the English expressly allows overlap.
+proverqa:medium:303:q	7	1	create_blueprint(Rio) ⊕ design_prototype(Rio) → visionary(Rio)	P1 assigns Bryson's condition to Rio, who already appears elsewhere.
+proverqa:medium:303:q	7	1	(create_blueprints(Rio) ⊕ design_prototypes(Rio)) → visionary(Rio)	P1 assigns Bryson's condition to Rio, who already appears elsewhere.
+proverqa:medium:480:q	12	3	∀x ((have_phd(x) → (analyze_artifacts(x) ⊕ translate_text(x))))	P3 generalizes Devin's PhD rule to everyone.
+proverqa:hard:207:q	18	6	demonstrate_leadership(Jase) ∨ show_dedication(Jase) → senior_officer(Jase)	P6 transfers Avalynn's leadership condition to Jase.
+proverqa:medium:452:q	12	9	value_family_tradition(Caroline) ∧ marry_within_family(Caroline) → prioritize_social_status(Caroline)	P9 replaces Bunbuns with Caroline.
+proverqa:medium:484:q	9	4	skilled_herbalist(Charley) → (respect_community(Charley) ∧ share_knowledge(Charley))	P4 substitutes Charley for Cutie.
+proverqa:hard:181:q	22	16	pursue_excellence(Noel) → passionate_artist(Noel) ⊕ strive_for_recognition(Noel)	P16 incorrectly makes the conditional about Noel instead of Dallas.
+proverqa:hard:73:q	17	14	foster_peace(Lovie) → heal_community(Lovie)	P14 substitutes Lovie for Lilly.
+proverqa:hard:126:q	19	7	have_innovative_ideas(Cassidy) → (believe_in_space_exploration(Cassidy) ⊕ curious_about_ecosystems(Cassidy))	P7 presents space exploration and curiosity as exclusive even though the English requires both.
+proverqa:medium:8:q	11	3	document_findings(Zain) ⊕ investigate_species(Zain)	P3 replaces Reagan with Zain.
+proverqa:hard:116:q	19	1	face_challenges(Stone)	P1 substitutes Stone for Pumpkin.
+proverqa:hard:372:q	23	16	large_following(Ryker) → (charismatic(Ryker) ⊕ have_expert_knowledge(Ryker))	P16 substitutes Ryker for Devon.
+proverqa:medium:175:q	8	7	∀x ((see_new_trends(x) ∨ adapt_quickly(x)) → retool(x))	P7 loses updating skills from the two required outcomes.
+proverqa:hard:94:q	23	15	determined(Rio) ⊕ passionate(Rio)	P15 assumes determination and passion cannot coexist without a restriction in the English.
+proverqa:medium:430:q	13	11	appreciate_landscapes(Natalie) ⊕ connect_with_nature(Natalie)	P11 excludes appreciating landscapes and connecting with nature together without justification.
+proverqa:hard:291:q	17	5	learn_quickly(Hope) ⊕ have_experience(Hope)	P5 rules out Hope simultaneously learning quickly and having experience.
+proverqa:hard:455:q	24	20	value_knowledge(Amelie) ⊕ listen_critically(Amelie)	P20 rules out both valuing knowledge and listening critically.
+proverqa:medium:64:q	10	4	advance_medical_knowledge(Gustavo) ⊕ inspire_researchers(Gustavo)	P4 forbids the combination of advancing medical knowledge and inspiring researchers absent any stated exclusion.
+proverqa:hard:223:q	14	4	value_quality(Shay) ⊕ skilled(Shay)	P4 prohibits Shay both valuing quality and being skilled.
+proverqa:medium:427:q	15	5	value_privacy(Jenna) ⊕ introverted(Jenna)	P5 rules out having both an introverted personality and a preference for privacy without support.
+proverqa:hard:89:q	14	12	well_respected(Wesson) ⊕ work_tirelessly(Wesson)	P12 prevents Wesson both being respected and working tirelessly, an unsupported exclusion.
+proverqa:medium:303:q	7	1	create_blueprint(Rio) ⊕ design_prototypes(Rio) → become_visionary(Rio)	P1 assigns Bryson's rule to Rio.
+proverqa:medium:288:q	5	4	∀x (have_bear(x) ⊕ have_hair(x))	P4 replaces the beard implies hair relationship with exclusion.
+proverqa:hard:129:q	36	14	expose_injustice(Gavin)	P14 replaces Antonio with Gavin.
+proverqa:hard:241:q	36	8	pursue_passions(Alia) → (value_diversity(Alia) ∧ open_minded(Alia))	P8 substitutes Alia for Michelle.
+proverqa:hard:200:q	17	16	pursue_personal_growth(Anastasia) ⊕ contribute_to_science(Anastasia)	P16 forbids explicitly allowed overlap.
+proverqa:hard:393:q	24	17	turn_unique_interest(Zaylee) ⊕ keep_private(Zaylee)	P17 gives Valery's choice to Zaylee.
+proverqa:hard:465:q	27	1	find_honey(Damon) ⊕ enjoy_journey(Damon)	P1 no longer encodes the conditional about easy or difficult honey seeking.
+proverqa:hard:135:q	17	1	passionate(Johanna) → (push_borders(Johanna) ∧ experimental_approach(Johanna))	P1 restricts a general rule to Johanna.
+proverqa:hard:126:q	19	1	have_practical_skills(Andy) ⊕ have_innovative_ideas(Andy)	P1 assigns Heath's choice to Andy.
+proverqa:medium:8:q	11	3	document_findings(Reagan) ⊕ investigate_species(Reagan)	P3 forbids doing both activities when the original only denies a necessary relation.
+proverqa:easy:117:q	10	1	refuse_to_take_responsibility(Austin) → (miss_opportunities(Austin) ∨ fail_to_thrive(Austin))	P1 restricts a general claim to Austin.
+proverqa:medium:427:q	15	3	introverted(Joey) ⊕ have_extroverted(Joey) → creative(Joey)	P3 replaces Joy with Joey.
+proverqa:easy:43:q	4	2	have_innovative(Jasiah) → successful_artist(Jasiah)	P2 loses the condition of being skilled in lithography.
+proverqa:hard:182:q	17	7	teach_at_university(Joshua) ⊕ publish_findings(Cowboy)	P7 puts Joshua in Cowboy's teaching alternative.
+proverqa:hard:192:q	23	1	rare_breed(Puppy) → have_campanulate_ears(Puppy)	P1 replaces Julie with Puppy.
+proverqa:hard:478:q	18	18	sane(Dayana)	The query asks about sanity where the English asks about insanity.
+proverqa:hard:487:q	19	15	software_engineer(Caroline) → enjoy_problem_solving(Caroline)	P15 changes the relation between writing code and being a software engineer into one about enjoying problem solving.
+proverqa:medium:366:q	18	10	ignore_cultural_significance(Noel) → (disregard_traditions(Noel) ∧ disregard_traditions(Noel))	P10 loses lack of empathy as a condition and repeats disregarding traditions in the conclusion.
+proverqa:hard:241:q	36	7	(pursue_passions(Michelle) → (write_poetry(Michelle) ⊕ play_instrument(Michelle))) → bring_joy_to_adults(Michelle)	P7 introduces a condition about pursuing passions into the rule for bringing joy to adults.
+proverqa:medium:384:q	7	2	∀x (entomologist(x) → study_insects(x))	P2 reverses the implication linking studying insects to being an entomologist.
+proverqa:hard:382:q	10	4	struggle_finance(Gustavo) → (work_hard(Gustavo) ⊕ remain_humble(Gustavo))	P4 replaces the direct charisma or humility choice with a conditional about financial hardship.
+proverqa:hard:465:q	27	2	know_terrain(Pooh) ∧ sniff_around(Pooh) → easy(Damon)	P2 uses Damon for the result of Pooh knowing the terrain and sniffing around.
+proverqa:hard:441:q	28	21	agile(Snookums) ∨ strong(Snookums)	P21 permits agility and strength together despite an explicit prohibition.
+proverqa:hard:464:q	25	16	∀x ((attend_museum_exhibits(x) ∨ learn_from_curators(x)) → appreciate_artifacts(x))	P16 makes appreciation of artifacts necessary even when learning from curators alone suffices.
+proverqa:medium:352:q	9	6	marine_biologist(Estrella) → (prioritize_ecological_balance(Estrella) ⊕ indifferent_to_environment(Estrella))	P6 replaces concern about the environment with indifference to it.
+proverqa:hard:192:q	23	21	large(Puppy)	P21 substitutes Puppy for Daniela.
+proverqa:medium:356:q	20	4	(save_money(Button) ∧ plan_trips(Button)) → own_vehicle(Alana)	P4 replaces Button with Alana.
+proverqa:hard:455:q	24	12	recognize_ignorance(Amelie)	P12 substitutes Amelie for Demi.
+proverqa:hard:478:q	18	18	insane(Silent_Patient) ∧ insane(Dayana)	The query treats the Silent Patient and Dayana as two individuals when the apposition denotes one.
+proverqa:easy:10:q	11	6	successful_entrepreneur(Sasha) → (social_advocate(Bodhi) ⊕ industrialist(Bodhi))	P6 switches the subject from Sasha to Bodhi in both alternatives.
+proverqa:hard:147:q	13	3	resourceful(Ashton) → (embrace_challenges(Ashton) ⊕ experienced(Ashton))	P3 replaces adaptability with embracing challenges.
+proverqa:hard:207:q	18	14	value_teamwork(Jase)	P14 asserts valuing teamwork directly and loses the alternative of strategic thinking.
+proverqa:easy:321:q	3	2	well_traveled(Evelyn) ∨ homebody(Evelyn)	P2 allows both alternatives despite an explicit prohibition.
+proverqa:hard:241:q	36	2	pursue_passions(Michelle) → (value_diversity(Michelle) ∧ open_minded(Michelle))	P2 substitutes Michelle for Alia.
+proverqa:hard:382:q	10	3	listen_to_others(Myla) → (value_feedback(he) ∧ down_to_earth(he))	P3 uses a new constant for the pronoun referring to Myla.
+proverqa:hard:465:q	27	1	finding_honey(Damon) → (enjoy_journey(Damon) ⊕ find_honey(Damon))	P1 loses the easy versus difficult distinction and makes enjoyment an alternative to finding honey.
+proverqa:hard:72:q	15	5	study_multiprocessing(Francesca) → (develop_efficient_os(Bennett) ⊕ pioneer_breakthrough_technologies(Bennett))	P5 gives both consequences of Francesca studying multiprocessing to Bennett.
+proverqa:hard:278:q	16	10	principled(Lucia)	P10 replaces Isabella with the constant used in the query for Luca.
+proverqa:hard:193:q	18	13	have_ancient_knowledge(Ashley) ⊕ unique_physical_features(Ashley)	P13 assigns Anne's choice to Ashley.
+proverqa:medium:138:q	17	8	ambitious(Aria) → (value_inner_peace(Aria) ⊕ pursue_worldly_success(Aria))	P8 assigns Alisson's conditional to Aria.
+proverqa:medium:160:q	7	1	have_unique_interests(Hunky) ∧ value_history(Hunky) ∧ value_art(Hunky)	P1 adds that Hunky has unique interests to the original assertion.
+proverqa:hard:178:q	25	23	professor(Brendan) → (teach_students(Brendan) ⊕ share_research(Victoria))	P23 replaces Brendan with Victoria.
+proverqa:easy:205:q	6	1	have_medicinal_properties(Adriana)	P1 asserts medicinal properties instead of rarity.
+proverqa:hard:372:q	23	11	∀x (have_authority(x) → (humorous(x) ⊕ empathetic(x)))	P11 generalizes a condition on Devon to everyone.
+proverqa:easy:331:q	6	5	love_hosting_friends(Gabrielle) ∨ (prefer_spending_time_alone(Gabrielle) ⊕ prefer_spending_time_alone(Gabrielle))	P5 makes one branch impossible by applying exclusive disjunction to two copies of the same property.
+proverqa:hard:259:q	27	14	teach_dance(Aileen) → (enjoy_tango(Aileen) ⊕ express_passion(Aileen))	P14 replaces Aileen loving salsa with expressing passion.
+proverqa:hard:237:q	19	13	¬compromise_values(Raiden)	P13 changes the subject of the denial from Eren to Raiden.
+proverqa:hard:291:q	17	12	∀x ((experienced(x) ⊕ have_natural_talent(x)) → reach_summit(x))	P12 generalizes a condition on a particular person to everyone.
+proverqa:medium:480:q	12	8	∀x ((publish_research(x) ⊕ conduct_experiments(x)) → have_phd(x))	P8 generalizes a condition on a particular person to everyone.
+proverqa:easy:265:q	4	3	∀x (adaptable(x) → (achieve_planned_goals(x) ⊕ stumble_upon_new_opportunities(x)))	P3 generalizes a condition on a particular person to everyone.
+proverqa:medium:487:q	7	3	∀x (have_expertise(x) → (publish_research(x) ∧ specialize_in_butterflies(x)))	P3 generalizes a condition on a particular person to everyone.
+proverqa:medium:452:q	12	11	∀x ((value_family_tradition(x) ∧ marry_within_family(x)) → prioritize_social_status(x))	P11 generalizes a condition on a particular person to everyone.
+proverqa:hard:487:q	19	3	∀x (software_engineer(x) → (theoretically_sound(x) ⊕ have_practical_experience(x)))	P3 generalizes a condition on a particular person to everyone.
+proverqa:medium:360:q	10	2	∀x ((have_curious_mind(x) ∧ love_adventure(x)) → like_surprises(x))	P2 generalizes a condition on a particular person to everyone.
+proverqa:hard:204:q	18	7	∀x (practice_mindfulness(x) → (connect_with_others(x) ⊕ find_beauty_everwhere(x)))	P7 generalizes a condition on a particular person to everyone.
+proverqa:hard:100:q	19	7	∀x ((have_large_vocabulary(x) ⊕ entertain_crowds(x)) → charismatic(x))	P7 generalizes a condition on a particular person to everyone.
+proverqa:easy:43:q	4	2	∀x ((have_innovative_approach(x) ∧ have_skilled_in_lithography(x)) → successful_artist(x))	P2 generalizes a condition on a particular person to everyone.
+proverqa:hard:51:q	14	6	∀x ((collect_fossil_samples(x) ⊕ advance_knowledge(x)) → contribute_to_science(x))	P6 generalizes a condition on a particular person to everyone.
+proverqa:easy:165:q	5	2	∀x ((work_diligently(x) ⊕ pay_attention_to_details(x)) → meticulous(x))	P2 generalizes a condition on a particular person to everyone.
+proverqa:medium:9:q	6	2	∀x (have_good_intentions(x) → (good_natured(x) ⊕ well_meaning(x)))	P2 generalizes a condition on a particular person to everyone.
+proverqa:medium:387:q	10	4	∀x ((create_connections(x)) → (encourage_collaboration(x) ⊕ value_diversity(x)))	P4 rules out both options holding when the English explicitly allows them.
+proverqa:medium:414:q	8	8	focused_on_microbiology(Brinley) ⊕ distinguished_in_field(Brinley)	The query rules out both options holding when the English explicitly allows them.
+proverqa:medium:263:q	13	12	research_insects(Anastasia) → (study_damselflies(Anastasia) ⊕ advocate_for_conservation(Anastasia))	P12 rules out both options holding when the English explicitly allows them.
+proverqa:easy:449:q	6	2	care_about_nature(Allyson) → raise_awareness_about_environmental_issues(Allyson) ⊕ reduce_plastic_use(Allyson)	P2 rules out both options holding when the English explicitly allows them.
+proverqa:medium:324:q	7	5	∀x ((mediate_disputes(x)) → (resolve_conflicts_through_dialogue(x) ⊕ promote_nonviolence(x)))	P5 rules out both options holding when the English explicitly allows them.
+proverqa:medium:64:q	10	7	analyze_biological_systems(Cyrus)	P7 gives Memphis's assertion to Cyrus.
+proverqa:hard:147:q	13	8	stay_calm(Ashton) ⊕ work_well_under_pressure(Ashton)	P8 requires at least one activity, going beyond mutual exclusion.
+proverqa:easy:321:q	3	2	well_traveled(Evelyn) ⊕ ¬homebody(Evelyn)	P2 incorrectly negates the homebody property in the exclusive choice.
+proverqa:medium:366:q	18	18	make_groundbreaking_discoveries(Mauricio)	The query asks about Mauricio in place of Noel.
+proverqa:easy:477:q	4	4	witnessed_devastation(Rosalina) → earn_respect(Rosalina)	The query loses rescuing lives as an alternative sufficient condition.
+proverqa:medium:68:q	10	8	(¬risk_life(Joel) ⊕ help_others(Joel)) → prioritize_human_lives(Joel)	P8 introduces a negation on risking one's own life.
+proverqa:hard:454:q	18	1	∀x ((take_calculated_risks(x) ∨ have_strong_vision(x)) ∧ ¬take_calculated_risks(x) ⊕ have_strong_vision(x))	P1 adds a restriction on risks and vision beyond the original inclusive disjunction.
+proverqa:easy:14:q	4	1	creative(Beckham) ⊕ ¬uninspired(Beckham)	P1 changes Georgina to Beckham and negates the second alternative.
+proverqa:medium:206:q	12	11	examine_parasites(Ronan)	P11 assigns Brendan's statement to Ronan.
+proverqa:hard:150:q	14	2	diplomatic(Monroe) ⊕ ¬impulsive(Monroe)	P2 negates the impulsive alternative, reversing the relationship.
+proverqa:hard:464:q	25	23	disregard_rules(Abram) → exploit_historical_sites(Abram) ⊕ face_consequences(Abram)	P23 disallows the explicitly permitted combination of exploitation and consequences.
+proverqa:easy:184:q	5	4	∀x (have_disability(x) ⊕ ¬able_bodied(x))	P4 negates the able-bodied alternative and changes the required relation.
+proverqa:easy:93:q	6	2	eco_conscious(Reign) ⊕ ¬environmentally_indifferent(Reign)	P2 negates indifference in the exclusive choice, reversing the relation.
+proverqa:hard:455:q	24	11	educate(Amelie) → value_intellect(Amelie)	P11 reverses the implication from valuing intellect to being educated.
+proverqa:hard:194:q	17	3	have_practical_experience(Payton) ⊕ know_marine_life(Payton)	P3 imposes mutual exclusion on practical experience and marine knowledge without support.
+proverqa:medium:230:q	10	2	investigate_symptoms(S) ⊕ examine_tissues(S) → study_diseases(S)	P2 restricts a scientific generalization to one named individual S.
+proverqa:hard:223:q	14	2	∀x (have_imagination(x) → (enjoy_creating_things(x) ⊕ think_outside_box(x)))	P2 requires an exclusive choice where the original requires both enjoying creation and thinking outside the box.
+proverqa:hard:181:q	22	18	appreciate_impermanence(Noel) → (create_timeless_masterpieces(Noel) ⊕ find_moments_of_beauty(Noel))	P18 assigns the statement about Kaitlyn to Noel.
+proverqa:hard:200:q	17	9	nurture_curiosity(Astasia)	P9 attributes Bryson's nurturing of curiosity to the individual representing Anastasia.
+proverqa:hard:465:q	27	10	roam_freely(pooh) ∨ meet_friends(pooh) → enjoy_adventure(pooh)	P10 allows Pooh both to roam freely and meet friends despite an explicit exclusion.
+proverqa:medium:334:q	13	9	appreciate_aesthetics(Jenna) ∨ value_precision(Jenna)	P9 substitutes Jenna for Fallon.
+proverqa:hard:454:q	18	1	∀x (take_calculated_risks(x) ⊕ have_strong_vision(x))	P1 forbids overlap between calculated risks and a strong vision where the original only denies a necessary relation.
+proverqa:medium:427:q	15	3	introverted(Joy) ∨ extroverted(Joy) → creative(Joy)	P3 permits both introversion and extroversion despite the explicit exclusion.
+proverqa:hard:178:q	25	21	¬advance_scientific_knowledge(Brendan)	P21 assigns the denial about Patrick to Brendan.
+proverqa:medium:356:q	20	4	save_money(Alana) ∧ plan_trips(Alana) → own_vehicle(Alana)	P4 replaces Button with Alana.
+proverqa:hard:194:q	17	12	¬passionate_about_research(Payton)	P12 denies enthusiasm for research instead of denying publication.
+proverqa:medium:410:q	7	6	∀x (value_stability(x) ↔ (¬take_risks(x) ∧ ¬pursue_our_dreams(x)))	P6 adds giving up dreams to the condition equivalent to valuing stability.
+proverqa:medium:484:q	9	6	∀x (have_expertise(x) → (share_knowledge(x) ⊕ receive_awards(x)))	P6 extends a rule about Charley to everyone.
+proverqa:medium:407:q	9	8	∀x (project_manager(x) → (communicative(x) ⊕ transparent(x)))	P8 generalizes Wilson's project manager rule to everyone.
+proverqa:easy:167:q	2	1	∀x (have_passion(x) → (create_street_art(x) ⊕ pursue_your_dreams(x)))	P1 generalizes Reign's conditional to everyone.
+proverqa:medium:499:q	8	1	develop_new_skills(Scarlette)	P1 replaces being an expert with developing new skills.
+proverqa:hard:455:q	24	12	recognize_ignorance(roselyn)	P12 attributes the recognition of ignorance to Roselyn instead of Demi.
+proverqa:hard:147:q	13	10	have_good_instructors(Ashton)	P10 substitutes good instructors for good instincts.
+proverqa:hard:100:q	19	4	understand_context(Josue) → respond_intelligently(Josue)	P4 reverses which of responding intelligently and understanding the context is sufficient for the other.
+proverqa:hard:200:q	17	4	have_artistic_sides(Anastasia) ⊕ entomologist(Anastasia)	P4 attributes Bryson's exclusive alternatives to Anastasia.
+proverqa:easy:288:q	6	1	¬have_care(Landen)	P1 denies having care instead of having curiosity.
+proverqa:hard:487:q	19	9	((have_learned_programming(Kenna) ∧ have_enjoyed_problem_solving(Kenna)) → have_written_code(Kenna))	P9 restricts a general rule to one particular individual.
+proverqa:medium:325:q	10	9	((explore_cities(Zavier) ⊕ take_up_hobbies(Zavier)) → try_new_things(Zavier))	P9 restricts a general rule to one particular individual.
+proverqa:hard:241:q	36	32	((tell_stories(Alia) ∧ paint_vibrantly(Alia)) → connect_with_others(Alia))	P32 restricts a general rule to one particular individual.
+proverqa:hard:278:q	16	9	defend_rights(Isabella) → fight_justice(Isabella)	P9 restricts a general rule to one particular individual.
+proverqa:hard:430:q	21	17	value_perfection(Ada) → seek_unique_results(Ada) ∧ invest_time_effort(Ada)	P17 restricts a general rule to one particular individual.
+proverqa:hard:51:q	14	9	( (collect_samples(Makenzie) ⊕ analyze_rocks(Makenzie)) → further_understanding(Makenzie) )	P9 restricts a general rule to one particular individual.
+proverqa:medium:324:q	7	1	have_empathy(Marie) → mediate_disputes(Marie)	P1 restricts a general rule to one particular individual.
+proverqa:hard:94:q	23	8	∀x (practical_thinker(x) ⊕ take_risks(x))	P8 turns a condition or claim about one individual into a universal statement.
+proverqa:medium:486:q	12	6	∀x (work_in_private_practice(x) ∨ present_at_conferences(x))	P6 turns a condition or claim about one individual into a universal statement.
+proverqa:medium:354:q	12	10	∀x ((conduct_thorough_research(x) ∧ develop_original_theories(x)) → earn_international_recognition(x))	P10 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:147:q	13	8	∀x (stay_calm(x) ⊕ work_under_pressure(x))	P8 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:194:q	17	10	∀x (make_new_discovery(x) → (receive_recognition(x) ∧ earn_prestigious_grant(x)))	P10 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:223:q	14	10	∀x (set_high_standards(x) → have_perfectionism(x))	P10 turns a condition or claim about one individual into a universal statement.
+proverqa:medium:452:q	12	2	∀x (have_genetic_disorder(x) → (get_rare_genetic_traits(x) ⊕ get_physical_deformity(x)))	P2 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:101:q	26	25	∀x ((collaborate_with_colleagues(x) ⊕ mentor_students(x)) → advance_field(x))	P25 turns a condition or claim about one individual into a universal statement.
+proverqa:easy:167:q	2	1	∀x ((passion(x) → (create_street_art(x) ∨ pursue_dreams(x))))	P1 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:382:q	10	3	∀x ((listen_to_others(x) → (value_feedback(x) ∧ down_to_earth(x))))	P3 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:393:q	24	4	∀x (unique_interest(x) → (turn_interest_into_art(x) ∨ make_successful_business(x)))	P4 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:465:q	27	25	∀x (love_nature(x) → (find_honey_quickly(x) ⊕ find_honey_easy(x)))	P25 turns a condition or claim about one individual into a universal statement.
+proverqa:easy:375:q	8	2	∀x ((focus_on_art(x) → (gain_recognition(x) ⊕ stay_true_to_vision(x))))	P2 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:278:q	16	2	∀x (face_accusation(x) → (seek_judicial_review(x) ∨ defend_rights(x)))	P2 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:193:q	18	9	∀x ((unique_physical_features(x) ∨ possess_special_powers(x)) → play_protective_role(x))	P9 turns a condition or claim about one individual into a universal statement.
+proverqa:medium:433:q	10	8	∀x ((feed_on_host(x) → (cause_disease(x) ⊕ regulate_ecosystem(x))))	P8 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:178:q	25	11	∀x (professor(x) → (teach_students(x) ⊕ share_research_findings(x)))	P11 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:293:q	22	21	∀x (trained(x) → (obey_commands(x) ⊕ respond_to_cues(x)))	P21 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:215:q	16	14	∀x ((formal_education(x) ⊕ natural_talent(x)) → successful(x))	P14 turns a condition or claim about one individual into a universal statement.
+proverqa:easy:184:q	5	1	∀x ((require_surgery(x) → (face_challenges(x) ∧ have_disability(x))) ∧ ¬physically_active(x))	P1 turns a condition or claim about one individual into a universal statement.
+proverqa:easy:259:q	4	1	∀x ((love_nature(x) ∧ know_forest_paths(x)) → explore_underbrush(x))	P1 turns a condition or claim about one individual into a universal statement.
+proverqa:medium:356:q	20	17	∀x (live_independently(x) → (own_vehicle(x) ⊕ have_home_gym(x)))	P17 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:237:q	19	18	∀x (face_adversity(x) → (stand_by_principles(x) ⊕ cowardly_deserter(x)))	P18 turns a condition or claim about one individual into a universal statement.
+proverqa:hard:237:q	19	18	∀x (face_adversity(x) → (stand_by_principles(x) ∨ cowardly_deserter(x)))	P18 turns a condition or claim about one individual into a universal statement.
+proverqa:easy:437:q	4	2	∀x ((pursue_interests(x) ∨ contribute_to_science(x)) ∧ (pursue_interests(x) ⊕ contribute_to_science(x)))	P2 rules out the overlap explicitly permitted by the English.
+proverqa:hard:481:q	16	2	grow_size(Dash) → (strengthen_body(Dash) ⊕ develop_horns(Dash))	P2 rules out the overlap explicitly permitted by the English.
+proverqa:hard:100:q	19	15	∀x (mimic_sounds(x) ⊕ understand_context_of_speech(x))	P15 rules out the overlap explicitly permitted by the English.
+proverqa:hard:200:q	17	14	study_ecology(Anastasia) → (advocate_for_sustainability(Anastasia) ⊕ educate_others(Anastasia))	P14 rules out the overlap explicitly permitted by the English.
+proverqa:easy:38:q	11	4	challenge_status_quo(Adalynn) → (hold_unconventional_views(Adalynn) ⊕ socialist(Adalynn))	P4 rules out the overlap explicitly permitted by the English.
+proverqa:easy:117:q	10	1	∀x (refuse_responsibility(x) → (miss_opportunities(x) ⊕ fail_to_thrive(x)))	P1 rules out the overlap explicitly permitted by the English.
+proverqa:easy:202:q	5	2	(speak_multiple_languages(Mae) ⊕ value_cultural_diversity(Mae))	P2 rules out the overlap explicitly permitted by the English.
+proverqa:hard:372:q	23	12	sound_convincing(Chanel) → (have_real_insight(Chanel) ⊕ speak_jargon(Chanel))	P12 rules out the overlap explicitly permitted by the English.
+proverqa:hard:481:q	16	12	develop_spikes(Dash) ∨ grow_sharp_claws(Dash) → defensive(Dash)	P12 loses the exclusivity of the two alternatives.
+proverqa:hard:287:q	17	15	speak_multiple_languages(Noel) ∨ communicate_effectively(Noel)	P15 loses the exclusivity of the two alternatives.
+proverqa:medium:354:q	12	10	conduct_thorough_research(Norah) → earn_international_recognition(Norah)	P10 omits a required part of the joint condition.
+proverqa:hard:194:q	17	4	∀x (study_hard(x) → make_new_discovery(x))	P4 omits a required part of the joint condition.
+proverqa:medium:452:q	12	11	value_family_tradition(Caroline) → prioritize_social_status(Caroline)	P11 omits a required part of the joint condition.
+proverqa:hard:200:q	17	3	∀x (embrace_self_reflection(x) → pursue_personal_growth(x))	P3 omits a required part of the joint condition.
+proverqa:easy:146:q	5	1	physically_fit(Jakai) → succeed_climb(Jakai)	P1 omits a required part of the joint condition.
+proverqa:easy:43:q	4	2	skilled_in_lithography(Jasiah) → successful_artist(Jasiah)	P2 omits a required part of the joint condition.
+proverqa:medium:484:q	9	2	∀x (write_articles(x) ⊕ teach_students(x))	P2 turns a conditional into an unconditional assertion.
+proverqa:hard:487:q	19	8	∀x (have_practical_experience(x))	P8 turns a conditional into an unconditional assertion.
+proverqa:medium:334:q	13	2	appreciate_aesthetics(Jenna) ⊕ (enjoy_beauty(Jenna) ∧ ¬enjoy_beauty(Jenna))	P2 turns a conditional into an unconditional assertion.
+proverqa:hard:278:q	16	2	seek_judicial_review(Isabella) ⊕ defend_rights(Isabella)	P2 turns a conditional into an unconditional assertion.
+proverqa:easy:4:q	4	2	(have_performed_heavy_work(Buttercup) ⊕ serve_as_therapy_horse(Buttercup))	P2 turns a conditional into an unconditional assertion.
+proverqa:hard:223:q	14	10	have_perfectionism(Shay) ↔ set_high_standards(Shay)	P10 adds the reverse implication from perfectionism to setting high standards.
+proverqa:hard:147:q	13	8	calm(Ashton) ⊕ work_under_pressure(Ashton)	P8 requires exactly one outcome even though mutual exclusion alone allows neither.
+proverqa:hard:259:q	27	4	have_grace(Aileen) → (perform_rumba(Aileen) ⊕ express_passion(Aileen))	P4 replaces two required consequences with mutually exclusive alternatives.
+proverqa:hard:89:q	14	6	∀x (strong_convictions(x) → (perform_selfless_acts(x) ⊕ stand_up_for_others(x)))	P6 replaces two required consequences with mutually exclusive alternatives.
+proverqa:hard:126:q	19	11	have_innovative_ideas(andy) → (believe_in_space_exploration(andy) ⊕ curious_about_ecosystems(andy))	P11 replaces two required consequences with mutually exclusive alternatives.
+proverqa:hard:454:q	18	1	∀x ((take_risks(x) ∨ have_strong_vision(x)) ∧ ¬(take_risks(x) ↔ have_strong_vision(x)))	P1 rules out having both traits although lack of correlation does not require that.
+proverqa:hard:204:q	18	1	¬see_details(Noel)	P1 reverses the polarity of the statement about seeing details.
+proverqa:medium:64:q	10	1	analyze_biological_systems(Cyrus) → study_urology(Cyrus)	P1 changes an asserted fact into a condition for another claim.
+proverqa:easy:53:q	3	1	fearless_warrior(Lilith) → earn_respect(Lilith) ∧ protect_people(Lilith)	P1 changes an asserted fact into a condition for another claim.
+proverqa:easy:237:q	5	3	(pursue_theoretical_knowledge(Hank) ∧ ¬(pursue_theoretical_knowledge(Hank) ∧ make_groundbreaking_discoveries(Hank))) → (make_groundbreaking_discoveries(Hank))	P3 is an implication that fails to require exactly one alternative.
+proverqa:easy:184:q	5	4	∀x (have_disability(x) → ¬able_bodied(x))	P4 forbids the combination without requiring either option.
+proverqa:easy:184:q	5	4	∀x (predicate(x) → predicate(x))	P4 is a tautology with no constraint on disability and ability.
+proverqa:medium:410:q	7	6	∀x (value_stability(x) → (take_risks(x) ↔ inspire_others(x)))	P6 loses the equivalence between valuing stability and avoiding risks.
+proverqa:medium:288:q	5	4	∀x ((have_beard(x) → have_hair(x)) ∧ (have_hair(x) → have_beard(x)))	P4 makes hair imply a beard and loses the original disjunction.
+proverqa:medium:127:q	9	4	work_on_land(Brittany) ⊕ raise_livestock(Brittany) → grow_own_food(Brittany)	P4 restricts a plain disjunctive condition to exactly one alternative.
+proverqa:medium:304:q	13	3	∀x (investigate_ocean(x) ⊕ analyze_aquatic_life(x) → specialize_in_marine_life(x))	P3 restricts a plain disjunctive condition to exactly one alternative.
+proverqa:easy:375:q	8	1	∀x ((ignore_criticism(x) ⊕ follow_intuition(x)) → stay_true_to_vision(x))	P1 restricts a plain disjunctive condition to exactly one alternative.
+proverqa:hard:278:q	16	9	∀x ((defend_rights(x) ⊕ challenge_wrong(x)) → fight_injustice(x))	P9 restricts a plain disjunctive condition to exactly one alternative.
+proverqa:medium:225:q	11	3	spend_time_in_lab(Beckham) → passionate_science(Beckham)	P3 drops attending conferences as another sufficient condition.
+proverqa:hard:207:q	18	4	get_respect(Slick) ∧ serve_selflessly(Slick) → senior_officer(Slick)	P4 reverses the implication relating senior officer status to respect and selfless service.
+proverqa:medium:420:q	7	1	follow_dreams(Paxton)	P1 drops the alternative of pursuing a creative career.
+proverqa:hard:487:q	19	2	(intelligent(Kenna) ⊕ innovative(Kenna))	P2 converts an ordinary disjunction into an exclusive one.
+proverqa:hard:73:q	17	1	(preach_understanding(Lovie) ⊕ foster_peace(Lovie))	P1 converts an ordinary disjunction into an exclusive one.
+proverqa:hard:204:q	18	1	¬see_details(Novel)	P1 denies the observation that Noel sees details.
+proverqa:easy:477:q	4	4	witness_devastation(Rosalina) → earn_respect(Rosalina)	The query omits rescuing lives as an alternative sufficient condition.
+proverqa:medium:103:q	10	6	conserve_resources(Natalie) → environmentally_consistent(Natalie)	P6 loses the condition about reducing waste and its exclusive relation to conservation.
+proverqa:medium:387:q	10	5	∀x (value_diversity(x) → value_diversity(x))	P5 replaces the diversity rule with a tautology.
+proverqa:medium:414:q	8	2	develop_treatments(Brinley) ∧ analyze_bacteria(Brinley)	P2 asserts both activities despite their explicit mutual exclusion.
+proverqa:hard:465:q	27	1	enjoy_journey(Damon) → enjoy_journey(Damon) ⊕ find_honey(Damon)	P1 fails to use the stated alternatives about ease and difficulty as the condition for enjoying the journey.
+proverqa:hard:465:q	27	1	enjoy_journey(Damon) → (find_honey(Damon) ⊕ difficult_find_honey(Damon))	P1 fails to use the stated alternatives about ease and difficulty as the condition for enjoying the journey.
+proverqa:hard:441:q	28	19	have_intimidating_appearance(Kohen) → large_build(Kohen)	P19 reverses the implication from a large build to an intimidating appearance.
+proverqa:hard:372:q	23	3	∀x (influential(x) → authority(x))	P3 loses being well respected as an alternative to being influential.
+proverqa:hard:464:q	25	13	value_history(Abraham) → protect_heritage(Abraham)	P13 omits respecting culture as an alternative condition.
+proverqa:medium:352:q	9	2	study_wildlife(Estrella) → (advocate_sustainability(Estrella) ⊕ study_wildlife(Estrella))	P2 loses the implication leading to prioritizing ecological balance.
+proverqa:easy:136:q	5	4	∀x (follow_structured(x) ⊕ have_innovative_ideas(x))	P4 imposes exclusivity even though the statement says this is not required.
+proverqa:hard:423:q	11	6	¬stay_in_home_country(Aileen) ⊕ curious(Aileen)	P6 negates the alternative of remaining in the home country.
+proverqa:medium:103:q	10	4	∀x (love_nature(x) ∨ reduce_waste(x) ∨ live_sustainably(x))	P4 loses the conditional link between the premise and the consequences.
+proverqa:medium:103:q	10	4	∀x (love_nature(x) ∨ live_sustainably(x) ∨ reduce_waste(x))	P4 loses the conditional link between the premise and the consequences.
+proverqa:medium:387:q	10	4	∀x ((create_connections(x) ∧ (encourage_collaboration(x) ∨ value_diversity(x))) ∨ value_diversity(x))	P4 loses the conditional link between the premise and the consequences.
+proverqa:easy:52:q	9	4	produce_traditional_wine(Ryland) ⊕ create_innovative_wines(Ryland)	P4 loses the conditional link between the premise and the consequences.
+proverqa:medium:138:q	17	16	value_inner_peace(Aria) ⊕ pursue_worldly_success(Aria)	P16 loses the conditional link between the premise and the consequences.
+proverqa:hard:178:q	25	11	teach_students(Victoria) ⊕ share_research_findings(Victoria)	P11 loses the conditional link between the premise and the consequences.
+proverqa:hard:178:q	25	23	teach_students(Brendan) ⊕ share_research_findings(Brendan)	P23 loses the conditional link between the premise and the consequences.
+proverqa:medium:206:q	12	10	(study_pollinators(Edwin) ∨ examine_parasites(Edwin)) → specialized_in_beneficial_insects(Edwin)	P10 omits the stated exclusivity of the alternatives.
+proverqa:hard:150:q	14	9	∀x (listen_actively(x) → (build_strong_relationships(x) ⊕ find_common_ground(x)))	P9 rules out the explicitly allowed overlap.
+proverqa:hard:126:q	19	15	work_hard(Andy) → value_environmental_engineering(Andy)	P15 changes the antecedent from being visionary to working hard.
+proverqa:medium:263:q	13	8	care_about_environment(Anastasia) → (study_damselflies(Anastasia) ⊕ teach_at_university(Ben))	P8 attributes the teaching alternative to Ben rather than Anastasia.
+proverqa:hard:182:q	17	13	have_curiosity(Joshua) → (pursue_advanced_degree(Joshua) ∧ (have_passion_for_learning(Joshua) ∧ excel_in_academics(Joshua)))	P13 adds excelling in academics as a consequence of Joshua having curiosity.
+proverqa:easy:136:q	5	4	∀x ((follow_structured_approach(x) ∨ have_innovative_ideas(x)) ∧ ¬(follow_structured_approach(x) ∧ have_innovative_ideas(x)))	P4 requires exclusive alternatives despite an explicit statement that exclusivity is optional.
+proverqa:hard:481:q	16	9	live_in_groups(Dash) ∧ rely_on_intelligence(Dash)	P9 drops the condition governing the conclusion.
+proverqa:hard:86:q	23	19	have_stealth(Forest) ⊕ have_camouflaged(Forest)	P19 drops the condition governing the conclusion.
+proverqa:hard:86:q	23	19	have_stealthy(Forest) ⊕ camouflaged(Forest)	P19 drops the condition governing the conclusion.
+proverqa:medium:103:q	10	4	∀x (love_nature(x) ∨ reduce_waste(x))	P4 drops the condition governing the conclusion.
+proverqa:hard:178:q	25	11	teach_students(Victoria) ⊕ share_research(Victoria)	P11 drops the condition governing the conclusion.
+proverqa:hard:207:q	18	13	∀x (have_strong_work_ethic(x) → (demonstrate_leaderhip(x) ⊕ strategic_thinker(x)))	P13 turns a rule about one individual into a rule about everyone.
+proverqa:medium:452:q	12	2	∀x (have_genetic_disorder(x) → (prone_to_rare_genetic_traits(x) ⊕ physical_deformity(x)))	P2 turns a rule about one individual into a rule about everyone.
+proverqa:medium:366:q	18	14	∀x (scholar(x) → (participate_in_academic_conferences(x) ⊕ publish_research_findings(x)))	P14 turns a rule about one individual into a rule about everyone.
+proverqa:hard:393:q	24	4	∀x (have_unique_interest(x) → (turn_unique_interest_into_art(x) ∨ make_successful_business(x)))	P4 turns a rule about one individual into a rule about everyone.
+proverqa:easy:331:q	6	5	love_hosting_friends(Gabrielle) ∨ prefer_spending_alone(Gabrielle)	P5 allows the explicitly prohibited overlap.
+proverqa:easy:297:q	3	1	∀x (preserve_cultural_traditions(x) → share_wisdom(x))	P1 changes a consequence into the condition and drops the link from respected leadership.
+proverqa:medium:206:q	12	5	specialized_in_beneficial_insects(Ronan) → (protect_ecosystem(Ronan) ⊕ study_pollinators(Ronan))	P5 reverses the implication and adds a choice about studying pollinators.
+proverqa:easy:259:q	4	4	gain_educational_knowledge(Elisha)	The query changes ecological knowledge to educational knowledge.
+proverqa:medium:430:q	13	7	have_creative_talent(Natalie)	P7 repeats Natalie's creative talent in place of Shane's.
+proverqa:medium:59:q	12	1	study_mexoparasites(Andrew_Singh) → (develop_control_methods(Andrew_Singh) ⊕ inspire_future_researchers(Andrew_Singh))	P1 changes the subject of study from mosquitoes to mexoparasites.
+proverqa:medium:101:q	9	5	performer(Sawyer) ⊕ musician(Sawyer)	P5 uses performer instead of poet in Sawyer's exclusive choice.
+proverqa:medium:387:q	10	5	∀x ((respect_differing_cultures(x) ∨ appreciate_individual_difficulties(x)) → value_diversity(x))	P5 replaces individual differences with individual difficulties.
+proverqa:hard:382:q	10	2	∀x ((understand_emotions(x) ∧ express_themselves_sincerely(x)) → connect_with_audio(x))	P2 replaces connection with the audience by connection with audio.
+proverqa:medium:160:q	7	1	have_unique_interests(Hunky) ∧ value_history_and_art(Hunky)	P1 adds a claim of unique interests beyond valuing history and art.
+proverqa:medium:206:q	12	5	specialized_in_beneficial_insects(Ronan) → protect_ecosystem(Ronan)	P5 reverses the implication from protecting the ecosystem to specializing in beneficial insects.
+proverqa:medium:263:q	13	8	care_about_environment(Ben) → (study_damselflies(Ben) ⊕ teach_at_university(Ben))	P8 applies Anastasia's conditional to Ben.
+proverqa:hard:129:q	36	33	¬build_trust(Eduardo)	P33 concerns Eduardo rather than Antonio.
+proverqa:hard:129:q	36	27	tell_impactful_stories(Antonio)	P27 assigns Gavin's storytelling to Antonio.
+proverqa:hard:478:q	18	18	silent_patient(Dayana)	The query asks whether Dayana is the silent patient and drops the insanity claim.
+proverqa:easy:450:q	6	5	kind(Niklaus)	P5 asserts kindness and loses the alternative about generosity.
+proverqa:hard:147:q	13	8	stay_calm(Ashton) ∧ work_under_pressure(Ashton)	P8 asserts both properties despite the stated mutual exclusion.
+proverqa:medium:420:q	7	1	follow_creative_career(Paxton)	P1 omits the alternative of following dreams.
+proverqa:medium:484:q	9	5	conduct_research(Mathias)	P5 asserts research and loses the alternative of teaching.
+proverqa:hard:181:q	22	10	seek_perfection(Kaitlyn) ⊕ find_moments_of_beauty(Kaitlyn)	P10 assigns Noel's choice to Kaitlyn.
+proverqa:hard:393:q	24	23	¬turn_into_art(Jaziel)	P23 negates turning the interest into art instead of expressing the exclusive choice with privacy.
+proverqa:hard:465:q	27	17	∀x ((enjoy_walking(x) ∧ move_slowly(x)) → (have_good_balance(x) ∧ move_slowly(x)))	P17 requires the bear to move slowly as an extra antecedent.
+proverqa:hard:465:q	27	1	(find_honey(Easy) ⊕ find_honey(Difficult)) → enjoy_journey(Damon)	P1 uses Easy and Difficult as recipients in place of Damon's alternatives.
+proverqa:easy:14:q	4	3	uninspired(Beckham)	P3 asserts that Beckham is uninspired despite the exclusive choice and the fact that he is creative.
+proverqa:easy:237:q	5	3	pursue_theoretical_knowledge(Hank)	P3 loses the exclusive alternative about making discoveries.
+proverqa:hard:192:q	23	16	(daniela_turn_heads(Daniela) ∧ (have_musical_bark(Daniela) ⊕ have_campanulate_ears(Daniela))) → charismatic(Daniela)	P16 adds turning heads as a required condition for charisma.
+proverqa:medium:160:q	7	6	have_hunky_values_history_and_art(Hunky) → passionate_about_numismatics(Hunky)	P6 fails to preserve unique interests as another sufficient condition.
+proverqa:easy:235:q	3	1	∀x ((domesticated(x) ⊕ wild(x)) ∧ domesticated(x))	P1 additionally asserts domestication for every individual.
+proverqa:easy:136:q	5	4	∀x ((follow_structured_approach(x) ∨ have_innovative_ideas(x)) → (follow_structured_approach(x) ⊕ have_innovative_ideas(x)))	P4 prohibits overlap and allows neither, changing both parts of the stated alternative.
+proverqa:hard:478:q	18	16	∀x (understand_others(x) → (analyze_behavior(x) ⊕ empathetic(x)))	P16 excludes an expressly allowed overlap.
+proverqa:hard:287:q	17	8	∀x ((fast_learner(x) → (have_good_memory(x) ⊕ retain_information(x))))	P8 excludes an expressly allowed overlap.
+proverqa:hard:287:q	17	12	conduct_research(Noel) → (uncover_secrets(Noel) ⊕ have_good_memory(Noel))	P12 excludes an expressly allowed overlap.
+proverqa:hard:116:q	19	18	∀x ((face_challenges(x) → (find_creative_solutions(x) ⊕ resourceful(x))))	P18 excludes an expressly allowed overlap.
+proverqa:hard:430:q	21	16	∀x (craft_ink_by_hand(x) → (value_perfection(x) ⊕ pay_attention_details(x)))	P16 excludes an expressly allowed overlap.
+proverqa:medium:356:q	20	18	∀x (free_spirited(x) → (love_adventure(x) ⊕ value_freedom(x)))	P18 excludes an expressly allowed overlap.
+proverqa:easy:167:q	2	2	create_street_art(Reign) ⊕ pursue_dreams(Reign)	The query replaces the link from street art and justice to inspiring others with an exclusive choice.
+proverqa:hard:455:q	24	11	educated(Amelie) ↔ value_intellect(Amelie)	P11 adds a converse from being educated to valuing intellect.
+proverqa:hard:372:q	23	11	have_authority(Devon) ⊕ empathetic(Devon)	P11 loses the conditional and the alternative of being humorous.
+proverqa:easy:259:q	4	3	study_wildlife_habitats(A) ⊕ explore_underbrush(A)	P3 prohibits both activities despite the qualification in the English.
+proverqa:easy:10:q	11	6	successful_entrepreneur(Bodhi) → (social_advocate(Bodhi) ⊕ industrialist(Bodhi))	P6 assigns Sasha's condition to Bodhi.
+proverqa:medium:414:q	8	8	focused_on_microbiology(Doctor_Brinley) ⊕ distinguished_in_field(Doctor_Brinley)	The query excludes the expressly allowed overlap.
+proverqa:medium:356:q	20	5	enjoy_exploring(Maya) ⊕ like_photography(Maya)	P5 substitutes liking photography for being free spirited.
+proverqa:easy:375:q	8	3	¬ignore_criticism(Allyson)	P3 negates the assertion of ignoring criticism.
+proverqa:easy:4:q	4	3	perform_heavy_work(Buttercup) ⊕ serve_as_therapy_horse(Buttercup)	P3 loses the negative claim about being a therapy horse.
+proverqa:easy:375:q	8	3	focus_on_art(Allyson) → (gain_recognition(Allyson) ⊕ stay_true_to_vision(Allyson))	P3 replaces the criticism fact with a rule about art.
+proverqa:easy:136:q	5	4	∀x ((follow_structured_approach(x) ∨ have_innovative_ideas(x)) → ¬(follow_structured_approach(x) ⊕ have_innovative_ideas(x)))	P4 rules out doing just one while allowing neither.
+proverqa:medium:384:q	7	4	entomologist(Lara) ∧ field_researcher(Lara) → (field_researcher(Lara) ⊕ theoretically_oriented(Lara))	P4 loses the positive claim about studying insects.
+proverqa:medium:225:q	11	7	(develop_new_technologies(Beckham) ∨ advance_human_knowledge(Beckham)) → contribute_to_society(Beckham)	P7 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:hard:129:q	36	19	(investigate_social_issues(Gavin) ∨ expose_juice(Gavin)) → raise_awareness(Gavin)	P19 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:hard:481:q	16	12	(develop_spikes(Dash) ∨ grow_sharp_claws(Dash)) → become_defensive(Dash)	P12 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:easy:131:q	6	4	(perceive_pain(Kayleigh) ∨ respond_to_stimuli(Kayleigh)) → have_brain(Kayleigh)	P4 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:medium:480:q	12	1	∀x ((lecture_globally(x) ∨ write_best_sellers(x)) → become_internationally_recognized(x))	P1 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:easy:10:q	11	3	(manage_factories(Bodhi) ∨ develop_technologies(Bodhi)) → industrialist(Bodhi)	P3 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:medium:484:q	9	2	∀x ((write_articles(x) ∨ teach_students(x)) → share_knowledge(x))	P2 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:medium:101:q	9	1	∀x ((practice_waltz(x) ∨ master_tango(x)) → have_good_dance_skills(x))	P1 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:easy:235:q	3	1	∀x ((domesticated(x) ∨ wild(x)))	P1 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:hard:51:q	14	9	∀x ((collect_fossil_samples(x) ∨ analyze_rocks(x)) → further_understanding(x))	P9 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:hard:259:q	27	15	∀x ((attend_tango_clubs(x) ∨ listen_to_tango_music(x)) → enjoy_tango(x))	P15 drops the stated exclusivity, allowing the two conditions to hold together in this choice.
+proverqa:hard:192:q	23	8	have_fluffy_coat(Puppy) ⊕ have_curly_tail(Puppy) → have_distinct_features(Puppy)	P8 restricts an explicit general rule to one individual.
+proverqa:hard:209:q	14	3	take_risks(Timothy) → hero(Timothy)	P3 drops the requirement to stay calm.
+proverqa:easy:136:q	5	4	∀x ((follow_structured_approach(x) ∨ have_innovative_ideas(x)) → ¬(follow_structured_approach(x) ∧ have_innovative_ideas(x)))	P4 rules out the overlap and allows neither, despite the statement requiring at least one with no ban on both.
+proverqa:easy:184:q	5	4	∀x ((have_disability(x) ∨ able_bodied(x)) → have_disability(x))	P4 allows neither and fails to exclude both alternatives.
+proverqa:hard:237:q	19	5	∀x (follow_orders(x) ∧ respect_superiors(x))	P5 asserts the soldier rule for everyone regardless of being a young soldier.
+proverqa:hard:86:q	23	21	∀x (adaptable(x) → (can_survive_in_harsh_environments(x) ∧ attract_scientific_attention(x)))	P21 generalizes a rule about one individual to everyone.
+proverqa:hard:200:q	17	15	∀x (study_ecology(x) → (advocate_sustainability(x) ∨ educate_others(x)))	P15 generalizes a rule about one individual to everyone.
+proverqa:hard:237:q	19	12	∀x (young_soldier(x) → (fear_leaders(x) ⊕ determined_fighter(x)))	P12 generalizes a rule about one individual to everyone.
+proverqa:hard:481:q	16	2	develop_size(Dash) → (strengthen_body(Dash) ⊕ develop_horns(Dash))	P2 excludes the expressly allowed overlap.
+proverqa:easy:449:q	6	2	care_about_nature(allyson) → (raise_awareness_environmental_issues(allyson) ⊕ reduce_plastic_use(allyson))	P2 excludes the expressly allowed overlap.
+proverqa:medium:324:q	7	5	∀x ((mediate_disputes(x) ∨ promote_nonviolence(x)))	P5 replaces a rule with a disjunction and omits the dialogue alternative.
+proverqa:medium:324:q	7	5	∀x ((can_mediate_disputes(x) ∨ promote_nonviolence(x)))	P5 replaces a rule with a disjunction and omits the dialogue alternative.
+proverqa:medium:288:q	5	4	∀x ((have_beard(x) ∨ have_hair(x)) ∧ (have_beard(x) ↔ have_hair(x)))	P4 adds a converse from having hair to having a beard.
+proverqa:hard:454:q	18	2	∀x ((take_calculated_risks(x) ↔ have_strong_vision(x)))	P2 omits the claim about Mira making informed decisions.
+proverqa:easy:202:q	5	2	speak_more_than_one_language(Mae) ⊕ appreciate_local_customs(Mae)	P2 substitutes appreciation of local customs for valuing cultural diversity.
+proverqa:hard:293:q	22	13	participate_in_parades(Dilan)	P13 replaces Saeedi with Dilan.
+proverqa:hard:372:q	23	16	have_large_following(Ryker) → (charismatic(Ryker) ⊕ have_expert_knowledge(Ryker))	P16 assigns the rule about Devon to Ryker.
+proverqa:hard:454:q	18	1	∀x ((take_calculated_risks(x) ∨ have_strong_vision(x)) ∧ ¬(take_calculated_risks(x) ∧ have_strong_vision(x)))	P1 forbids overlap where the two traits were explicitly left independent.
+proverqa:easy:93:q	6	2	social_responsible(Reign) → (eco_conscious(Reign) ⊕ environmentally_indifferent(Reign))	P2 makes a direct statement about Reign conditional on social responsibility.
+proverqa:easy:184:q	5	4	∀x ((have_disability(x) ∨ able_bodied(x)) ∧ ¬have_disability(x) → able_bodied(x))	P4 fails to rule out having both properties and does not require at least one.
+proverqa:easy:184:q	5	4	∀x ((have_disability(x) ∨ able_bodied(x)) ∧ ¬(have_disability(x) ∧ physically_active(x)))	P4 excludes being disabled and physically active instead of disabled and able-bodied.

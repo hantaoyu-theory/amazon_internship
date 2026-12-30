@@ -1,0 +1,245 @@
+{
+  "summary": {
+    "Continued SFT": {
+      "proverqa": {
+        "n": 32,
+        "valid": 32,
+        "correct": 24,
+        "equivalent": 6,
+        "faithful": 12,
+        "qualified": 7,
+        "error": 13,
+        "error_with_correct_verdict": 6,
+        "faithful_rejected": 7,
+        "error_accepted": 0,
+        "new reading": 17,
+        "identical text": 8,
+        "checked renaming": 7
+      },
+      "proofwriter": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "equivalent": 29,
+        "faithful": 29,
+        "qualified": 0,
+        "error": 3,
+        "error_with_correct_verdict": 3,
+        "faithful_rejected": 0,
+        "error_accepted": 0,
+        "new reading": 2,
+        "identical text": 18,
+        "checked renaming": 12
+      },
+      "prontoqa": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "equivalent": 31,
+        "faithful": 31,
+        "qualified": 0,
+        "error": 1,
+        "error_with_correct_verdict": 1,
+        "faithful_rejected": 0,
+        "error_accepted": 0,
+        "new reading": 2,
+        "identical text": 30,
+        "checked renaming": 0
+      },
+      "all": {
+        "n": 96,
+        "valid": 96,
+        "correct": 88,
+        "equivalent": 66,
+        "faithful": 72,
+        "qualified": 7,
+        "error": 17,
+        "error_with_correct_verdict": 10,
+        "faithful_rejected": 7,
+        "error_accepted": 0,
+        "new reading": 21,
+        "identical text": 56,
+        "checked renaming": 19
+      }
+    },
+    "SFT + GRPO": {
+      "proverqa": {
+        "n": 32,
+        "valid": 32,
+        "correct": 24,
+        "equivalent": 6,
+        "faithful": 12,
+        "qualified": 7,
+        "error": 13,
+        "error_with_correct_verdict": 6,
+        "faithful_rejected": 7,
+        "error_accepted": 0,
+        "new reading": 16,
+        "identical text": 9,
+        "checked renaming": 7
+      },
+      "proofwriter": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "equivalent": 29,
+        "faithful": 29,
+        "qualified": 0,
+        "error": 3,
+        "error_with_correct_verdict": 3,
+        "faithful_rejected": 0,
+        "error_accepted": 0,
+        "new reading": 2,
+        "identical text": 17,
+        "checked renaming": 13
+      },
+      "prontoqa": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "equivalent": 31,
+        "faithful": 31,
+        "qualified": 0,
+        "error": 1,
+        "error_with_correct_verdict": 1,
+        "faithful_rejected": 0,
+        "error_accepted": 0,
+        "new reading": 2,
+        "identical text": 30,
+        "checked renaming": 0
+      },
+      "all": {
+        "n": 96,
+        "valid": 96,
+        "correct": 88,
+        "equivalent": 66,
+        "faithful": 72,
+        "qualified": 7,
+        "error": 17,
+        "error_with_correct_verdict": 10,
+        "faithful_rejected": 7,
+        "error_accepted": 0,
+        "new reading": 20,
+        "identical text": 56,
+        "checked renaming": 20
+      }
+    }
+  },
+  "grpo_vs_sft": {
+    "correct": {
+      "wins": [],
+      "losses": []
+    },
+    "faithful": {
+      "wins": [
+        "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+      ],
+      "losses": [
+        "proofwriter:dev:AttNoneg-OWA-D5-370:Q7"
+      ]
+    },
+    "equivalent": {
+      "wins": [
+        "proverqa:medium:480:q",
+        "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+      ],
+      "losses": [
+        "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+        "proverqa:medium:225:q"
+      ]
+    }
+  },
+  "changed_text": [
+    "proverqa:medium:230:q",
+    "proverqa:medium:64:q",
+    "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+    "proverqa:medium:480:q",
+    "proverqa:medium:225:q",
+    "proverqa:medium:354:q",
+    "proverqa:hard:287:q",
+    "proofwriter:dev:RelNeg-OWA-D5-183:Q11",
+    "proverqa:hard:86:q",
+    "proverqa:hard:129:q"
+  ],
+  "changed_verdict": [
+    "proverqa:medium:354:q"
+  ],
+  "distinct_reviews": {
+    "identical text": 57,
+    "new reading": 28,
+    "checked renaming": 21
+  },
+  "training": {
+    "Continued SFT": {
+      "flops": 4802253871906816,
+      "target_flops": 4800000000000000,
+      "prefix_flops": 2119382709043200,
+      "stage_flops": 2682871162863616,
+      "stage_breakdown": {
+        "rollout": 0,
+        "old_policy": 0,
+        "student_update": 2682871162863616,
+        "teacher": 0
+      },
+      "estimator": "qwen3-linear-lora16-v1",
+      "matched": true,
+      "visits": 729,
+      "unique": 192,
+      "steps": 31,
+      "updates": 31,
+      "prefix_sha256": "406294365c39d93faea2c17cc522aef836f2fa295984becc1ce83cfce3ee1c36",
+      "adapter_sha256": "d61d6ca8d4aec6bab1004d9274e1438bc85f6896000bfc6db01c7d3ad594a116"
+    },
+    "SFT + GRPO": {
+      "flops": 4798329621315584,
+      "target_flops": 4800000000000000,
+      "prefix_flops": 2119382709043200,
+      "stage_flops": 2678946912272384,
+      "stage_breakdown": {
+        "rollout": 1700041599483904,
+        "old_policy": 194899950436352,
+        "student_update": 784005362352128,
+        "teacher": 0
+      },
+      "estimator": "qwen3-linear-lora16-v1",
+      "matched": true,
+      "steps": 10,
+      "visits": 231,
+      "unique": 192,
+      "rollouts": 924,
+      "updates": 18,
+      "mixed": 26,
+      "by_dataset": {
+        "proverqa": {
+          "4": 28,
+          "3": 8,
+          "0": 31,
+          "2": 7,
+          "1": 3
+        },
+        "proofwriter": {
+          "4": 73,
+          "3": 4
+        },
+        "prontoqa": {
+          "4": 72,
+          "3": 4,
+          "0": 1
+        }
+      },
+      "reasons": {
+        "equivalent": 757,
+        "counterexample": 148,
+        "invalid": 9,
+        "length": 10
+      },
+      "stage_seconds": 398.96,
+      "prefix_sha256": "406294365c39d93faea2c17cc522aef836f2fa295984becc1ce83cfce3ee1c36",
+      "adapter_sha256": "65a5977696ffa334b5b3c3e05a2c017cacd8283f926d17b616482c703e76f86d"
+    }
+  },
+  "development_sha256": {
+    "Continued SFT": "324a473f685c115f47da85597ca7539af341f389f9b82631bd066b07adc62408",
+    "SFT + GRPO": "7d6e44de80fa3018afb505812190f7228b57d469e72b91ec47c6e7bb5463e09f"
+  }
+}

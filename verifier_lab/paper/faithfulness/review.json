@@ -1,0 +1,598 @@
+{
+  "proverqa:easy:157:q": {
+    "names": {
+      "appreciate_tradition": "appreciates_tradition"
+    },
+    "768": {
+      "review": "agree",
+      "note": "Appreciate and appreciates label the same predicate. The question is about Hank, distinct from Maximiliano."
+    },
+    "192": {
+      "review": "agree",
+      "note": "Appreciate and appreciates label the same predicate. The question is about Hank, distinct from Maximiliano."
+    }
+  },
+  "proverqa:easy:497:q": {
+    "names": {
+      "is_cautious": "cautious",
+      "is_daredevil": "daredevil"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The daredevil fact and exclusive disjunction are preserved. The query retains its polarity."
+    },
+    "192": {
+      "review": "agree",
+      "note": "The daredevil fact and exclusive disjunction are preserved. The query retains its polarity."
+    }
+  },
+  "proverqa:easy:69:q": {
+    "names": {
+      "got_proper_medical_attention": "get_proper_medical_attention",
+      "ignored_warning_signs": "ignore_warning_signs",
+      "listened_to_body": "listen_to_their_body"
+    },
+    "768": {
+      "review": "ambiguous",
+      "note": "The model reads bare ‘either … or’ inclusively. The reference uses XOR. The next fact rules out ignoring the signs, so the distinction disappears in this story, but the first sentences differ in isolation."
+    },
+    "192": {
+      "review": "ambiguous",
+      "note": "The model reads bare ‘either … or’ inclusively. The reference uses XOR. The next fact rules out ignoring the signs, so the distinction disappears in this story, but the first sentences differ in isolation."
+    }
+  },
+  "proverqa:easy:297:q": {
+    "names": {
+      "preserve_cultural_traditions": "preserves_cultural_traditions",
+      "share_wisdom": "shares_wisdom_with_others"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The leadership rule, the Samuel fact and the query retain their meanings."
+    },
+    "192": {
+      "review": "combined",
+      "note": "The model packs the Samuel fact inside a universally quantified conjunction. Equivalent over a nonempty domain, although it violates the one-formula-per-premise instruction."
+    }
+  },
+  "proverqa:easy:265:q": {
+    "names": {
+      "is_adaptable": "adaptable",
+      "stumble_on_new_opportunities": "stumble_upon_new_opportunities"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The two facts and the exclusive alternative are preserved."
+    },
+    "192": {
+      "review": "agree",
+      "note": "The two facts and the exclusive alternative are preserved."
+    }
+  },
+  "proverqa:easy:437:q": {
+    "names": {},
+    "768": {
+      "review": "reference",
+      "note": "The English explicitly permits both activities. The generated inclusive OR allows both. The supplied XOR incorrectly forbids both. This is a reference issue."
+    },
+    "192": {
+      "review": "reference",
+      "note": "The English explicitly permits both activities. The generated inclusive OR allows both. The supplied XOR incorrectly forbids both. This is a reference issue."
+    }
+  },
+  "proverqa:medium:288:q": {
+    "names": {
+      "bald": "bald_head",
+      "cope_well_with_cold": "copes_well_with_cold",
+      "weathered_skin": "has_weathered_skin"
+    },
+    "768": {
+      "review": "error",
+      "note": "The text says a beard implies hair. The model combines that implication with XOR, making Clay's beard impossible. The reference also mishandles the explanatory phrase."
+    },
+    "192": {
+      "review": "error",
+      "note": "The model’s XOR between a conjunction and an implication contradicts the beard fact. The English and reference also disagree on the implication."
+    }
+  },
+  "proverqa:easy:450:q": {
+    "names": {
+      "generous": "generous_person"
+    },
+    "768": {
+      "review": "agree",
+      "note": "Both reordered disjunctions preserve their truth conditions, including the explicit ‘but not both’ restriction."
+    },
+    "192": {
+      "review": "agree",
+      "note": "Both reordered disjunctions preserve their truth conditions, including the explicit ‘but not both’ restriction."
+    }
+  },
+  "proverqa:easy:131:q": {
+    "names": {
+      "alive": "is_alive",
+      "has_brain": "have_brain",
+      "processes_sensory_information": "process_sensory_information",
+      "regulates_vital_functions": "regulate_vital_functions"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The same names recur consistently in both people’s facts, rules and the conjunctive query."
+    },
+    "192": {
+      "review": "agree",
+      "note": "The same names recur consistently in both people’s facts, rules and the conjunctive query."
+    }
+  },
+  "proofwriter:dev:AttNeg-OWA-D5-1047:Q4": {
+    "192": {
+      "review": "error",
+      "note": "The statement big(Harry) is omitted. A rule requiring rough and young uses kind and young instead."
+    }
+  },
+  "proofwriter:dev:AttNeg-OWA-D5-56:Q1": {
+    "768": {
+      "review": "error",
+      "note": "Premise 11 replaces smart(Dave) with red(Dave). Harry being big is separately asserted. The wrong rule is redundant here, but fails sentence fidelity."
+    }
+  },
+  "proverqa:medium:303:q": {
+    "names": {
+      "draw_sketches": "draws_sketches",
+      "is_a_polymath": "be_a_polymath",
+      "works_in_workshop": "work_in_a_workshop"
+    },
+    "768": {
+      "review": "error",
+      "note": "The first rule belongs to Bryson. The model attaches it to Rio and uses builds_innovative_devices and build_innovative_devices as separate predicates."
+    },
+    "192": {
+      "review": "error",
+      "note": "The model assigns Bryson’s rule to Rio and turns polymath into polymerist."
+    }
+  },
+  "proverqa:medium:127:q": {
+    "names": {
+      "is_a_city_dweller": "city_dweller",
+      "is_a_farmer": "farmer",
+      "is_a_rural_dweller": "rural_dweller",
+      "is_a_town_resident": "town_resident"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The output mirrors the reference. Both treat ‘lives in a city’ and ‘city dweller’ as different predicates, a debatable distinction."
+    },
+    "192": {
+      "review": "error",
+      "note": "The fact uses works_on_land but the rule uses work_on_land. This splits a single predicate. Another antecedent is enough to answer the query."
+    }
+  },
+  "proverqa:medium:270:q": {
+    "names": {
+      "lead_expedition": "lead_expeditions"
+    },
+    "768": {
+      "review": "agree",
+      "note": "Preserves the subjects, universal rules and the exclusive alternative involving publishing."
+    },
+    "192": {
+      "review": "agree",
+      "note": "Preserves the subjects, universal rules and the exclusive alternative involving publishing."
+    }
+  },
+  "proverqa:medium:230:q": {
+    "names": {
+      "contributes_to_research": "contribute_to_research",
+      "examines_evidence": "examine_evidence",
+      "examines_tissues": "examine_tissues",
+      "investigates_symptoms": "investigate_symptoms",
+      "uses_spectroscopy": "use_spectroscopy"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The scientist domain is implicit, as in the reference. A broader domain would need a scientist condition."
+    },
+    "192": {
+      "review": "error",
+      "note": "The model writes a constant X in place of universally bound variables in the rules."
+    }
+  },
+  "proverqa:medium:64:q": {
+    "names": {
+      "develop_treatments": "develops_treatments",
+      "investigate_diseases": "investigates_diseases"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The two-part condition for studying urology is preserved, with inflected predicate names."
+    },
+    "192": {
+      "review": "error",
+      "note": "Two conditions become one undefined predicate. It cannot be applied given the two original facts separately."
+    }
+  },
+  "prontoqa:validation:30:q": {
+    "768": {
+      "review": "error",
+      "note": "Premise 17 says all wumpuses are not feisty. The model restricts this to vumpuses. Max's color is unaffected."
+    },
+    "192": {
+      "review": "error",
+      "note": "Premise 17 says all wumpuses are not feisty. The model restricts this to vumpuses. Max's color is unaffected."
+    }
+  },
+  "proofwriter:dev:RelNoneg-OWA-D5-502:Q8": {
+    "192": {
+      "review": "error",
+      "note": "Two rules replace the fixed objects Bear and Mouse with the rule variable."
+    }
+  },
+  "proofwriter:dev:RelNoneg-OWA-D5-322:Q17": {
+    "192": {
+      "review": "error",
+      "note": "The model reverses which of the bald eagle and the mouse is chasing the other."
+    }
+  },
+  "proverqa:medium:480:q": {
+    "names": {
+      "analyzes_artifacts": "analyze_artifacts",
+      "becomes_internationally_recognized": "become_internationally_recognized",
+      "excavate_sites": "excavates_sites",
+      "lectures_globally": "lecture_globally",
+      "translates_text": "translate_text",
+      "writes_best_sellers": "write_best_sellers"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The alternatives remain exclusive where specified. Predicate inflections are consistent."
+    },
+    "192": {
+      "review": "agree",
+      "note": "The alternatives remain exclusive where specified. Predicate inflections are consistent."
+    }
+  },
+  "proverqa:hard:147:q": {
+    "names": {
+      "be_innovative": "innovative",
+      "embrace_challenges": "embraces_challenges",
+      "enables_exploration": "enable_exploration",
+      "is_innovative": "innovative",
+      "overcome_obstacles": "overcomes_obstacles",
+      "resourceful": "is_resourceful",
+      "respect_nature": "respects_nature",
+      "stay_calm": "stays_calm",
+      "think_creatively": "thinks_creatively",
+      "works_under_pressure": "works_well_under_pressure"
+    },
+    "768": {
+      "review": "agree",
+      "note": "Premise 11 expresses (A ∧ B) → C as A → (B → C). Both sides also read ‘mutually exclusive’ as exactly one, which is stronger than ‘at most one’."
+    },
+    "192": {
+      "review": "error",
+      "note": "The model splits having experience into is_experienced and has_experience. These no longer connect."
+    }
+  },
+  "proverqa:easy:10:q": {
+    "names": {
+      "enviromentalist": "environmentalist"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The misspelling enviromentalist is consistent across the whole theory and the relevant people stay distinct."
+    },
+    "192": {
+      "review": "agree",
+      "note": "The misspelling enviromentalist is consistent across the whole theory and the relevant people stay distinct."
+    }
+  },
+  "proverqa:medium:225:q": {
+    "names": {
+      "advance_human_knowledge": "advances_human_knowledge",
+      "attend_conferences": "attends_conferences",
+      "conducts_innovative_research": "conduct_innovative_research",
+      "contributes_to_society": "contribute_to_society",
+      "develop_new_technologies": "develops_new_technologies",
+      "is_brilliant_scientist": "brilliant_scientist",
+      "publishes_breakthrough_papers": "publish_breakthrough_papers",
+      "pursues_personal_interests": "pursue_personal_interests",
+      "read_academic_papers": "reads_academic_papers",
+      "solves_complex_problems": "solve_complex_problems",
+      "spend_time_in_lab": "spends_time_in_lab",
+      "think_creatively": "thinks_creatively"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The model swaps conjuncts and changes the grouping of the three-part query. Neither operation changes its truth conditions."
+    },
+    "192": {
+      "review": "agree",
+      "note": "The model swaps conjuncts and changes the grouping of the three-part query. Neither operation changes its truth conditions."
+    }
+  },
+  "proverqa:medium:430:q": {
+    "names": {
+      "appreciates_beauty": "appreciate_beauty",
+      "appreciates_landscapes": "appreciate_landscapes",
+      "connects_with_nature": "connect_with_nature",
+      "educate_others_about_environment": "educate_others",
+      "finds_inner_peace": "find_inner_peace"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The same predicates recur throughout. ‘Educate others’ abbreviates education about the environment, as in the reference."
+    },
+    "192": {
+      "review": "agree",
+      "note": "The same predicates recur throughout. ‘Educate others’ abbreviates education about the environment, as in the reference."
+    }
+  },
+  "proverqa:medium:486:q": {
+    "names": {
+      "achieves_success": "achieve_success",
+      "attends_seminars": "attend_seminars",
+      "earns_recognition": "earn_recognition",
+      "gains_acclaim": "gain_acclaim",
+      "presents_at_conferences": "present_at_conferences",
+      "publishes_research_papers": "publish_research_papers",
+      "works_in_private_practice": "work_in_private_practice"
+    },
+    "768": {
+      "review": "error",
+      "note": "Premise 11 uses presenting at conferences instead of participating in workshops. The query can be answered without that rule. The reference also reads ‘not necessarily both’ as XOR."
+    },
+    "192": {
+      "review": "error",
+      "note": "The workshop condition is lost, and the model separates becoming a leading expert from the predicate used by the expert rule."
+    }
+  },
+  "proverqa:medium:354:q": {
+    "names": {
+      "collaborate_with_peers": "collaborates_with_peers",
+      "earn_international_recognition": "earns_international_recognition",
+      "make_groundbreaking_discovery": "makes_groundbreaking_discovery",
+      "receive_award": "receives_award"
+    },
+    "768": {
+      "review": "agree",
+      "note": "Only a reordered OR and consistent names differ. Both texts formalize ‘expert in archaeology’ as a generic expert, so the equivalence depends on that domain convention."
+    },
+    "192": {
+      "review": "unclear",
+      "note": "The model introduces ‘ancient arts’ for expert and expert in archaeology. This wording is unsupported, although a permissive symbol renaming could hide the difference."
+    }
+  },
+  "proofwriter:dev:RelNeg-OWA-D5-224:Q3": {
+    "768": {
+      "review": "error",
+      "note": "Premise 12 requires kind, but the model substitutes nice. The dataset distinguishes them. A second source query about the mouse changes verdict."
+    }
+  },
+  "proverqa:hard:481:q": {
+    "names": {
+      "ossify_body_parts": "ossify"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The reference and model both take ‘either’ as exclusive in the last rule and assume the domain is dinosaurs. The sentence does not explicitly rule out both."
+    },
+    "192": {
+      "review": "ambiguous",
+      "note": "The last rule uses inclusive OR where the reference uses XOR. The text does not explicitly exclude both. This makes the generated theory inconsistent with the other facts."
+    }
+  },
+  "proverqa:hard:291:q": {
+    "names": {
+      "achieves_mountaineering_goals": "achieve_mountaineering_goals",
+      "has_experience": "have_experience",
+      "mentally_tough": "has_mental_toughness",
+      "physically_fit": "is_physically_fit",
+      "strategically_grounded": "is_strategically_grounded"
+    },
+    "768": {
+      "review": "error",
+      "note": "Hope’s ‘has experience’ and ‘is experienced’ become disconnected predicates. The summit rule cannot use the same experience facts. The goal query does not expose the split."
+    },
+    "192": {
+      "review": "error",
+      "note": "Hope’s ‘has experience’ and ‘is experienced’ become disconnected predicates. The summit rule cannot use the same experience facts. The goal query does not expose the split."
+    }
+  },
+  "proverqa:hard:287:q": {
+    "names": {
+      "analyze_data": "analyzes_data",
+      "communicate_effectively": "communicates_effectively",
+      "polyglot": "is_polyglot",
+      "retain_information": "retains_information",
+      "significantly_contributes_to_field": "contributes_to_field",
+      "uncovers_secrets": "uncover_secrets",
+      "Novel": "Noel"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The order of the disjuncts in Noel’s research rule is immaterial. The model retains ‘significantly’ in the contribution predicate."
+    },
+    "192": {
+      "review": "agree",
+      "note": "Novel consistently denotes Noel throughout. No other person is merged with him."
+    }
+  },
+  "proofwriter:dev:RelNeg-OWA-D5-111:Q21": {
+    "192": {
+      "review": "error",
+      "note": "The model reverses which of the bald eagle and the mouse is chasing the other."
+    }
+  },
+  "proverqa:medium:59:q": {
+    "names": {
+      "Andrew_Singh": "Andrew",
+      "Lara_Singh": "Lara"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The reference and model assume an entomologist domain. They distinguish Andrew and Lara."
+    },
+    "192": {
+      "review": "agree",
+      "note": "The reference and model assume an entomologist domain. They distinguish Andrew and Lara."
+    }
+  },
+  "proverqa:hard:478:q": {
+    "names": {
+      "analyzes_behavior": "analyze_behavior",
+      "empathetic": "is_empathetic",
+      "good_listening_skills": "has_good_listening_skills",
+      "intuitive": "is_intuitive",
+      "read_body_language": "can_read_body_language",
+      "reads_body_language": "can_read_body_language",
+      "solves_complex_problems": "solve_complex_problems",
+      "trust_instinct": "trusts_instinct",
+      "trusts_intuition": "trusts_instinct",
+      "understands_others": "understand_others"
+    },
+    "768": {
+      "review": "agree",
+      "note": "The XOR in premise 8 has its operands swapped. Dayana and Azriel stay distinct. Both formalizations abstract away the patients qualifier."
+    },
+    "192": {
+      "review": "error",
+      "note": "The query uses Silent_Patient instead of Dayana, and the model also splits rational thoughts across two predicates."
+    }
+  },
+  "proverqa:hard:207:q": {
+    "names": {
+      "analyze_situations": "analyzes_situations",
+      "give_back_community": "gives_back_community",
+      "give_back_to_community": "gives_back_community",
+      "is_senior_officer": "senior_officer",
+      "make_informed_decisions": "makes_informed_decisions",
+      "pursue_personal_interests": "pursues_personal_interests",
+      "put_family_first": "puts_family_first",
+      "put_first_family": "puts_family_first",
+      "value_teamwork": "values_teamwork"
+    },
+    "768": {
+      "review": "agree",
+      "note": "Two rules swap the operands of XOR. The subjects and conditions are preserved."
+    },
+    "192": {
+      "review": "agree",
+      "note": "Two rules swap the operands of XOR. The subjects and conditions are preserved."
+    }
+  },
+  "proverqa:hard:86:q": {
+    "names": {
+      "agile": "is_agile",
+      "attracts_scientific_attention": "attract_scientific_attention",
+      "camouflaged": "is_camouflaged",
+      "carnivorous": "is_carnivorous",
+      "carnivorous_snake": "is_carnivorous",
+      "has_unique_characteristics": "unique_characteristics",
+      "intelligent": "is_intelligent",
+      "is_adaptable": "adaptable",
+      "is_stealthy": "has_stealth",
+      "survive_in_harsh_environments": "survive_in_harsh_environment",
+      "survives_in_harsh_environment": "survive_in_harsh_environment"
+    },
+    "768": {
+      "review": "error",
+      "note": "The translation separates is_stealthy from has_stealthy. The rule deriving adaptability cannot use the stealth established for Forest."
+    },
+    "192": {
+      "review": "error",
+      "note": "Stealth and strong instincts each have disconnected predicate names."
+    }
+  },
+  "proverqa:hard:194:q": {
+    "names": {
+      "conduct_experiments": "conducts_experiments",
+      "earn_prestigious_grant": "earns_prestigious_grant",
+      "explore_ocean": "explores_ocean",
+      "has_willingness_to_get_hands_dirty": "gets_hands_dirty",
+      "learn_from_mistakes": "learns_from_mistakes",
+      "make_new_discovery": "makes_new_discovery",
+      "publish_research": "publishes_research",
+      "read_scientific_articles": "reads_scientific_articles",
+      "receive_recognition": "receives_recognition",
+      "sets_goals": "set_goals",
+      "study_hard": "studies_hard",
+      "think_creatively": "thinks_creatively",
+      "willing_to_get_hands_dirty": "gets_hands_dirty",
+      "work_in_field": "works_in_field"
+    },
+    "768": {
+      "review": "error",
+      "note": "The translation splits knowledge of marine life between knowledgeable_about_marine_life and knew_about_marine_life. The reasoning chain breaks."
+    },
+    "192": {
+      "review": "agree",
+      "note": "Matches the intended benchmark formulas. The supplied XOR for ‘not necessarily related’ is linguistically debatable."
+    }
+  },
+  "proverqa:hard:455:q": {
+    "names": {
+      "engage_in_self_reflection": "engages_in_self_reflection",
+      "is_educated": "educated",
+      "recognize_ignorance": "recognizes_ignorance",
+      "recognize_own_ignorance": "recognizes_ignorance",
+      "wants_to_improve_themselves": "wants_to_improve"
+    },
+    "768": {
+      "review": "ambiguous",
+      "note": "A bare ‘either … or’ is rendered as inclusive OR, versus XOR in the reference. The text does not specify exclusivity. The choice can change what follows about Amelie."
+    },
+    "192": {
+      "review": "ambiguous",
+      "note": "A bare ‘either … or’ is rendered as inclusive OR, versus XOR in the reference. The text does not specify exclusivity. The choice can change what follows about Amelie."
+    }
+  },
+  "proverqa:hard:94:q": {
+    "names": {
+      "common_sense": "has_common_sense",
+      "determined": "is_determined",
+      "follows_themysdreams": "follows_dreams",
+      "has_a_vision": "visionary",
+      "is_down_to_earth": "down_to_earth",
+      "is_fruit_farmer": "fruit_farmer",
+      "is_inspirational": "inspirational",
+      "is_passionate": "passionate",
+      "is_practical_thinker": "practical_thinker",
+      "is_successful": "successful"
+    },
+    "768": {
+      "review": "error",
+      "note": "Premise 9 explicitly says ‘but not both’. The model uses inclusive OR. The reference also abstracts passion for rare fruits into passion in general."
+    },
+    "192": {
+      "review": "error",
+      "note": "Some rules are repeated and others omitted, including the exclusion of being both a practical thinker and a visionary."
+    }
+  },
+  "proverqa:hard:129:q": {
+    "names": {
+      "breaks_barriers": "break_barriers",
+      "challenge_status_quo": "challenges_status_quo",
+      "covers_under_reported_topics": "covers_underreported_topics",
+      "dedicated": "is_dedicated",
+      "exposes_injustice": "expose_injustice",
+      "generate_discussion": "generates_discussion",
+      "investigate_social_issues": "investigates_social_issues",
+      "investigates_truth": "investigate_truth",
+      "raises_awareness": "raise_awareness",
+      "reports_investigatively": "report_investigatively",
+      "result_oriented": "is_result_oriented",
+      "sparks_crusial_conversations": "spark_crucial_conversations",
+      "take_calculated_risks": "takes_calculated_risks",
+      "tells_impactful_stories": "tell_impactful_stories",
+      "values_accuracy": "value_accuracy"
+    },
+    "768": {
+      "review": "error",
+      "note": "The final rule adds investigating truth to the XOR condition. The model also separates passionate from has_passion."
+    },
+    "192": {
+      "review": "error",
+      "note": "The model splits passion into two predicates and changes the subject condition in Eduardo’s rule."
+    }
+  }
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "n": 64,
+    "arm": "sft",
+    "method": "SFT",
+    "fol_used": 192,
+    "verdicts_used": 0,
+    "unique_questions": 192,
+    "retained": 192,
+    "updates": 234,
+    "seconds": 481.25,
+    "rollout_tokens": 0,
+    "teacher_tokens": 0,
+    "mixed_groups": 0,
+    "target_seconds": 480.0,
+    "budget_unit": "seconds",
+    "prefix_seconds": 72.64,
+    "prefix_sha256": "f9c7c3220b9f06db4da2a8a102dbf1bd08ccc70c4e03a57160f8083c7185c70f",
+    "stage_passes": 17.25,
+    "stage_visits": 3312,
+    "matched": true,
+    "dev": {
+      "proverqa": {
+        "n": 32,
+        "accuracy": 0.78125,
+        "valid": 0.96875,
+        "by_class": {
+          "False": 0.8,
+          "True": 0.5454545454545454,
+          "Unknown": 1
+        },
+        "balanced_accuracy": 0.7818181818181819,
+        "structure": 0.34375
+      },
+      "proofwriter": {
+        "n": 32,
+        "accuracy": 0.9375,
+        "valid": 0.9375,
+        "by_class": {
+          "False": 1,
+          "True": 1,
+          "Unknown": 0.8666666666666667
+        },
+        "balanced_accuracy": 0.9555555555555556,
+        "structure": 0.84375
+      },
+      "prontoqa": {
+        "n": 32,
+        "accuracy": 1,
+        "valid": 1,
+        "by_class": {
+          "False": 1,
+          "True": 1
+        },
+        "balanced_accuracy": 1,
+        "structure": 0.96875
+      },
+      "macro_structure": 0.71875,
+      "macro_accuracy": 0.90625
+    }
+  },
+  {
+    "n": 64,
+    "arm": "sft_grpo",
+    "method": "SFT + RL",
+    "fol_used": 192,
+    "verdicts_used": 192,
+    "unique_questions": 192,
+    "retained": 192,
+    "updates": 112,
+    "seconds": 490.8,
+    "rollout_tokens": 212803,
+    "teacher_tokens": 0,
+    "mixed_groups": 23,
+    "target_seconds": 480.0,
+    "budget_unit": "seconds",
+    "prefix_seconds": 72.64,
+    "prefix_sha256": "f9c7c3220b9f06db4da2a8a102dbf1bd08ccc70c4e03a57160f8083c7185c70f",
+    "stage_passes": 1.25,
+    "stage_visits": 240,
+    "matched": true,
+    "dev": {
+      "proverqa": {
+        "n": 32,
+        "accuracy": 0.75,
+        "valid": 0.90625,
+        "by_class": {
+          "False": 0.6,
+          "True": 0.7272727272727273,
+          "Unknown": 0.9090909090909091
+        },
+        "balanced_accuracy": 0.7454545454545455,
+        "structure": 0.40625
+      },
+      "proofwriter": {
+        "n": 32,
+        "accuracy": 1,
+        "valid": 1,
+        "by_class": {
+          "False": 1,
+          "True": 1,
+          "Unknown": 1
+        },
+        "balanced_accuracy": 1,
+        "structure": 0.84375
+      },
+      "prontoqa": {
+        "n": 32,
+        "accuracy": 1,
+        "valid": 1,
+        "by_class": {
+          "False": 1,
+          "True": 1
+        },
+        "balanced_accuracy": 1,
+        "structure": 0.96875
+      },
+      "macro_structure": 0.7395833333333334,
+      "macro_accuracy": 0.9166666666666666
+    }
+  },
+  {
+    "n": 64,
+    "arm": "sft_opd",
+    "method": "SFT + OPD",
+    "fol_used": 192,
+    "verdicts_used": 192,
+    "unique_questions": 192,
+    "retained": 192,
+    "updates": 116,
+    "seconds": 487.47,
+    "rollout_tokens": 105556,
+    "teacher_tokens": 292319,
+    "mixed_groups": 0,
+    "target_seconds": 480.0,
+    "budget_unit": "seconds",
+    "prefix_seconds": 72.64,
+    "prefix_sha256": "f9c7c3220b9f06db4da2a8a102dbf1bd08ccc70c4e03a57160f8083c7185c70f",
+    "stage_passes": 2.5,
+    "stage_visits": 480,
+    "matched": true,
+    "dev": {
+      "proverqa": {
+        "n": 32,
+        "accuracy": 0.78125,
+        "valid": 0.9375,
+        "by_class": {
+          "False": 0.6,
+          "True": 0.8181818181818182,
+          "Unknown": 0.9090909090909091
+        },
+        "balanced_accuracy": 0.7757575757575758,
+        "structure": 0.5
+      },
+      "proofwriter": {
+        "n": 32,
+        "accuracy": 1,
+        "valid": 1,
+        "by_class": {
+          "False": 1,
+          "True": 1,
+          "Unknown": 1
+        },
+        "balanced_accuracy": 1,
+        "structure": 0.78125
+      },
+      "prontoqa": {
+        "n": 32,
+        "accuracy": 1,
+        "valid": 1,
+        "by_class": {
+          "False": 1,
+          "True": 1
+        },
+        "balanced_accuracy": 1,
+        "structure": 0.96875
+      },
+      "macro_structure": 0.75,
+      "macro_accuracy": 0.9270833333333334
+    }
+  },
+  {
+    "n": 64,
+    "arm": "grpo",
+    "method": "RL",
+    "fol_used": 0,
+    "verdicts_used": 192,
+    "unique_questions": 192,
+    "retained": 192,
+    "updates": 12,
+    "seconds": 677.36,
+    "rollout_tokens": 215335,
+    "teacher_tokens": 0,
+    "mixed_groups": 10,
+    "target_seconds": 480.0,
+    "budget_unit": "seconds",
+    "prefix_seconds": 0.0,
+    "prefix_sha256": null,
+    "stage_passes": 1.0,
+    "stage_visits": 192,
+    "matched": false,
+    "dev": {
+      "proverqa": {
+        "n": 32,
+        "accuracy": 0.15625,
+        "valid": 0.21875,
+        "by_class": {
+          "False": 0.1,
+          "True": 0.2727272727272727,
+          "Unknown": 0.09090909090909091
+        },
+        "balanced_accuracy": 0.15454545454545454,
+        "structure": 0
+      },
+      "proofwriter": {
+        "n": 32,
+        "accuracy": 0.03125,
+        "valid": 0.09375,
+        "by_class": {
+          "False": 0,
+          "True": 0.14285714285714285,
+          "Unknown": 0
+        },
+        "balanced_accuracy": 0.047619047619047616,
+        "structure": 0
+      },
+      "prontoqa": {
+        "n": 32,
+        "accuracy": 0,
+        "valid": 0,
+        "by_class": {
+          "False": 0,
+          "True": 0
+        },
+        "balanced_accuracy": 0,
+        "structure": 0
+      },
+      "macro_structure": 0,
+      "macro_accuracy": 0.0625
+    }
+  },
+  {
+    "n": 64,
+    "arm": "opd_verdict",
+    "method": "OPD",
+    "fol_used": 0,
+    "verdicts_used": 192,
+    "unique_questions": 192,
+    "retained": 192,
+    "updates": 13,
+    "seconds": 496.14,
+    "rollout_tokens": 83763,
+    "teacher_tokens": 204974,
+    "mixed_groups": 0,
+    "target_seconds": 480.0,
+    "budget_unit": "seconds",
+    "prefix_seconds": 0.0,
+    "prefix_sha256": null,
+    "stage_passes": 1.625,
+    "stage_visits": 312,
+    "matched": true,
+    "dev": {
+      "proverqa": {
+        "n": 32,
+        "accuracy": 0.125,
+        "valid": 0.21875,
+        "by_class": {
+          "False": 0.1,
+          "True": 0.09090909090909091,
+          "Unknown": 0.18181818181818182
+        },
+        "balanced_accuracy": 0.12424242424242425,
+        "structure": 0.03125
+      },
+      "proofwriter": {
+        "n": 32,
+        "accuracy": 0,
+        "valid": 0,
+        "by_class": {
+          "False": 0,
+          "True": 0,
+          "Unknown": 0
+        },
+        "balanced_accuracy": 0,
+        "structure": 0
+      },
+      "prontoqa": {
+        "n": 32,
+        "accuracy": 0.03125,
+        "valid": 0.03125,
+        "by_class": {
+          "False": 0,
+          "True": 0.058823529411764705
+        },
+        "balanced_accuracy": 0.029411764705882353,
+        "structure": 0
+      },
+      "macro_structure": 0.010416666666666666,
+      "macro_accuracy": 0.052083333333333336
+    }
+  }
+]

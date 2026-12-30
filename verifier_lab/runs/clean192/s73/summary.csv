@@ -1,0 +1,9 @@
+﻿method,dataset,n,valid,correct,equivalent,faithful,qualified,error,error_with_correct_verdict,faithful_rejected,error_accepted,new reading,identical text,checked renaming
+Continued SFT,proverqa,32,32,24,6,12,7,13,6,7,0,17,8,7
+Continued SFT,proofwriter,32,32,32,29,29,0,3,3,0,0,2,18,12
+Continued SFT,prontoqa,32,32,32,31,31,0,1,1,0,0,2,30,0
+Continued SFT,all,96,96,88,66,72,7,17,10,7,0,21,56,19
+SFT + GRPO,proverqa,32,32,24,6,12,7,13,6,7,0,16,9,7
+SFT + GRPO,proofwriter,32,32,32,29,29,0,3,3,0,0,2,17,13
+SFT + GRPO,prontoqa,32,32,32,31,31,0,1,1,0,0,2,30,0
+SFT + GRPO,all,96,96,88,66,72,7,17,10,7,0,20,56,20

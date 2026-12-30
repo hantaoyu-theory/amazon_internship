@@ -1,0 +1,94 @@
+# key	old substring	new substring	reason	optional flag
+e361.1	¬respect_nature	fearful_of_volcanoes	The text says fearful of volcanoes. The old symbol ¬respect_nature changes or omits that meaning	
+e361.2	¬respect_nature	fearful_of_volcanoes	The text says fearful of volcanoes. The old symbol ¬respect_nature changes or omits that meaning	
+m151.0	¬listen_to_experts	refuse_criticisms	The text says refuse criticisms. The old symbol ¬listen_to_experts changes or omits that meaning	
+m151.2	¬listen_to_experts	refuse_criticisms	The text says refuse criticisms. The old symbol ¬listen_to_experts changes or omits that meaning	
+m151.10	¬listen_to_experts	refuse_criticisms	The text says refuse criticisms. The old symbol ¬listen_to_experts changes or omits that meaning	
+m427.6	¬value_privacy	introverted	The text says introverted. The old symbol ¬value_privacy changes or omits that meaning	
+m427.9	¬value_privacy	introverted	The text says introverted. The old symbol ¬value_privacy changes or omits that meaning	
+m427.12	¬value_privacy	introverted	The text says introverted. The old symbol ¬value_privacy changes or omits that meaning	
+h109.5	¬have_public_life	reclusive	The text says reclusive. The old symbol ¬have_public_life changes or omits that meaning	
+h131.6	→ fierce	→ ¬fierce	The text says → ¬fierce. The old symbol → fierce changes or omits that meaning	
+m468.1	have_alibi	¬have_alibi	The text says ¬have alibi. The old symbol have_alibi changes or omits that meaning	
+m292.2	have_unusual_shape	have_healing_properties	The text says have healing properties. The old symbol have_unusual_shape changes or omits that meaning	
+m292.2	emit_unique_fragrance	used_by_local_healers	The text says used by local healers. The old symbol emit_unique_fragrance changes or omits that meaning	
+m398.5	embrace_individuality	open_minded	The text says open minded. The old symbol embrace_individuality changes or omits that meaning	
+h43.1	learn_quickly	dedicated_to_work	The text says dedicated to work. The old symbol learn_quickly changes or omits that meaning	
+h67.2	murderous	capable_of_violence	The text says capable of violence. The old symbol murderous changes or omits that meaning	
+h157.9	value_precision	detail_oriented	The text says detail oriented. The old symbol value_precision changes or omits that meaning	
+h339.6	embrace_uncertainty	comfortable_with_taking_risks	The text says comfortable with taking risks. The old symbol embrace_uncertainty changes or omits that meaning	
+h339.8	embrace_uncertainty	comfortable_with_uncertainty	The text says comfortable with uncertainty. The old symbol embrace_uncertainty changes or omits that meaning	
+h452.14	written_book	author	The text says author. The old symbol written_book changes or omits that meaning	
+h452.4	made_impact	make_positive_impact	The text says make positive impact. The old symbol made_impact changes or omits that meaning	
+m483.0	write_best_selling_novel	successful_writer	The text says successful writer. The old symbol write_best_selling_novel changes or omits that meaning	
+m159.7	mate_with_one	focus_on_that_mate	The text says focus on that mate. The old symbol mate_with_one changes or omits that meaning	
+m389.1	waste_resources	conserve_resources	The text says conserve resources. The old symbol waste_resources changes or omits that meaning	
+m214.4	drink_contaminated_water	water_is_contaminated	The text says water is contaminated. The old symbol drink_contaminated_water changes or omits that meaning	
+m214.8	drink_contaminated_water	exposed_to_contaminated_water	The text says exposed to contaminated water. The old symbol drink_contaminated_water changes or omits that meaning	
+m403.0	live_in_montmartre	live_in_artistic_neighborhood	The text says live in artistic neighborhood. The old symbol live_in_montmartre changes or omits that meaning	
+e89.2	live_in_one_place_long	live_in_hathaway_house_for_long_time	The text says live in hathaway house for long time. The old symbol live_in_one_place_long changes or omits that meaning	
+m241.7	live_in_depth	live_in_depths_of_mississippi_river	The text says live in depths of mississippi river. The old symbol live_in_depth changes or omits that meaning	
+m131.q	gain_deeper_understanding	gain_deeper_understanding_of_north_korea	The text says gain deeper understanding of north korea. The old symbol gain_deeper_understanding changes or omits that meaning	
+m280.q	protect_their_realms	protect_aethoria	The text says protect aethoria. The old symbol protect_their_realms changes or omits that meaning	
+e171.q	master_crafting_skills	master_glassblowing_skills	The text says master glassblowing skills. The old symbol master_crafting_skills changes or omits that meaning	
+e171.q	produce_unique_works	produce_unique_wind_chimes	The text says produce unique wind chimes. The old symbol produce_unique_works changes or omits that meaning	
+e172.2	strengthen_owner_bond	strengthen_bond_with_emma	The text says strengthen bond with emma. The old symbol strengthen_owner_bond changes or omits that meaning	
+e172.4	strengthen_owner_bond	strengthen_bond_with_emma	The text says strengthen bond with emma. The old symbol strengthen_owner_bond changes or omits that meaning	
+e172.5	strengthen_owner_bond	strengthen_bond_with_emma	The text says strengthen bond with emma. The old symbol strengthen_owner_bond changes or omits that meaning	
+h256.0	protect_owner	protect_sarah	The text says protect sarah. The old symbol protect_owner changes or omits that meaning	
+h256.5	protect_owner	protect_sarah	The text says protect sarah. The old symbol protect_owner changes or omits that meaning	
+h256.12	protect_owner	protect_sarah	The text says protect sarah. The old symbol protect_owner changes or omits that meaning	
+h441.7	prized_by_owner	prized_by_mr_jenkins	The text says prized by mr jenkins. The old symbol prized_by_owner changes or omits that meaning	
+e274.3	explore_west	explore_wild_west	The text says explore wild west. The old symbol explore_west changes or omits that meaning	
+e274.4	explore_west	explore_wild_west	The text says explore wild west. The old symbol explore_west changes or omits that meaning	
+m401.0	enhance_host_resilience	enhance_coral_reef_resilience	The text says enhance coral reef resilience. The old symbol enhance_host_resilience changes or omits that meaning	
+m401.q	enhance_host_resilience	enhance_coral_reef_resilience	The text says enhance coral reef resilience. The old symbol enhance_host_resilience changes or omits that meaning	
+h129.15	persecute_truth	pursue_truth	The text says pursue truth. The old symbol persecute_truth changes or omits that meaning	
+h55.q	spontaneous	relationship_spontaneous	The text says relationship spontaneous. The old symbol spontaneous changes or omits that meaning	
+m67.2	recommend_to_friends	recommend_brewpub_to_friends	The text says recommend brewpub to friends. The old symbol recommend_to_friends changes or omits that meaning	
+m67.14	recommend_to_friends	recommend_brewpub_to_friends	The text says recommend brewpub to friends. The old symbol recommend_to_friends changes or omits that meaning	
+m67.8	recommend_to_friends	recommend_local_culture_to_friends	The text says recommend local culture to friends. The old symbol recommend_to_friends changes or omits that meaning	
+m67.9	recommend_to_friends	recommend_local_food_to_friends	The text says recommend local food to friends. The old symbol recommend_to_friends changes or omits that meaning	
+h230.4	recommend_to_friends	recommend_stew_to_friends	The text says recommend stew to friends. The old symbol recommend_to_friends changes or omits that meaning	
+h201.13	stay_clean	prioritize_cleanliness	The text says prioritize cleanliness. The old symbol stay_clean changes or omits that meaning	
+h201.14	stay_clean	prioritize_cleanliness	The text says prioritize cleanliness. The old symbol stay_clean changes or omits that meaning	
+h201.15	stay_clean	prioritize_cleanliness	The text says prioritize cleanliness. The old symbol stay_clean changes or omits that meaning	
+e465.1	entrusted_with_valuables	entrusted_with_diamond_necklace	The text says entrusted with diamond necklace. The old symbol entrusted_with_valuables changes or omits that meaning	
+m339.10	respect_owners	respect_property_of_others	The text says respect property of others. The old symbol respect_owners changes or omits that meaning	
+m228.2	buy_her_albums	buy_noras_albums	The text says buy noras albums. The old symbol buy_her_albums changes or omits that meaning	
+m228.1	buy_her_albums	buy_noras_albums	The text says buy noras albums. The old symbol buy_her_albums changes or omits that meaning	
+m228.2	watch_her_performances	watch_noras_performances	The text says watch noras performances. The old symbol watch_her_performances changes or omits that meaning	
+h179.3	barholin	bartholin	Correct the spelling of Bartholin	
+h179.11	barholin	bartholin	Correct the spelling of Bartholin	
+h179.13	barholin	bartholin	Correct the spelling of Bartholin	
+h179.q	barholin	bartholin	Correct the spelling of Bartholin	
+e153.1	isetales	isoetales	Correct the spelling of Isoetales	
+e153.2	isetales	isoetales	Correct the spelling of Isoetales	
+m266.2	perunospora	peronospora	Correct the spelling of Peronospora	
+m266.5	perunospora	peronospora	Correct the spelling of Peronospora	
+h277.q	appreciate_tradition(Leyla) ⊕ reject_tradition(Leyla)	(appreciate_tradition(Leyla) ⊕ reject_tradition(Leyla)) ∧ appreciate_tradition(Leyla)	Restore explicit conjunct. A ground query cannot encode the separate generalization about Rhenish Hesse. Only an instance for Leyla is represented	unsupported_query
+m228.q	become_fan(Nora)	become_fan_of_nora(Someone)	The admirer is unspecified. A ground surrogate cannot express existential quantification	unsupported_query
+e197.q	revere_azriel(Azriel)	revere_azriel(Bird)	A fresh arbitrary bird represents the universal query under the single bird domain convention	unsupported_query
+m175.4	retool(Amari)	(retrain(Amari) ∧ adapt_skills(Amari))	Both retraining and adapting skills are prerequisites	
+m175.6	retool(x)	(retool(x) ∧ update_skills(x))	Include both consequences	
+m288.3	have_beard(x) ∨ have_hair(x)	(have_beard(x) ∨ have_hair(x)) ∧ (have_beard(x) → have_hair(x))	Include the explicit beard to hair implication	
+m316.7	deny_social_nature(x) ⊕ embrace_culture(x)	deny_social_nature(x) ∨ ¬deny_social_nature(x)	Denying or not denying is exhaustive. The text explicitly disclaims any constraint on embracing culture	
+m339.13	 ⊕ 	 → 	Interpret exclusive to as a necessary condition for keeping records accurate	ambiguous_exclusive_to
+m339.17	 ⊕ 	 → 	Interpret exclusive to as a necessary condition for keeping records accurate	ambiguous_exclusive_to
+m381.3	watch_videos(Murphy) → (use_computer(Murphy) ⊕ check_emails(Murphy))	∀x ((watch_videos(Murphy) → (use_computer(Murphy) ∨ check_emails(Murphy))) ∧ (cat(x) → ¬check_emails(x)) ∧ cat(Murphy))	Include the stated cat restriction and implicit typing of Murphy. Either reading agrees since cats do not check emails	implicit_domain
+e412.0			Use Cristian as both student and object where explicitly named. Possessive trust interpreted as Cristian's	ambiguous_coreference
+e412.1			Use Cristian as both student and object where explicitly named. Possessive trust interpreted as Cristian's	ambiguous_coreference
+e412.2			Use Cristian as both student and object where explicitly named. Possessive trust interpreted as Cristian's	ambiguous_coreference
+m228.1			Interpret her as Nora	ambiguous_coreference
+h475.13			A difference in kind of nourishment may not imply no need for nourishment. Keep the original abstraction	qualified_exclusion
+m61.0			Morgan's exclusion is expressly hedged as hypothetical. The original categorical reading is uncertain	unsupported_modality
+m214.8			The wording ices from a lake is malformed. Preserve its literal token reading	unclear_english
+e243.0			The caveat about some teachers cannot be represented as a quantified possibility	unsupported_modality
+h398.3	fight_against_injustice	fight_injustice	Use the same predicate for fights against injustice throughout the context	
+h421.8	confident	have_confidence	Use the same predicate for confident throughout the context	
+h69.11	have_support_system	have_strong_support_system	Retain strong as in the other support-system clauses	
+h33.17	have_strategic_thinking	strategic_thinker	Use the same predicate for strategic thinker throughout the context	
+h1.20	listen_to_others	good_listener	Use the same predicate for good listener throughout the context	
+h380.1	loud_snores	snore_loudly	Use the same predicate for snores loudly throughout the context	
+h380.13	loud_snores	snore_loudly	Unify having loud snores with snoring loudly	
+h380.15	loud_snores	snore_loudly	Unify having loud snores with snoring loudly	

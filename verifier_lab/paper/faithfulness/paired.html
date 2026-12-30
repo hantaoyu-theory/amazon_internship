@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English to FOL · Paired development review</title>
+<style>
+:root{--ink:#1c3439;--mid:#506970;--accent:#00675e;--line:#cfdedc;--paper:#fff;--warm:#fff4e8;--cool:#e5f4ef}
+*{box-sizing:border-box}body{margin:0;background:#f4f7f6;color:var(--ink);font:16px/1.48 system-ui,sans-serif}
+main{width:min(1370px,95%);margin:24px auto 64px}h1,h2,p{margin:0}h1,h2{line-height:1.24;letter-spacing:-.035em}h1{font-size:clamp(24px,2.7vw,36px)}h2{font-size:23px;margin:5px 0 10px}
+header,nav,.filters{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+label,summary,small,.sub,#count{font-size:13px;font-weight:550;color:var(--mid)}
+small{display:block;color:var(--accent);letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
+label{display:grid;gap:4px;flex:auto}select,button,input{background:var(--paper);border:1px solid #afc3c0;color:var(--ink);font:400 14px system-ui;padding:9px 12px;border-radius:7px;min-width:0;max-width:100%}
+button,select,summary{cursor:pointer}button{font-weight:600;color:var(--accent)}button:disabled{opacity:.45;cursor:default}
+header label{flex:0 0 165px}.wrap,article,details{border:1px solid var(--line);border-radius:10px;background:var(--paper)}
+.wrap{overflow:auto;margin-top:20px}table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
+th,td{padding:8px 18px;border-bottom:1px solid #e8efed}th{font-weight:600;font-size:13px;color:var(--mid)}tr:last-child td{border:none}td:first-child,th:first-child{text-align:left;font-weight:600}td:nth-child(3){background:var(--cool);color:var(--accent);font-weight:650}
+details{margin:10px 0 14px;padding:10px 16px;font-size:14px}details p{margin-top:7px}
+nav{margin:12px 0}#problem{flex:1 1 240px}article{padding:20px;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}.card{background:var(--cool);border-radius:8px;padding:13px 15px;font-size:14px}
+.card.error{background:var(--warm)}.card.qualified{background:#eff1fc}.card b{font-size:15px;display:block}.card p{margin-top:6px}
+.row{display:grid;grid-template-columns:30px 1.04fr repeat(3,1fr);gap:14px;padding:11px 6px;border-bottom:1px solid var(--line);font-size:14px}
+.row.title{font-weight:650;color:var(--mid);background:white;position:sticky;top:0}
+.row.q{border-top:2px solid var(--accent)}.fol{font:13px/1.55 ui-monospace,monospace;white-space:pre-wrap;min-width:0}.diff{background:#fff7e4}
+@media(max-width:820px){.cards{grid-template-columns:1fr}.row{display:block}.row.title{display:none}.fol:before{content:attr(data-name);display:block;font:600 12px system-ui;color:var(--mid);margin-top:7px}.row .sub{float:left;min-width:36px}article{padding:12px}#problem{flex-basis:100%}td,th{padding:7px 10px}}
+</style></head>
+<body><main>
+<header><div><small>Autoformalization · Development set · Seed 73</small><h1>Verdict accuracy and translation faithfulness</h1></div>
+<label>Training problems<select id="size"><option>768</option><option>192</option></select></label></header>
+<div class="wrap"><table><thead><tr><th>Method</th><th>Correct verdict</th><th>Faithful</th><th>Qualified</th><th>Error</th><th>Correct verdict with error</th></tr></thead><tbody id="totals"></tbody></table></div>
+<details><summary>How to read the results</summary>
+<p>The table follows the selected size and dataset. The case filters below affect only the reader. Each row uses the same development prompts. The final column counts errors among correct verdicts.</p>
+<p>Faithful means all premises and the query preserve the English under the task conventions. Qualified means a material interpretation or domain assumption is needed. Error means a claim changed, went missing or could not be formalized. An AI reviewer judged the English directly, with prior exposure to the SFT reference audit and no independent human validation. Identical outputs on the same prompt share one judgment.</p>
+<p>Rows follow the English sentence order. Brackets identify merged, omitted or repeated premises. Highlighting marks textual differences from continued SFT, including harmless rewrites.</p></details>
+<div class="filters">
+<label>Dataset<select id="dataset"><option value="">All datasets</option><option value="proofwriter">ProofWriter</option><option value="prontoqa">ProntoQA</option><option value="proverqa">ProverQA</option></select></label>
+<label>Compare with SFT<select id="method"><option value="">Either method</option><option value="1">SFT + RL</option><option value="2">SFT + OPD</option></select></label>
+<label>Cases<select id="filter"><option value="all">All translations</option><option value="gain">Became faithful</option><option value="loss">Lost faithfulness</option><option value="rating">Different English rating</option><option value="hidden">Correct verdict with translation error</option><option value="verdict">Different solver verdict</option><option value="same">Identical to SFT</option></select></label>
+<label>Search<input id="search" type="search" placeholder="ID, text or predicate"></label></div>
+<nav><button id="prev">← Previous</button><select aria-label="Problem" id="problem"></select><span id="count"></span><button id="next">Next →</button></nav>
+<article id="case"><small id="name"></small><h2 id="question"></h2><p id="expected" class="sub"></p><div class="cards" id="notes"></div>
+<p class="sub">Shading shows text that differs from SFT. Q marks the query.</p><div id="lines"></div></article>
+</main><script>
+const data=/*RECORDS*/[];
+const el=id=>document.getElementById(id);
+function append(parent,txt,cls='',tag='div'){let d=document.createElement(tag);d.textContent=txt;d.className=cls;parent.append(d);return d}
+let list=[];
+function draw(){
+ const i=el('problem').selectedIndex,x=list[i];
+ el('case').hidden=!x;el('prev').disabled=i<=0;el('next').disabled=i<0||i===list.length-1;
+ el('count').textContent=x?(i+1)+' / '+list.length:'No matches';if(!x)return;
+ el('name').textContent=x.id;el('question').textContent=x.english.at(-1);el('expected').textContent='Expected verdict · '+x.gold;
+ const notes=el('notes'),lines=el('lines');notes.replaceChildren();lines.replaceChildren();
+ const header=append(lines,'','row title');
+ for(const label of ['#','English',...x.outputs.map(o=>o.method)])append(header,label);
+ for(const o of x.outputs){
+  const c=append(notes,'','card '+o.reading);
+  append(c,o.method+' · '+o.reading[0].toUpperCase()+o.reading.slice(1),'','b');
+  append(c,'Solver '+o.prediction+' · '+(o.correct?'Correct':'Incorrect')+(o.query_reading==='error'?' · Query error':''),'sub');
+  append(c,o.reading_note,'','p');
+ }
+ x.english.forEach((s,j)=>{
+   const q=j===x.english.length-1,row=append(lines,'','row'+(q?' q':''));
+   append(row,q?'Q':j+1,'sub');append(row,s);
+   for(const o of x.outputs)append(row,o.lines[j],'fol'+(o.lines[j]!==x.outputs[0].lines[j]?' diff':'')).dataset.name=o.method;
+ });
+}
+function update(){
+ const current=el('problem').value,ds=el('dataset').value,group=data.filter(x=>x.training===Number(el('size').value)&&(!ds||x.dataset===ds));
+ const total=el('totals');total.replaceChildren();
+ group[0].outputs.forEach((o,i)=>{
+  const r=append(total,'','','tr'),run=group.map(x=>x.outputs[i]),right=run.filter(x=>x.correct);
+  const count=s=>run.filter(x=>x.reading===s).length,frac=n=>n+' / '+run.length+' ('+(100*n/run.length).toFixed(1)+'%)';
+  for(const t of [o.method,frac(right.length),frac(count('faithful')),count('qualified'),count('error'),right.filter(x=>x.reading==='error').length+' / '+right.length])append(r,t,'','td');
+ });
+ const method=Number(el('method').value),mode=el('filter').value,search=el('search').value.toLowerCase().trim();
+ list=group.filter(x=>{
+   const a=x.outputs[0],other=method?[x.outputs[method]]:x.outputs.slice(1);
+   return [x.id,...x.english,...x.outputs.flatMap(o=>[o.reading_note,...o.lines])].join(' ').toLowerCase().includes(search)&&
+    other.some(b=>({all:true,gain:a.reading!=='faithful'&&b.reading==='faithful',loss:a.reading==='faithful'&&b.reading!=='faithful',rating:a.reading!==b.reading,hidden:b.correct&&b.reading==='error',verdict:a.prediction!==b.prediction,same:a.text_sha256===b.text_sha256})[mode]);
+ });
+ const score=x=>new Set(x.outputs.map(o=>o.reading)).size===1?1:0;
+ list.sort((a,b)=>score(a)-score(b));
+ const select=el('problem');select.replaceChildren();for(const x of list)select.add(new Option(x.id,x.id));
+ if(list.some(x=>x.id===current))select.value=current;draw();
+}
+for(const id of ['dataset','size','method','filter','search'])el(id).oninput=update;
+el('problem').onchange=draw;
+for(const [id,step] of [['prev',-1],['next',1]])el(id).onclick=()=>{el('problem').selectedIndex+=step;draw()};
+update();
+</script></body></html>

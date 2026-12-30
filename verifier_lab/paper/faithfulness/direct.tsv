@@ -1,0 +1,193 @@
+id	training	reading	query_reading	reading_note
+proverqa:easy:157:q	768	faithful	faithful	Appreciating tradition is asserted for Maximiliano. The query concerns a different person, Hank, and negates valuing hospitality.
+proverqa:easy:157:q	192	faithful	faithful	Appreciating tradition is asserted for Maximiliano. The query concerns a different person, Hank, and negates valuing hospitality.
+proverqa:easy:497:q	768	faithful	faithful	Huxley's daredevil fact agrees with the first alternative. Explicit exclusion of both is XOR. Query is cautious.
+proverqa:easy:497:q	192	faithful	faithful	Huxley's daredevil fact agrees with the first alternative. Explicit exclusion of both is XOR. Query is cautious.
+proverqa:easy:69:q	768	qualified	faithful	P1 uses inclusive OR for bare “either … or”. Exclusivity is unspecified. P2 rules out ignoring signs for Raul, so both readings agree here. The medical attention query is intact.
+proverqa:easy:69:q	192	qualified	faithful	P1 uses inclusive OR for bare “either … or”. Exclusivity is unspecified. P2 rules out ignoring signs for Raul, so both readings agree here. The medical attention query is intact.
+proverqa:easy:297:q	768	faithful	faithful	Both consequences of leadership are under the implication. Samuel's membership and the preservation query are intact.
+proverqa:easy:297:q	192	faithful	faithful	P2 is conjoined inside P1's universal. Samuel's fact is independent of x, so this preserves both statements over a nonempty human domain. Query is intact.
+proverqa:easy:265:q	768	faithful	faithful	The opportunities fact links to the exclusive alternatives under Edgar's adaptability. The query selects planned goals.
+proverqa:easy:265:q	192	faithful	faithful	The opportunities fact links to the exclusive alternatives under Edgar's adaptability. The query selects planned goals.
+proverqa:easy:437:q	768	faithful	faithful	P2 explicitly permits both pursuits. Inclusive OR captures this. The research rule and both negative Beckham statements are intact.
+proverqa:easy:437:q	192	faithful	faithful	P2 explicitly permits both pursuits. Inclusive OR captures this. The research rule and both negative Beckham statements are intact.
+proverqa:medium:288:q	768	error	faithful	P4 adds XOR to beard implying hair. That excludes anyone with a beard, contradicting P1. The cold query is intact.
+proverqa:medium:288:q	192	error	faithful	P4 places XOR between a conjunction and an implication. It rules out a beard and allows neither beard nor hair. The cold query is intact.
+proverqa:easy:450:q	768	qualified	faithful	P1 explicitly excludes both and the query permits both. P5 uses inclusive OR for bare “either … or” about generosity and kindness, which leaves exclusivity open.
+proverqa:easy:450:q	192	qualified	faithful	P1 explicitly excludes both and the query permits both. P5 uses inclusive OR for bare “either … or” about generosity and kindness, which leaves exclusivity open.
+proverqa:easy:131:q	768	faithful	faithful	The two exclusive choices have different scopes, as consequent in P2 and antecedent in P4. The query conjoins brain and sensory processing for Kayleigh.
+proverqa:easy:131:q	192	faithful	faithful	The two exclusive choices have different scopes, as consequent in P2 and antecedent in P4. The query conjoins brain and sensory processing for Kayleigh.
+proofwriter:dev:AttNoneg-OWA-D5-752:Q3	768	faithful	faithful	All kind things are big, while young implies cold specifically for Charlie. The query asks whether Charlie is big.
+proofwriter:dev:AttNoneg-OWA-D5-752:Q3	192	faithful	faithful	All kind things are big, while young implies cold specifically for Charlie. The query asks whether Charlie is big.
+proofwriter:dev:AttNoneg-OWA-D5-1122:Q20	768	faithful	faithful	Round implies white and white implies blue in the stated directions. The query asks whether Fiona is round.
+proofwriter:dev:AttNoneg-OWA-D5-1122:Q20	192	faithful	faithful	Round implies white and white implies blue in the stated directions. The query asks whether Fiona is round.
+proofwriter:dev:AttNeg-OWA-D5-1047:Q4	768	faithful	faithful	Harry's size and the rough-and-young condition on kindness are present. The query negates furry for Erin.
+proofwriter:dev:AttNeg-OWA-D5-1047:Q4	192	error	faithful	Drops P6 big(Harry) and substitutes kind for rough in P14. The negative Erin query is intact.
+proofwriter:dev:AttNoneg-OWA-D5-1284:Q18	768	faithful	faithful	P8 states the general young-to-furry rule and P15 repeats it for Harry. Both green and nice-and-green imply big. The query asks whether Bob is smart.
+proofwriter:dev:AttNoneg-OWA-D5-1284:Q18	192	faithful	faithful	P8 states the general young-to-furry rule and P15 repeats it for Harry. Both green and nice-and-green imply big. The query asks whether Bob is smart.
+proofwriter:dev:AttNoneg-OWA-D5-111:Q14	768	faithful	faithful	Bob's color, temperature and size facts and all three conjunctive rules survive. Nice and kind remain distinct. Query is nice(Bob).
+proofwriter:dev:AttNoneg-OWA-D5-111:Q14	192	faithful	faithful	Bob's color, temperature and size facts and all three conjunctive rules survive. Nice and kind remain distinct. Query is nice(Bob).
+proofwriter:dev:AttNeg-OWA-D5-641:Q8	768	faithful	faithful	Erin's rule requires big and negative young as conditions for blue. The query correctly negates blue for Erin.
+proofwriter:dev:AttNeg-OWA-D5-641:Q8	192	faithful	faithful	Erin's rule requires big and negative young as conditions for blue. The query correctly negates blue for Erin.
+proofwriter:dev:AttNeg-OWA-D5-1028:Q14	768	faithful	faithful	Gary's negative fact and the negated young condition in P17 are preserved. Bob's rule is local. The query asks whether Erin is blue.
+proofwriter:dev:AttNeg-OWA-D5-1028:Q14	192	faithful	faithful	Gary's negative fact and the negated young condition in P17 are preserved. Bob's rule is local. The query asks whether Erin is blue.
+proofwriter:dev:AttNeg-OWA-D5-107:Q14	768	faithful	faithful	Dave's cold-and-young rule stays local. Cold with young gives furry and cold with furry gives smart. The query is about Harry being cold.
+proofwriter:dev:AttNeg-OWA-D5-107:Q14	192	faithful	faithful	Dave's cold-and-young rule stays local. Cold with young gives furry and cold with furry gives smart. The query is about Harry being cold.
+proofwriter:dev:AttNeg-OWA-D5-1015:Q12	768	faithful	faithful	Dave's negative nice fact and the negative smart consequence survive. Anne's size and color both condition roundness. The query asks about smart.
+proofwriter:dev:AttNeg-OWA-D5-1015:Q12	192	faithful	faithful	Dave's negative nice fact and the negative smart consequence survive. Anne's size and color both condition roundness. The query asks about smart.
+proofwriter:dev:AttNeg-OWA-D5-56:Q1	768	error	faithful	P11 substitutes red for smart in Dave's smart-and-white rule. P10 already yields big(Dave) and the query asks about Harry, so this is easy to miss.
+proofwriter:dev:AttNeg-OWA-D5-56:Q1	192	faithful	faithful	P11 keeps smart and white as Dave's two conditions. Fiona's rule and the direct big(Harry) query are intact.
+proverqa:medium:303:q	768	error	faithful	P1 gives Rio the blueprint and prototype rule that belongs to Bryson. The query is about Rio and allows both activities, but build_innovative_devices is disconnected from P4's builds_innovative_devices.
+proverqa:medium:303:q	192	error	faithful	P1 moves Bryson's rule to Rio. P4 also labels a polymath as a polymerist. The query keeps Rio and inclusive OR.
+proofwriter:dev:AttNeg-OWA-D5-1049:Q7	768	faithful	faithful	Erin's and Harry's negative facts are distinct. Dave's rule negates young. P16 negates blue inside the condition. Query is nice(Anne).
+proofwriter:dev:AttNeg-OWA-D5-1049:Q7	192	faithful	faithful	Erin's and Harry's negative facts are distinct. Dave's rule negates young. P16 negates blue inside the condition. Query is nice(Anne).
+proverqa:medium:127:q	768	qualified	faithful	P1 and P5 use lives_in_city while P7 and P8 use city_dweller. Natural synonyms become independent atoms unless read as separate benchmark categories. The rural query is negative.
+proverqa:medium:127:q	192	error	faithful	P2 and P4 split the same phrase into works_on_land and work_on_land. The city-residence predicates also differ. The negative rural query survives.
+proofwriter:dev:AttNeg-OWA-D5-320:Q10	768	faithful	faithful	Green and rough imply negative blue. Blue and nice imply negative rough. P16 negates white in its condition. The query is positive white for Fiona.
+proofwriter:dev:AttNeg-OWA-D5-320:Q10	192	faithful	faithful	Green and rough imply negative blue. Blue and nice imply negative rough. P16 negates white in its condition. The query is positive white for Fiona.
+proofwriter:dev:AttNoneg-OWA-D5-329:Q14	768	faithful	faithful	Smart with cold gives kind, smart with blue gives nice, and Bob's nice-to-cold rule stays local. The query asks whether Fiona is blue.
+proofwriter:dev:AttNoneg-OWA-D5-329:Q14	192	faithful	faithful	Smart with cold gives kind, smart with blue gives nice, and Bob's nice-to-cold rule stays local. The query asks whether Fiona is blue.
+proofwriter:dev:AttNeg-OWA-D5-831:Q2	768	faithful	faithful	Charlie is quiet and explicitly not round. Quiet with negative young gives big. The query correctly negates Charlie's quietness.
+proofwriter:dev:AttNeg-OWA-D5-831:Q2	192	faithful	faithful	Charlie is quiet and explicitly not round. Quiet with negative young gives big. The query correctly negates Charlie's quietness.
+proofwriter:dev:AttNoneg-OWA-D5-73:Q10	768	faithful	faithful	Anne's blue-to-green rule is local. Green with rough gives smart and red with kind gives rough. The query negates rough for Anne.
+proofwriter:dev:AttNoneg-OWA-D5-73:Q10	192	faithful	faithful	Anne's blue-to-green rule is local. Green with rough gives smart and red with kind gives rough. The query negates rough for Anne.
+proofwriter:dev:AttNeg-OWA-D5-523:Q17	768	faithful	faithful	The source repeats white-to-nice twice. Both copies survive. Anne's rule has negative white as a condition and the query also negates white.
+proofwriter:dev:AttNeg-OWA-D5-523:Q17	192	faithful	faithful	The source repeats white-to-nice twice. Both copies survive. Anne's rule has negative white as a condition and the query also negates white.
+proverqa:medium:270:q	768	faithful	faithful	Alyssa and Superman are distinct. P4 enforces an exclusive choice and P7 and P9 allow both. The query uses the same expedition predicate as P4.
+proverqa:medium:270:q	192	faithful	faithful	Alyssa and Superman are distinct. P4 enforces an exclusive choice and P7 and P9 allow both. The query uses the same expedition predicate as P4.
+proverqa:medium:230:q	768	qualified	faithful	P2, P3 and P7 quantify over everyone. Correct if the domain consists only of scientists. The text does not explicitly type Cyrus and Jane. Query concerns Cyrus.
+proverqa:medium:230:q	192	error	faithful	P2, P3 and P7 use a single unquantified X in place of all scientists. In this syntax X is a constant. The Cyrus query is correct.
+proverqa:medium:64:q	768	faithful	faithful	P3 has two conditions. P6 excludes both outcomes, while P4 and P9 are disjunctions about different people. The query concerns Cyrus improving healthcare.
+proverqa:medium:64:q	192	error	faithful	P3 collapses investigating diseases and developing treatments into one atom with no definition connecting it to the two conjuncts. The query remains intact.
+proofwriter:dev:AttNoneg-OWA-D5-370:Q7	768	faithful	faithful	Harry's cold-to-rough rule coexists with general rough-to-cold. Both kind and cold are required for smart. Query concerns Anne.
+proofwriter:dev:AttNoneg-OWA-D5-370:Q7	192	faithful	faithful	Harry's cold-to-rough rule coexists with general rough-to-cold. Both kind and cold are required for smart. Query concerns Anne.
+proofwriter:dev:RelNoneg-OWA-D5-1009:Q20	768	faithful	faithful	The squirrel gets cold in P8 and the mouse becomes red in P11. The mouse visits the lion in P13. The query introduces big for the cat.
+proofwriter:dev:RelNoneg-OWA-D5-1009:Q20	192	faithful	faithful	The squirrel gets cold in P8 and the mouse becomes red in P11. The mouse visits the lion in P13. The query introduces big for the cat.
+proofwriter:dev:AttNeg-OWA-D5-1105:Q3	768	faithful	faithful	Bob lacks nice and Charlie lacks furry. Harry's two conditions remain local. Blue with white negates nice. Query is cold(Gary).
+proofwriter:dev:AttNeg-OWA-D5-1105:Q3	192	faithful	faithful	Bob lacks nice and Charlie lacks furry. Harry's two conditions remain local. Blue with white negates nice. Query is cold(Gary).
+prontoqa:validation:109:q	768	faithful	faithful	Rex is both wumpus and vumpus. Impuses lack rainy while zumpuses have it. The query is positive rainy.
+prontoqa:validation:109:q	192	faithful	faithful	Rex is both wumpus and vumpus. Impuses lack rainy while zumpuses have it. The query is positive rainy.
+prontoqa:validation:30:q	768	error	faithful	P17 says wumpuses are not feisty. Both outputs narrow the rule to vumpuses, a separate class in P1. The query is about Max being blue.
+prontoqa:validation:30:q	192	error	faithful	P17 says wumpuses are not feisty. Both outputs narrow the rule to vumpuses, a separate class in P1. The query is about Max being blue.
+prontoqa:validation:98:q	768	faithful	faithful	Grimpuses are cold while dumpuses lack cold. Both of Sally's memberships are intact and the query negates cold.
+prontoqa:validation:98:q	192	faithful	faithful	Grimpuses are cold while dumpuses lack cold. Both of Sally's memberships are intact and the query negates cold.
+prontoqa:validation:129:q	768	faithful	faithful	Vumpus implies negative fast while gorpus implies fast. Sally is a jompus and sterpus. The query asks about fast.
+prontoqa:validation:129:q	192	faithful	faithful	Vumpus implies negative fast while gorpus implies fast. Sally is a jompus and sterpus. The query asks about fast.
+prontoqa:validation:167:q	768	faithful	faithful	Dumpuses are sweet and grimpuses lack sweet. Rex retains both brimpus and gorpus. The query is positive sweet.
+prontoqa:validation:167:q	192	faithful	faithful	Dumpuses are sweet and grimpuses lack sweet. Rex retains both brimpus and gorpus. The query is positive sweet.
+prontoqa:validation:74:q	768	faithful	faithful	Zumpuses lack liquid while jompuses have it. Sam's wumpus and shumpus facts and positive liquid query are preserved.
+prontoqa:validation:74:q	192	faithful	faithful	Zumpuses lack liquid while jompuses have it. Sam's wumpus and shumpus facts and positive liquid query are preserved.
+prontoqa:validation:177:q	768	faithful	faithful	Sterpuses have metallic and lorpuses lack it. Wren remains both yumpus and jompus with a positive metallic query.
+prontoqa:validation:177:q	192	faithful	faithful	Sterpuses have metallic and lorpuses lack it. Wren remains both yumpus and jompus with a positive metallic query.
+prontoqa:validation:77:q	768	faithful	faithful	Rompuses are slow while jompuses lack slow. Alex is a lempus and zumpus with positive slow as the query.
+prontoqa:validation:77:q	192	faithful	faithful	Rompuses are slow while jompuses lack slow. Alex is a lempus and zumpus with positive slow as the query.
+prontoqa:validation:140:q	768	faithful	faithful	Numpuses are large, brimpuses lack large, and Polly is both a tumpus and dumpus. The query negates large.
+prontoqa:validation:140:q	192	faithful	faithful	Numpuses are large, brimpuses lack large, and Polly is both a tumpus and dumpus. The query negates large.
+prontoqa:validation:135:q	768	faithful	faithful	Wumpus leads to rompus and rompus to dumpus. Brimpuses are metallic and jompuses lack metallic. Polly's query is negative metallic.
+prontoqa:validation:135:q	192	faithful	faithful	Wumpus leads to rompus and rompus to dumpus. Brimpuses are metallic and jompuses lack metallic. Polly's query is negative metallic.
+prontoqa:validation:13:q	768	faithful	faithful	Stella has tumpus and sterpus. Shumpus leads to brimpus, which lacks metallic. Gorpus gives positive metallic. Query is negative metallic.
+prontoqa:validation:13:q	192	faithful	faithful	Stella has tumpus and sterpus. Shumpus leads to brimpus, which lacks metallic. Gorpus gives positive metallic. Query is negative metallic.
+prontoqa:validation:116:q	768	faithful	faithful	Sally's numpus and lorpus facts stay separate. The grimpus-to-gorpus link and gorpus-to-negative-fruity rule survive. Query asks fruity.
+prontoqa:validation:116:q	192	faithful	faithful	Sally's numpus and lorpus facts stay separate. The grimpus-to-gorpus link and gorpus-to-negative-fruity rule survive. Query asks fruity.
+prontoqa:validation:47:q	768	faithful	faithful	Alex is a gorpus and zumpus. Shumpus implies impus and impus implies negative cold. Lempus gives cold. The query is positive cold.
+prontoqa:validation:47:q	192	faithful	faithful	Alex is a gorpus and zumpus. Shumpus implies impus and impus implies negative cold. Lempus gives cold. The query is positive cold.
+prontoqa:validation:125:q	768	faithful	faithful	Alex is a zumpus and shumpus. Yumpus lacks bitter and impus has bitter. The jompus-to-tumpus-to-impus links and negative bitter query survive.
+prontoqa:validation:125:q	192	faithful	faithful	Alex is a zumpus and shumpus. Yumpus lacks bitter and impus has bitter. The jompus-to-tumpus-to-impus links and negative bitter query survive.
+prontoqa:validation:108:q	768	faithful	faithful	Fae is gorpus and grimpus. Shumpus implies negative metallic while lorpus implies metallic. The query negates metallic.
+prontoqa:validation:108:q	192	faithful	faithful	Fae is gorpus and grimpus. Shumpus implies negative metallic while lorpus implies metallic. The query negates metallic.
+prontoqa:validation:7:q	768	faithful	faithful	Sam is zumpus and shumpus. The lorpus-to-tumpus-to-dumpus sequence and opposing grimpus and dumpus rules for loud survive. The query asks loud.
+prontoqa:validation:7:q	192	faithful	faithful	Sam is zumpus and shumpus. The lorpus-to-tumpus-to-dumpus sequence and opposing grimpus and dumpus rules for loud survive. The query asks loud.
+prontoqa:validation:174:q	768	faithful	faithful	Sam has both impus and lorpus. Sterpus implies shumpus, which lacks hot. Dumpus gives hot. Query is negative hot.
+prontoqa:validation:174:q	192	faithful	faithful	Sam has both impus and lorpus. Sterpus implies shumpus, which lacks hot. Dumpus gives hot. Query is negative hot.
+prontoqa:validation:44:q	768	faithful	faithful	Polly's dumpus and lorpus facts survive. Gorpus leads to lempus and shy while brimpus gives negative shy. Query negates shy.
+prontoqa:validation:44:q	192	faithful	faithful	Polly's dumpus and lorpus facts survive. Gorpus leads to lempus and shy while brimpus gives negative shy. Query negates shy.
+prontoqa:validation:195:q	768	faithful	faithful	The distinct vumpus and wumpus links are preserved through tumpus. Shumpus gives negative sweet. Sam's jompus and dumpus facts and negative sweet query survive.
+prontoqa:validation:195:q	192	faithful	faithful	The distinct vumpus and wumpus links are preserved through tumpus. Shumpus gives negative sweet. Sam's jompus and dumpus facts and negative sweet query survive.
+prontoqa:validation:164:q	768	faithful	faithful	Lorpus leads to yumpus and impus. Lempus gives blue and jompus gives negative blue. The query negates blue for Max.
+prontoqa:validation:164:q	192	faithful	faithful	Lorpus leads to yumpus and impus. Lempus gives blue and jompus gives negative blue. The query negates blue for Max.
+prontoqa:validation:196:q	768	faithful	faithful	Rompus leads to lorpus and negative large. The gorpus rule gives positive large. Alex is yumpus and zumpus. Query negates large.
+prontoqa:validation:196:q	192	faithful	faithful	Rompus leads to lorpus and negative large. The gorpus rule gives positive large. Alex is yumpus and zumpus. Query negates large.
+prontoqa:validation:40:q	768	faithful	faithful	Sam retains lorpus and yumpus. Wumpus leads to dumpus and rompus. Rompus implies earthy while zumpus lacks earthy. Query negates earthy.
+prontoqa:validation:40:q	192	faithful	faithful	Sam retains lorpus and yumpus. Wumpus leads to dumpus and rompus. Rompus implies earthy while zumpus lacks earthy. Query negates earthy.
+prontoqa:validation:87:q	768	faithful	faithful	Alex is impus and rompus. Gorpus implies jompus and jompus implies shumpus. Shumpus gives shy and yumpus lacks shy. Query negates shy.
+prontoqa:validation:87:q	192	faithful	faithful	Alex is impus and rompus. Gorpus implies jompus and jompus implies shumpus. Shumpus gives shy and yumpus lacks shy. Query negates shy.
+prontoqa:validation:19:q	768	faithful	faithful	Max retains dumpus and lempus. Wumpus leads to rompus and grimpus. Gorpus gives transparent and zumpus lacks transparent. Query is positive.
+prontoqa:validation:19:q	192	faithful	faithful	Max retains dumpus and lempus. Wumpus leads to rompus and grimpus. Gorpus gives transparent and zumpus lacks transparent. Query is positive.
+prontoqa:validation:71:q	768	faithful	faithful	Wren is grimpus and lorpus. The yumpus-to-wumpus-to-sterpus chain and positive fast consequence survive, as does the negative fast query.
+prontoqa:validation:71:q	192	faithful	faithful	Wren is grimpus and lorpus. The yumpus-to-wumpus-to-sterpus chain and positive fast consequence survive, as does the negative fast query.
+prontoqa:validation:175:q	768	faithful	faithful	Alex is numpus and impus. Lempus leads to zumpus and yumpus. Yumpuses are temperate and lorpuses lack temperate. Query negates temperate.
+prontoqa:validation:175:q	192	faithful	faithful	Alex is numpus and impus. Lempus leads to zumpus and yumpus. Yumpuses are temperate and lorpuses lack temperate. Query negates temperate.
+prontoqa:validation:103:q	768	faithful	faithful	Wumpus and vumpus are distinguished. Gorpus leads to impus then grimpus. Grimpus gives discordant and lorpus lacks it. Rex's query is positive.
+prontoqa:validation:103:q	192	faithful	faithful	Wumpus and vumpus are distinguished. Gorpus leads to impus then grimpus. Grimpus gives discordant and lorpus lacks it. Rex's query is positive.
+prontoqa:validation:130:q	768	faithful	faithful	Polly is tumpus and brimpus. The yumpus-to-grimpus-to-zumpus sequence is intact. Sterpus gives negative windy and zumpus gives positive windy. Query is positive.
+prontoqa:validation:130:q	192	faithful	faithful	Polly is tumpus and brimpus. The yumpus-to-grimpus-to-zumpus sequence is intact. Sterpus gives negative windy and zumpus gives positive windy. Query is positive.
+prontoqa:validation:194:q	768	faithful	faithful	Stella retains lorpus and gorpus. Lorpus implies both wumpus and vumpus. Grimpuses are nervous and numpuses lack nervous. Query negates nervous.
+prontoqa:validation:194:q	192	faithful	faithful	Stella retains lorpus and gorpus. Lorpus implies both wumpus and vumpus. Grimpuses are nervous and numpuses lack nervous. Query negates nervous.
+prontoqa:validation:106:q	768	faithful	faithful	Fae is wumpus and lempus. Rompus leads to shumpus then jompus. Jompus is brown and impus lacks brown. Query negates brown.
+prontoqa:validation:106:q	192	faithful	faithful	Fae is wumpus and lempus. Rompus leads to shumpus then jompus. Jompus is brown and impus lacks brown. Query negates brown.
+prontoqa:validation:56:q	768	faithful	faithful	Sam is grimpus and impus. Gorpus leads to vumpus then rompus. Rompus gives negative discordant and brimpus gives positive discordant. Query is positive.
+prontoqa:validation:56:q	192	faithful	faithful	Sam is grimpus and impus. Gorpus leads to vumpus then rompus. Rompus gives negative discordant and brimpus gives positive discordant. Query is positive.
+prontoqa:validation:152:q	768	faithful	faithful	Alex retains grimpus and jompus. Lorpus leads to vumpus then lempus. Lempus gives floral and impus lacks floral. The query is positive floral.
+prontoqa:validation:152:q	192	faithful	faithful	Alex retains grimpus and jompus. Lorpus leads to vumpus then lempus. Lempus gives floral and impus lacks floral. The query is positive floral.
+proofwriter:dev:RelNoneg-OWA-D5-502:Q8	768	faithful	faithful	P8 fixes the squirrel's target as bear and P9 fixes the rabbit's target as mouse. The query negates the rabbit seeing the squirrel.
+proofwriter:dev:RelNoneg-OWA-D5-502:Q8	192	error	faithful	P8 and P9 replace bear and mouse respectively with x as the second argument of sees. The query keeps its direction and negative sign.
+proofwriter:dev:RelNoneg-OWA-D5-322:Q17	768	faithful	faithful	P1 has the eagle chasing the mouse as required by P14. The cow needs the mouse in P17. The query negates the mouse eating the cow.
+proofwriter:dev:RelNoneg-OWA-D5-322:Q17	192	error	faithful	P1 reverses who chases whom. The eagle should chase the mouse. P14 still uses the original order and the query is intact.
+proverqa:medium:480:q	768	faithful	faithful	P1 is a general rule. P2 and P3 put exclusive choices in conclusions, P6 and P8 in conditions. Devin's negative discovery query uses the P2 predicate.
+proverqa:medium:480:q	192	faithful	faithful	P1 is a general rule. P2 and P3 put exclusive choices in conclusions, P6 and P8 in conditions. Devin's negative discovery query uses the P2 predicate.
+proofwriter:dev:RelNeg-OWA-D5-966:Q17	768	faithful	faithful	The green cow-eater fails to see the eagle in P8. P16 makes the dog young, independent of the eater's identity. Query negates red(Dog).
+proofwriter:dev:RelNeg-OWA-D5-966:Q17	192	faithful	faithful	The green cow-eater fails to see the eagle in P8. P16 makes the dog young, independent of the eater's identity. Query negates red(Dog).
+proverqa:hard:147:q	768	error	faithful	P8 says mutually exclusive. XOR also requires at least one, so P9 now forces working well under pressure. P11's nested implications correctly encode a joint condition. Query intact.
+proverqa:hard:147:q	192	error	faithful	P8 strengthens mutual exclusion to exactly one, forcing work under pressure given P9. P3 and P11 also separate experienced from having experience. Query intact.
+proverqa:easy:10:q	768	faithful	faithful	The misspelled enviromentalist is used consistently for Sasha, Bodhi and Marvin. All exclusions and the respected-leader query for Bodhi are intact.
+proverqa:easy:10:q	192	faithful	faithful	The misspelled enviromentalist is used consistently for Sasha, Bodhi and Marvin. All exclusions and the respected-leader query for Bodhi are intact.
+proverqa:medium:225:q	768	faithful	faithful	Beckham's lab and conference disjunction, both paired consequences and Amiyah's separate negative fact are preserved. Query includes all three conjuncts, including innovative research.
+proverqa:medium:225:q	192	faithful	faithful	Beckham's lab and conference disjunction, both paired consequences and Amiyah's separate negative fact are preserved. Query includes all three conjuncts, including innovative research.
+proofwriter:dev:RelNeg-OWA-D5-146:Q16	768	faithful	faithful	P9 makes the squirrel visit the bear. P15 preserves the negative lion condition and the negative squirrel conclusion. The cow visits the lion in the query.
+proofwriter:dev:RelNeg-OWA-D5-146:Q16	192	faithful	faithful	P9 makes the squirrel visit the bear. P15 preserves the negative lion condition and the negative squirrel conclusion. The cow visits the lion in the query.
+proverqa:medium:430:q	768	faithful	faithful	P4, P6 and the query use educate_others consistently as shorthand for environmental education, the only kind mentioned. The negative query is about Natalie, distinct from Shane.
+proverqa:medium:430:q	192	faithful	faithful	Both nature rules include the environmental qualifier. Pandabear, Shane and Natalie stay distinct, and the query negates environmental education for Natalie.
+proverqa:medium:486:q	768	error	faithful	P11 substitutes presenting at conferences for participating in workshops. P6 and P9 also make “not necessarily both” exclusive. The negative publication query survives.
+proverqa:medium:486:q	192	error	faithful	P11 substitutes presenting for workshops. P6 and P9 forbid both when both are allowed. P7 and P8 also separate two mentions of leading expert. The negative query is intact.
+proverqa:medium:354:q	768	qualified	faithful	P3's generic expert and P4's expert in archaeology share a predicate. This assumes archaeology is the implicit field of expertise. The discovery query correctly negates the P4 outcome.
+proverqa:medium:354:q	192	error	faithful	P3 and P4 use expert in ancient arts, introducing a different field and collapsing general expertise with archaeological expertise. The negative discovery query is intact.
+proofwriter:dev:RelNeg-OWA-D5-224:Q3	768	error	faithful	P12 uses nice where the English says kind. This merges two distinct attributes. The nice dog now visits the mouse once it visits itself. Query asks only about tiger size.
+proofwriter:dev:RelNeg-OWA-D5-224:Q3	192	faithful	faithful	P12 requires kind, distinct from the nice facts and P20. P19 keeps the negative size condition on the dog. Query asks about tiger size.
+proofwriter:dev:RelNeg-OWA-D5-199:Q21	768	faithful	faithful	P15 negates the rabbit needing the dog. P16 makes the mouse green using the rabbit's coldness. Query negates the dog needing the squirrel.
+proofwriter:dev:RelNeg-OWA-D5-199:Q21	192	faithful	faithful	P15 negates the rabbit needing the dog. P16 makes the mouse green using the rabbit's coldness. Query negates the dog needing the squirrel.
+proofwriter:dev:RelNoneg-OWA-D5-369:Q12	768	faithful	faithful	P19 fixes the lion as chaser, P20 fixes the squirrel as kind and P21 has the cow liking the squirrel. The query negates the lion liking the rabbit.
+proofwriter:dev:RelNoneg-OWA-D5-369:Q12	192	faithful	faithful	P19 fixes the lion as chaser, P20 fixes the squirrel as kind and P21 has the cow liking the squirrel. The query negates the lion liking the rabbit.
+proofwriter:dev:RelNoneg-OWA-D5-584:Q19	768	faithful	faithful	The cat is the chaser in P16 and needs the eagle in P20. The eagle chases the bear inside P19, which the query negates.
+proofwriter:dev:RelNoneg-OWA-D5-584:Q19	192	faithful	faithful	The cat is the chaser in P16 and needs the eagle in P20. The eagle chases the bear inside P19, which the query negates.
+proofwriter:dev:RelNoneg-OWA-D5-781:Q18	768	faithful	faithful	P13 makes the rabbit see the lion. The squirrel chases the rabbit in P15. The reflexive query correctly gives both arguments as squirrel.
+proofwriter:dev:RelNoneg-OWA-D5-781:Q18	192	faithful	faithful	P13 makes the rabbit see the lion. The squirrel chases the rabbit in P15. The reflexive query correctly gives both arguments as squirrel.
+proverqa:hard:481:q	768	qualified	faithful	P13 assumes all individuals are dinosaurs and makes bare “either … or” exclusive. A dinosaur with both properties need not become formidable under this reading. The agility query is intact.
+proverqa:hard:481:q	192	qualified	faithful	P13 assumes a dinosaur domain and uses inclusive OR for bare “either … or”. This includes dinosaurs with both properties. The agility query is intact.
+proverqa:hard:291:q	768	qualified	faithful	P2 and P5 say has experience. P12 says experienced and uses a separate predicate. This breaks the link under a synonymous reading, though experienced could demand more experience. Query asks about mountaineering goals.
+proverqa:hard:291:q	192	qualified	faithful	P2 and P5 say has experience. P12 says experienced and uses a separate predicate. This breaks the link under a synonymous reading, though experienced could demand more experience. Query asks about mountaineering goals.
+proofwriter:dev:RelNeg-OWA-D5-925:Q2	768	faithful	faithful	The bear needs the cat in P14 and the eagle becomes blue in P17. P19 negates the bear visiting the squirrel. Query negates blue(Bear).
+proofwriter:dev:RelNeg-OWA-D5-925:Q2	192	faithful	faithful	The bear needs the cat in P14 and the eagle becomes blue in P17. P19 negates the bear visiting the squirrel. Query negates blue(Bear).
+proverqa:hard:287:q	768	faithful	faithful	Andi and Noel have separate learning rules. Noel's two negative facts and exclusive communication choices survive. The adventurous query names Noel.
+proverqa:hard:287:q	192	faithful	faithful	Novel consistently denotes Noel across the facts, both learning and polyglot rules, and the adventurous query. No other character uses that name.
+proofwriter:dev:RelNeg-OWA-D5-111:Q21	768	faithful	faithful	P1 gives the eagle as chaser. P16 conditions on the mouse failing to chase the lion. The query negates the squirrel needing the mouse.
+proofwriter:dev:RelNeg-OWA-D5-111:Q21	192	error	faithful	P1 reverses eagle and mouse in chases. The negative visit facts and the negative need query are intact.
+proverqa:medium:59:q	768	qualified	faithful	P5 and P6 assume an entomologist-only domain. Plain “either … or” is inclusive. The short and full references to Lara are consistent and distinct from Andrew. The query negates inspiring future researchers.
+proverqa:medium:59:q	192	qualified	faithful	P5 and P6 assume an entomologist-only domain. Plain “either … or” is inclusive. The short and full references to Lara are consistent and distinct from Andrew. The query negates inspiring future researchers.
+proofwriter:dev:RelNeg-OWA-D5-183:Q11	768	faithful	faithful	P13 negates the squirrel eating the mouse. P15 and P19 both have negative conclusions about the mouse. Query is positive with squirrel as eater.
+proofwriter:dev:RelNeg-OWA-D5-183:Q11	192	faithful	faithful	P13 negates the squirrel eating the mouse. P15 and P19 both have negative conclusions about the mouse. Query is positive with squirrel as eater.
+proverqa:hard:478:q	768	qualified	faithful	P12 and P15 drop “in her interactions with her patients”. This works if the same context applies throughout. The appositive in the query correctly resolves to Dayana.
+proverqa:hard:478:q	192	error	error	The query introduces Silent_Patient as a separate constant even though it names Dayana. P12 and P15 also split rational_thoughts from P8's has_rational_thoughts.
+proofwriter:dev:RelNoneg-OWA-D5-873:Q8	768	faithful	faithful	The eagle needs the tiger in P17. The bear likes the eagle in P20. P25 tests the bear's color and makes the variable round. Query negates green(Tiger).
+proofwriter:dev:RelNoneg-OWA-D5-873:Q8	192	faithful	faithful	The eagle needs the tiger in P17. The bear likes the eagle in P20. P25 tests the bear's color and makes the variable round. Query negates green(Tiger).
+proverqa:hard:207:q	768	faithful	faithful	Slick and Jase each have two consequences of being a senior officer. The two work-ethic XOR rules attach to Cuddles and Jase. The respect query names Jase.
+proverqa:hard:207:q	192	faithful	faithful	Slick and Jase each have two consequences of being a senior officer. The two work-ethic XOR rules attach to Cuddles and Jase. The respect query names Jase.
+proverqa:hard:86:q	768	error	faithful	P9 uses has_stealthy but P15 uses is_stealthy for the same property, so Forest's stealth in P19 cannot trigger P9. The survival query is intact.
+proverqa:hard:86:q	192	error	faithful	P8 and P19 use stealthy while P9 and P15 use has_stealth. P1 and P12 also give different names to strong instincts. The survival query is intact.
+proverqa:hard:194:q	768	error	faithful	P3 and P8 split identical marine-life knowledge into two predicates. P3 also turns “not necessarily related” into mutual exclusion. The query correctly negates passion for research.
+proverqa:hard:194:q	192	error	faithful	P3 asserts XOR even though “not necessarily related” gives no basis for ruling out both experience and knowledge. This forces lack of knowledge given P1 and P2. Query intact.
+proverqa:hard:455:q	768	qualified	faithful	P10 takes bare “either … or” inclusively, allowing Amelie to value knowledge and embrace criticism together. P11 gets the direction of “if” right. The query explicitly allows both.
+proverqa:hard:455:q	192	qualified	faithful	P10 takes bare “either … or” inclusively, allowing Amelie to value knowledge and embrace criticism together. P11 gets the direction of “if” right. The query explicitly allows both.
+proverqa:hard:94:q	768	error	faithful	P9 permits both practical thinking and being visionary despite explicit exclusion. P21 collapses passion for rare-fruit cultivation into general passion. Query asks about Rio's success.
+proverqa:hard:94:q	192	error	faithful	P9's practical-thinker/visionary exclusion is missing. P5, P6 and P8 repeat. P13 loses the separate conditions of following dreams and helping others. Query intact.
+proverqa:hard:129:q	768	error	faithful	P35 adds investigating truth as a third XOR input to the awareness/status quo rule. P9 and P25 also split passionate and has passion. Query asks about Gavin breaking barriers.
+proverqa:hard:129:q	192	error	faithful	P28 substitutes dedication for Eduardo's passion, even though P25 uses has_passion for the same phrase about Gavin. P9 and P25 also split passion. Query is intact.

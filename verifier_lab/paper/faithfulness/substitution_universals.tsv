@@ -1,0 +1,96 @@
+id	premise	english
+proverqa:easy:184:q	4	For every human, either they have a disability or they are able-bodied, but not both.
+proverqa:easy:136:q	4	Everyone either follows a structured approach or has innovative ideas, but not both is not a must.
+proverqa:easy:375:q	1	Anyone who ignores criticism or follows their intuition can stay true to their vision.
+proverqa:easy:235:q	1	For every elephant, either the elephant is domesticated or the elephant is wild, but not both.
+proverqa:easy:125:q	2	For all sheep, if they have a thick fleece, then they can stay warm.
+proverqa:easy:206:q	2	For all humans, if they move to Tokyo and study hard, then they will improve their Japanese skills.
+proverqa:easy:437:q	2	For all people, either they pursue personal interests or contribute to science, but it is possible to do both.
+proverqa:easy:297:q	1	For all humans, if someone is a respected community leader, then they preserve cultural traditions and share their wisdom with others.
+proverqa:easy:117:q	1	Anyone who refuses to take responsibility will either miss opportunities or fail to thrive (or both).
+proverqa:easy:477:q	3	Anyone who risks their own life or helps others can rescue lives.
+proverqa:easy:176:q	1	For all humans, if someone makes a groundbreaking discovery, then they challenge conventional wisdom and earn lasting recognition.
+proverqa:easy:52:q	3	Anyone who respects legacy and masters grape cultivation can produce traditional wine.
+proverqa:easy:351:q	1	If someone seeks truth, then they gather evidence and conduct thorough research.
+proverqa:medium:325:q	4	For all individuals, if they try new things and love traveling, then they are adventurous.
+proverqa:medium:486:q	7	For all humans, if someone is a leading expert in their field, then they either publish research papers or present at conferences (or both).
+proverqa:medium:360:q	7	If a creature has a playful nature and loves tricks, then they cause mischief.
+proverqa:medium:445:q	7	Every sheepdog either likes outdoor activities or has energy.
+proverqa:medium:230:q	2	If a scientist either investigates symptoms or examines tissues (but not both), then they study diseases.
+proverqa:medium:324:q	1	For anyone who has empathy and encourages open communication, they can mediate disputes.
+proverqa:medium:437:q	6	Anyone who loves baking or cares for others can create welcoming spaces.
+proverqa:medium:8:q	4	Anyone who works in nature or has curiosity can study plant adaptations.
+proverqa:medium:334:q	6	Anyone who has a good memory and is organized tends to pay attention to details.
+proverqa:medium:484:q	2	If someone either writes articles or teaches students (but not both), then they share their knowledge.
+proverqa:medium:175:q	7	Anyone who sees new trends or adapts quickly can retool and update their skills.
+proverqa:medium:366:q	5	If someone values culture and preserves heritage, then they can respect history.
+proverqa:medium:288:q	2	Everyone has hair or is bald.
+proverqa:medium:387:q	2	Anyone who organizes events or promotes inclusion can build a community.
+proverqa:medium:427:q	9	Anyone who prefers to be alone is introverted.
+proverqa:medium:410:q	3	Everyone who is imaginative either pursues their dreams or is free-spirited (or both).
+proverqa:medium:138:q	2	Everyone who has big dreams either overcomes obstacles or is ambitious (or both).
+proverqa:medium:304:q	3	Any biologist who investigates the ocean or analyzes aquatic life specializes in marine life.
+proverqa:medium:270:q	7	Anyone who analyzes rocks either understands plate tectonics or investigates the earth (or both).
+proverqa:medium:168:q	5	If someone makes plans and stays focused, then they set realistic goals.
+proverqa:medium:356:q	16	Anyone who travels frequently or has good eyesight can like photography.
+proverqa:medium:407:q	2	Anyone who keeps records and shares updates is transparent.
+proverqa:medium:101:q	1	Everyone who either practices waltz or masters tango (but not both) has good dance skills.
+proverqa:medium:384:q	2	Any scientist who studies insects is an entomologist.
+proverqa:medium:370:q	8	All dogs with long snouts that sniff frequently have a strong sense of smell.
+proverqa:medium:69:q	2	Everyone who pursues their passion either finds inner strength or faces challenges (or both).
+proverqa:medium:354:q	3	Everyone who has extensive knowledge is either an expert or contributes to their field (or both).
+proverqa:medium:71:q	4	Anyone who has natural talent or works hard can achieve success.
+proverqa:medium:103:q	4	Everyone who loves nature either lives sustainably or reduces waste (or both).
+proverqa:medium:480:q	1	If someone either lectures globally or writes best sellers (but not both), then they become internationally recognized.
+proverqa:medium:59:q	5	Any entomologist who collects insect samples or analyzes disease patterns can conduct field research.
+proverqa:medium:433:q	1	Any parasite that lives inside its host will feed on that host.
+proverqa:medium:452:q	5	If someone carries recessive genes and has a family medical history, then they can have a genetic disorder.
+proverqa:medium:303:q	2	For anyone who has creative ideas and draws sketches, they can create blueprints.
+proverqa:hard:72:q	2	If someone improves software, then they enhance computing capabilities.
+proverqa:hard:237:q	5	If someone is a young soldier, then they follow orders and respect their superiors.
+proverqa:hard:223:q	2	If someone has a lot of imaginations, then they enjoy creating things and think outside the box.
+proverqa:hard:192:q	8	All dogs that either have a fluffy coat or a curly tail (but not both) have distinct features.
+proverqa:hard:49:q	3	If someone connects with nature and prioritizes self-care, then they feel more centered.
+proverqa:hard:181:q	13	Anyone who sets high goals or dedicates themselves to their craft will pursue excellence.
+proverqa:hard:278:q	3	All individuals with moral courage speak the truth and challenge wrongs.
+proverqa:hard:193:q	1	Any mythical creature that possesses wisdom or understands nature can have ancient knowledge.
+proverqa:hard:454:q	1	Everyone either takes calculated risks or has a strong vision, but these traits are not necessarily correlated.
+proverqa:hard:423:q	1	Anyone who has curiosity and seeks experience can decide to study abroad.
+proverqa:hard:204:q	3	Everyone who seeks new experiences either lives in the present or embraces change (or both).
+proverqa:hard:464:q	16	Everyone who attends museum exhibits either learns from curators or appreciates artifacts (or both).
+proverqa:hard:178:q	6	If someone is a renowned botanist and collaborates with experts, then they advance scientific knowledge.
+proverqa:hard:487:q	6	Everyone is either intelligent or has practical experience, but the two are not necessarily mutually exclusive.
+proverqa:hard:89:q	6	If someone has strong convictions, then they perform selfless acts and stand up for others.
+proverqa:hard:293:q	2	Every horse that participates in parades either executes maneuvers or responds to cues.
+proverqa:hard:147:q	2	Anyone who has good instincts or attacks problems can think creatively.
+proverqa:hard:393:q	21	Anyone who achieves success or faces challenges can learn quickly.
+proverqa:hard:441:q	5	For all horses, if they are either agile or have speed, then they are athletic.
+proverqa:hard:241:q	12	Anyone who captures imaginations either tells stories or sparks curiosity (or both).
+proverqa:hard:94:q	13	Anyone who follows their dreams and helps others can be inspirational.
+proverqa:hard:215:q	2	If someone works under a mentor, then they gain practical experience.
+proverqa:hard:200:q	3	If someone embraces self-reflection and nurtures their curiosity, then they can pursue personal growth.
+proverqa:hard:182:q	3	If someone enters the workforce, then they gain experience and develop skills.
+proverqa:hard:430:q	9	For everyone who mixes inks and uses custom recipes, they can craft ink by hand.
+proverqa:hard:481:q	13	Every dinosaur that either thickens its scales or gains protection will become formidable.
+proverqa:hard:51:q	7	Anyone who loves nature and enjoys fieldwork can study geology.
+proverqa:hard:259:q	15	For all humans, if they either attend tango clubs or listen to tango music (but not both), then they enjoy tango.
+proverqa:hard:101:q	7	Every scientist either collaborates with colleagues or publishes research papers.
+proverqa:hard:116:q	2	Everyone who is efficient either stays focused or is productive (or both).
+proverqa:hard:498:q	7	If someone requires medical attention and has a strong will, then they can achieve goals.
+proverqa:hard:465:q	4	If a bear enjoys adventure and has curiosity, then they try new routes.
+proverqa:hard:287:q	6	If someone significantly contributes to their field, then they are intelligent.
+proverqa:hard:73:q	4	For all humans, if they oppose extremism or value tolerance, then they promote social justice.
+proverqa:hard:135:q	1	If someone is passionate, then they push boundaries and have an experimental approach.
+proverqa:hard:209:q	4	For anyone who faces challenges and exercises self-control, they can stay calm.
+proverqa:hard:372:q	3	For every person, if they are either influential or well-respected, then they have authority.
+proverqa:hard:100:q	2	All parrots either make noise or learn to speak.
+proverqa:hard:291:q	11	Everyone who pushes beyond their limits either develops coping skills or is strategically grounded (or both).
+proverqa:hard:86:q	9	Any snake that has stealth or is agile is adaptable.
+proverqa:hard:351:q	8	Anyone who works hard or stays organized can meet deadlines.
+proverqa:hard:455:q	10	If someone recognizes their own ignorance, then they either value knowledge or embrace criticism.
+proverqa:hard:150:q	6	Anyone who is diplomatic or builds trust can resolve conflicts.
+proverqa:hard:129:q	5	Everyone who either takes calculated risks or is strategic is result-oriented.
+proverqa:hard:194:q	2	Anyone who works in their field or conducts experiments has practical experience.
+proverqa:hard:478:q	3	For every human, they are either sane or insane, but not both.
+proverqa:hard:382:q	2	Anyone who understands emotions and expresses themselves sincerely can connect with their audience.
+proverqa:hard:74:q	3	If a horse is patient and respects its rider, then it can stand still.

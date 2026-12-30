@@ -1,0 +1,9 @@
+\paragraph{Replay control.} After observing the initial transfer results, we set aside the remaining 635 templated cases for a follow-up. We replaced 48 of the 1,284 gold training rows with the 48 templated examples used in the shared format warm-up. The repetition control replaced the same rows with other NatLang gold examples drawn from the remaining training set. This keeps the update count fixed. NatLang evaluation reuses the earlier test split.
+\begin{table}[!ht]\centering\small\begin{tabular}{lrrrrrr}\toprule Training & NatLang & Rule F1 & Rel. acc. & Rel. valid & Attr. acc. & Attr. valid \\ \midrule
+Gold supervision & 88.1 & 91.5 & 17.3 & 38.8 & 72.1 & 83.8 \\
+NatLang repetition & 87.9 & 91.4 & 16.0 & 37.7 & 75.0 & 85.4 \\
+Format replay & 87.4 & 89.8 & 83.5 & 91.0 & 96.6 & 98.0 \\
+Verdict & 62.0 & 72.9 & 92.6 & 96.7 & 94.1 & 97.4 \\
+Balanced disagreement & 61.8 & 73.6 & 93.1 & 96.9 & 94.7 & 97.6 \\
+\bottomrule\end{tabular}\caption{Exploratory results averaged over three seeds. The second column is NatLang accuracy. The extra ProofWriter split contains 293 relational and 342 attribute cases.}\end{table}
+The relational accuracy difference between format replay and NatLang repetition was $+67.46$ points (paired 95\% interval $[+62.68,+72.13]$). Replay changes both language and predicate coverage, so the contrast cannot isolate their separate effects.

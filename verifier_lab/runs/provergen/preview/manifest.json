@@ -1,0 +1,289 @@
+{
+  "files": {
+    "dev/alignment.jsonl": "89de6eb965b638af21afd6877a6551dccc8ab5e5cfe5ed148d57fde03a9c871f",
+    "dev/audit.jsonl": "9d17aae994914010c2a90f922e250d59b502b37787d6a3bf97f5f0f65eef50d7",
+    "dev/fol.jsonl": "d0485962a21aec17a020fcba35156f4e49cdcaf01c3ce4b4eec72ad641bb3f5d",
+    "dev/prompts.jsonl": "a50986bef1897503fa2787bc3cf5cb0ec20f06dffdefdf133dcacc0eacc48d38",
+    "dev/verdicts.jsonl": "3fef86741dae7e094b2c76dcd365fe2fd706691f28e985ba094afb6b49f5bcdf",
+    "eligible_train_ids.json": "fd3c8f2c98553a9c543e9daa74a8e20c053ac2db407f5b75641141a0f5302196",
+    "test/alignment.jsonl": "43dc434195188960398df09f1158aa5ab3605f3346f3382408cc497784115933",
+    "test/audit.jsonl": "caf5380d0e62f54275b00ca5116310238d403d380b663e0a4d5b667ace726052",
+    "test/fol.jsonl": "067ea6d2e7ed0048663cfb9bba46501ee18986fd25931e766a7d861aeaafc7df",
+    "test/prompts.jsonl": "5c5963bdac70d9564c990bfcbd78a9c002c4eeaadc545ad5a82dacab0d1e7efe",
+    "test/verdicts.jsonl": "466f02432e11f81d5d19b48c3ffd919320e693a525bdf76dde490ac8aae12f5f",
+    "train/alignment.jsonl": "7cd799c9795a353f759743bae4901e67b2795e745a388a4c1927c7c91ebd5e5f",
+    "train/audit.jsonl": "6f3d1b127cbff7cf3c4eb0b04f61480bc101fd108405fc4850d6a80bde76eafc",
+    "train/fol.jsonl": "5588d6948ad772108173587f3ad8b4e11790a89f1317019105ae74fb6a3f9fe0",
+    "train/prompts.jsonl": "93a6317613c0ab20d2df29cd7d1a36baf85b0abc0f5bcb3c2e571ed29c8b13d1",
+    "train/verdicts.jsonl": "fff42c85c8ae941f21b6b8894795d27b248b41b896f89379fcbd6413d13be36c"
+  },
+  "groups": {
+    "dev": {
+      "answer_agrees": 140,
+      "claims": 1739,
+      "eligible": 140,
+      "flags": {
+        "ambiguous_either": 40,
+        "ambiguous_name": 1,
+        "implicit_domain": 20,
+        "qualified_exclusion": 4,
+        "verdict_disagreement": 10
+      },
+      "outcomes": {
+        "False": 44,
+        "True": 52,
+        "Unknown": 54
+      },
+      "provenance": {
+        "original_normalized": 122,
+        "revised": 28
+      },
+      "rows": 150,
+      "unqualified": 96
+    },
+    "dev_proverqa": {
+      "answer_agrees": 140,
+      "claims": 1739,
+      "eligible": 140,
+      "flags": {
+        "ambiguous_either": 40,
+        "ambiguous_name": 1,
+        "implicit_domain": 20,
+        "qualified_exclusion": 4,
+        "verdict_disagreement": 10
+      },
+      "outcomes": {
+        "False": 44,
+        "True": 52,
+        "Unknown": 54
+      },
+      "provenance": {
+        "original_normalized": 122,
+        "revised": 28
+      },
+      "rows": 150,
+      "unqualified": 96
+    },
+    "test": {
+      "answer_agrees": 279,
+      "claims": 3398,
+      "eligible": 276,
+      "flags": {
+        "ambiguous_either": 72,
+        "collective_reading": 1,
+        "implicit_domain": 37,
+        "inconsistent": 1,
+        "qualified_exclusion": 4,
+        "unsupported_modality": 9,
+        "verdict_disagreement": 21
+      },
+      "outcomes": {
+        "False": 99,
+        "True": 89,
+        "Unknown": 112
+      },
+      "provenance": {
+        "original_normalized": 233,
+        "revised": 67
+      },
+      "rows": 300,
+      "unqualified": 189
+    },
+    "test_proverqa": {
+      "answer_agrees": 279,
+      "claims": 3398,
+      "eligible": 276,
+      "flags": {
+        "ambiguous_either": 72,
+        "collective_reading": 1,
+        "implicit_domain": 37,
+        "inconsistent": 1,
+        "qualified_exclusion": 4,
+        "unsupported_modality": 9,
+        "verdict_disagreement": 21
+      },
+      "outcomes": {
+        "False": 99,
+        "True": 89,
+        "Unknown": 112
+      },
+      "provenance": {
+        "original_normalized": 233,
+        "revised": 67
+      },
+      "rows": 300,
+      "unqualified": 189
+    },
+    "train": {
+      "answer_agrees": 4632,
+      "claims": 75307,
+      "eligible": 4330,
+      "flags": {
+        "ambiguous_coreference": 2,
+        "ambiguous_either": 1679,
+        "ambiguous_exclusion": 1,
+        "ambiguous_exclusive_to": 1,
+        "ambiguous_name": 3,
+        "ambiguous_pronoun": 1,
+        "ambiguous_resolutions": 56,
+        "approximate_biconditional": 1,
+        "approximate_quantifier": 3,
+        "causal_facts": 128,
+        "choice_gerund": 31,
+        "collective_reading": 9,
+        "complex_coordination": 212,
+        "compound_choice": 17,
+        "compound_conjunction": 3,
+        "conflicting_choice": 3,
+        "description": 39,
+        "empty_context": 31,
+        "explanatory_modifier": 9,
+        "implicit_domain": 1094,
+        "implicit_rule": 136,
+        "inconsistent": 4,
+        "interpretive_alias": 544,
+        "malformed_text": 3,
+        "modal_approximation": 445,
+        "modal_exclusion": 9,
+        "possessive": 261,
+        "purpose_condition": 13,
+        "qualified_exclusion": 25,
+        "repeat_context": 6,
+        "review": 1,
+        "role_subject": 27,
+        "shared_head": 67,
+        "shared_heldout_sentence": 23,
+        "shared_modifier": 5,
+        "unclear_english": 1,
+        "universal_statement": 3,
+        "unresolved": 1,
+        "unsupported_modality": 305,
+        "unsupported_query": 3,
+        "unusual_clause": 97,
+        "verdict_disagreement": 1418
+      },
+      "outcomes": {
+        "False": 2451,
+        "True": 2453,
+        "Unknown": 1146
+      },
+      "provenance": {
+        "original_normalized": 780,
+        "reconstructed": 5000,
+        "revised": 270
+      },
+      "rows": 6050,
+      "unqualified": 2497
+    },
+    "train_provergen": {
+      "answer_agrees": 3677,
+      "claims": 63099,
+      "eligible": 3402,
+      "flags": {
+        "ambiguous_either": 1435,
+        "ambiguous_exclusion": 1,
+        "ambiguous_name": 1,
+        "ambiguous_pronoun": 1,
+        "ambiguous_resolutions": 56,
+        "approximate_biconditional": 1,
+        "approximate_quantifier": 3,
+        "causal_facts": 128,
+        "choice_gerund": 31,
+        "complex_coordination": 212,
+        "compound_choice": 17,
+        "compound_conjunction": 3,
+        "conflicting_choice": 3,
+        "description": 39,
+        "empty_context": 31,
+        "explanatory_modifier": 9,
+        "implicit_domain": 937,
+        "implicit_rule": 136,
+        "inconsistent": 3,
+        "interpretive_alias": 544,
+        "malformed_text": 3,
+        "modal_approximation": 445,
+        "modal_exclusion": 9,
+        "possessive": 261,
+        "purpose_condition": 13,
+        "repeat_context": 6,
+        "review": 1,
+        "role_subject": 27,
+        "shared_head": 67,
+        "shared_heldout_sentence": 5,
+        "shared_modifier": 5,
+        "universal_statement": 3,
+        "unresolved": 1,
+        "unsupported_modality": 275,
+        "unusual_clause": 97,
+        "verdict_disagreement": 1323
+      },
+      "outcomes": {
+        "False": 2103,
+        "True": 2124,
+        "Unknown": 773
+      },
+      "provenance": {
+        "reconstructed": 5000
+      },
+      "rows": 5000,
+      "unqualified": 1871
+    },
+    "train_proverqa": {
+      "answer_agrees": 955,
+      "claims": 12208,
+      "eligible": 928,
+      "flags": {
+        "ambiguous_coreference": 2,
+        "ambiguous_either": 244,
+        "ambiguous_exclusive_to": 1,
+        "ambiguous_name": 2,
+        "collective_reading": 9,
+        "implicit_domain": 157,
+        "inconsistent": 1,
+        "qualified_exclusion": 25,
+        "shared_heldout_sentence": 18,
+        "unclear_english": 1,
+        "unsupported_modality": 30,
+        "unsupported_query": 3,
+        "verdict_disagreement": 95
+      },
+      "outcomes": {
+        "False": 348,
+        "True": 329,
+        "Unknown": 373
+      },
+      "provenance": {
+        "original_normalized": 780,
+        "revised": 270
+      },
+      "rows": 1050,
+      "unqualified": 626
+    }
+  },
+  "hold": [
+    "complex_coordination",
+    "compound_choice",
+    "compound_conjunction",
+    "conflicting_choice",
+    "empty_context",
+    "incomplete",
+    "inconsistent",
+    "review",
+    "universal_statement",
+    "unresolved",
+    "unresolved_scope",
+    "unsupported_modality",
+    "unsupported_query",
+    "unsupported_statement",
+    "unusual_clause",
+    "verdict_disagreement"
+  ],
+  "sources": {
+    "easy.json": "b38f8da5207e29bee19a6db1093f0b2a44d50402c9a4c86bec9f3aa41c606d7f",
+    "hard.json": "79428ef614d43729ce82e4d065055fdc6a39abad0f20cb226c5288fc315468e4",
+    "medium.json": "053210391c40a46e3f126a3ef54067659232cbc02204a6fdbe09df32a396c61e",
+    "provergen-5000.json": "c5895d323f88c456cededb28b0935155a61dc9b3d3f573addf4200d552abdc46"
+  },
+  "version": "proverqa_expanded_v1",
+  "z3": false
+}

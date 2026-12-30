@@ -1,0 +1,179 @@
+id	text_sha256	reading	reading_note
+proverqa:medium:288:q	82c75ba66b993516c03fa1ed0cb4a9c70bb76c277e7f755b1086a3a0281ec8da	error	The beard XOR in P4 conflicts with having a beard implying having hair.
+proverqa:medium:486:q	8a92b60da91fce3da468992046f4165b8a30957faed32428c3190fa789518d2d	error	P6 and P9 forbid both activities although the English leaves overlap possible.
+proverqa:hard:481:q	8c0c8bb4292353b4bdb8baaea07e52d328f30f4570b610808ced0d2daf577e67	error	P5 gives ossification as a fact and drops the conditional protection or agility alternatives.
+proverqa:hard:455:q	5c0ea05eb76cd6a85057f86f8af4bec3713cc73b07cfa6eba2d711043518c5fe	error	P13 closes the scope before the implication. The consequent has a free x.
+proverqa:hard:478:q	fc717cd2a2d32a2b82ce5091da49e464c8b20ac50d6ccd1a71e508aafb096af7	error	The query uses a syntactically invalid constant with spaces for Dayana.
+proverqa:hard:194:q	4f4e5b3b695a9e4837473ec902a9ba6489e89fcc7b3415b881855c94b6500673	error	P10 changes Eithan to Payton and P15 leaves the consequent outside the quantifier.
+proverqa:medium:59:q	615b9f1ba1dc92ecd004e0fd53433ce4766c74bebf2b7ab1ece93d74d1be6480	error	P1 and P2 have malformed multiword constants with periods and spaces.
+proverqa:medium:230:q	c622b2d27840a3cb11cc313895db8b56ab9dabb41695761b110147bc87b8d381	error	P2 limits all scientists to Jane and the query substitutes Jane for Cyrus.
+proverqa:hard:223:q	ef2abd08519115973763ece3fbcc321fe92183c25c70c41d8a16b35ad9982b9c	error	The final query uses a nested work term outside the accepted predicate grammar.
+proverqa:medium:410:q	bdeb019ebe2b6f00f35db5de7760b8dd730de5df3c42460b8fe6c0f6ee342d67	error	P6 supplies a tautological XOR of taking risks and its negation. The bidirectional link is lost.
+proverqa:medium:484:q	f9f890fe207fa5ef7c10fcaaf1652571df1deb39d225fa73eada0c3a4d1b9f90	error	P2 restricts a general rule about sharing knowledge to Alice.
+proverqa:hard:204:q	364eae66bdc21cfdc73fc2774f1a994fcec8e4fe46e28913d30e23d4ae85f24d	error	P14 applies only to Noel instead of anyone seeing details or loving nature.
+proverqa:easy:477:q	a44451e4ec1fcbd07f1a5443254b6d8a183783312fc36c40f96a8f5b349b0089	error	The query drops the implication about earning respect.
+proverqa:hard:100:q	b561152eb5cbb3757efc12a432156ec8f8e07a2d2c57ad14584f85f69e7ad80c	error	P2 restricts all parrots to Josue and changes making noise to knowing noise.
+proverqa:medium:387:q	530e717d821cd496005abc95d89adfe1ed210ae495daddfd4f566364f52b0188	error	P5 restricts a general rule about diversity to Miley.
+proverqa:easy:38:q	830e28ff772fb2b378d2868677c06740df97d59f16c13a9a24eedfbf734165cd	error	P4 and P5 contain spaces inside the status quo predicate.
+proverqa:easy:39:q	a910cef6e13f50c672b124a1786fed48e32c8000f86417c207bff9543f1ff4d6	error	P5 repeats Lennox's fact and omits Snoogypuss laying eggs.
+proverqa:hard:465:q	002938ddf4efb85824cfd45be04652ffe0ca15f2274d6f9dd72f51f2b1778405	error	P17 contains an unclosed quantifier and adds an unrelated conditional.
+proverqa:medium:334:q	02838659f74e1430c459d4051e2b0f9ddf6e68301fbd9c683507f5dd71d6ae9a	error	P8 restricts a general rule about art and design to Jenna.
+proverqa:hard:441:q	85dd1ded7ee2482c098487ee4618d86a829a6ad9c451aec3bd7b38a8ea2a3075	error	P7 replaces athletic with perform well in the antecedent and lacks a closing parenthesis.
+proverqa:hard:126:q	dd54f68625637d8d2be8b89a0cf946e5a040b4dfe54c6e9c3a6be9d1d8529ae8	error	P14 gives Heath's exclusion about terraforming to Andy.
+proverqa:hard:454:q	0112a46cf6d94fe0f0950cde06b8a8e937e6cb223e8a0032569f272bcc4e2872	error	P1 concerns only Mira and P9 transfers Mira's rule to Lala.
+proverqa:easy:117:q	0d2290441a12f39684433aa88cba9503c992e7c1b768561b6dd3a947934fb40f	error	P6 closes its quantifier before the consequence. P8 assigns lack of focus to Austin instead of Emerson.
+proverqa:medium:433:q	73e388085ed9d29c596928fe92437c13d17399e2e0b55bb8edf11ba0005f7186	error	P5 and P6 use quantifiers without the required parenthesized scope.
+proverqa:medium:138:q	6ea34db4faa7dc402c4f070e64ed4fa7851b419bb2b820f5e8fad89336220d02	error	P7 and P9 give Cuteness as unparsed text without predicate applications.
+proverqa:medium:160:q	9792a097f6cd2ade7cfe031714214036db1ceb117f1aaaa4c056c6f6a87890c4	error	P3 drops Hunky's learning and admiration condition. The replacement has a predicate without an argument.
+proverqa:medium:206:q	56e2c7adc4455f662003cd06f9d88b10e037f89f49408966cb3435c817e9a31e	error	P11 transfers Brendan's parasite fact to Ronan.
+proverqa:medium:427:q	40cacdf5209bfcc6816bfe4c887b51db8a8ed2f1c017858f48f5a936e703933b	error	P1 allows both outgoing and extroverted despite the explicit exclusion.
+proverqa:medium:445:q	cdd08ce67bcdb4be6806d35238e8972713a49808930000b214eab581dcf4a63e	error	P9 transfers Beckham's exclusion to Kiddo.
+proverqa:hard:430:q	56d5bb00a4b521791d7507ba37893cc22947d60ca9eb3809924a0f2ef140e40c	error	P5 transfers Dennis's passion for printing to Ada.
+proverqa:hard:150:q	2d814ad6a6a3faceb00ad5ad06ccac6d676857db870359cba9a12f5e38f24b9a	error	P6 limits the general conflict resolution rule to Monroe.
+proverqa:hard:498:q	6d36b53b3d3c6fc7196c79037480231b801a6df21f03531fc2efd52ff4175fed	error	P8 restricts the success rule to Saul.
+proverqa:hard:51:q	dca3d416b7a304ce050956e9d2f53d6c596ec73e3fa6ece061d96599998e33c9	error	P9 names Makenzie in a rule that should cover everyone.
+proverqa:medium:175:q	84a5aa27d6b3cbd605d2be12608b2970f85c952cf3dcc6da20e6cf9fb52b7ce5	error	P7 uses an exclusive alternative in place of retooling and updating skills.
+proverqa:hard:74:q	38fbb71e87ca474b7c18c615f0fab3a3a8ba6bcc78309c6c5e330ee7f33c096b	error	P1 disallows Twinkle having both properties although the wording permits both.
+proverqa:medium:64:q	a6b282b0284be1016e7ba6afbe14a6de83cd8a9bbaf019506ec1816c82808a98	error	P4 creates a separate predicate for advancing medical knowledge from P8 and P9. P7 also changes Memphis to Cypress.
+proverqa:easy:136:q	5e8ba957923985b515194c486c4a8b0710c12893593e200e119bf11259b271de	error	P4 uses Everyone as a constant and imposes an unnecessary exclusion.
+proverqa:hard:259:q	cd0ef18ee0e57b28f5f0b26ed6a9483d6575d6279695d481dfe62fa902ed30e3	error	P1 gives Bunny's ballet performance to Aileen.
+proverqa:easy:259:q	eb9dd34eca9a739c96b224a26d3f10f4d86665bf2cd054b9d7dbf5a2cd90a4bf	error	P3 attributes the alternatives to Alice and requires exclusivity despite allowing both.
+proverqa:hard:192:q	fa6d6661fd23cf9b67d6eec449340b5b629e3547ad9be2b5c9b812f3e2e0c8af	error	P13 changes Puppy to Julie in the rare breed rule.
+proverqa:medium:356:q	8ff1a3aa53c11e4dec31a532b3948bf432c373d0e3628dd9c7a8f9d506a90e9e	error	P5 assigns Maya's alternatives to Alana.
+proverqa:hard:423:q	dc184b92a3c8c796a2fd27a649572987a724c8e35a0fd0651ccd809208bf6644	error	P5 forbids Aileen from doing both activities where the source allows it.
+proverqa:easy:69:q	b897b3059ee3ce99913dc2b8360e95ecf5c88e132aa468af15c317a1d2e7ac30	qualified	P1 treats bare either inclusively. Reordering the alternatives does not change Raul's medical query.
+proverqa:medium:225:q	a8aec7b7114134b3dcd549498666334fd37c938027ec689045662d77228a45af	faithful	P6 and P8 retain both consequences under the implication. The conjunctions bind more tightly and all three query conjuncts remain.
+proverqa:hard:129:q	8a3427221d4a1e28e45f94a80026ad362743e58fcf732a348ce848a411cd0701	error	P6 asserts a challenge to the status quo despite the negation. P15 changes the condition and later subjects are swapped.
+proverqa:hard:86:q	8281942e33aaa44d4e510ccba06c05ca610554d6072b5b0f0212f481beb1a3d0	error	Missing P13 through P16 including Kehlani's rainforest fact and the rule for all snakes.
+proverqa:medium:354:q	2eca02ffb923d74d95f9c3d7f5b5bf16a4bca9d033bfe55dc367ac05edb30db3	faithful	P4 correctly specifies archaeology. General expertise in P3 is separate. Norah's discovery query remains negative.
+proverqa:hard:147:q	0356275d1326d75cca631b599ccfe1147bf3f8f90a09aad9946db272f1a0b8dd	error	P8 now asserts that staying calm implies working under pressure although they are mutually exclusive.
+proverqa:easy:265:q	22c78be3d215d55bf4d519eaf1ae60d3bc7c9cc58f7211f59d8b9af5b52ac6bb	faithful	The two Edgar facts are separate and both predicates connect to his conditional exclusion and query.
+proverqa:hard:287:q	18f0825fad7a5f8df258e43e273fe2d1610f033cde0862acacf6ba82a2d86ccb	faithful	Novel consistently identifies Noel across the story and query. The learning rule permits both and the communication rule excludes both.
+proverqa:hard:207:q	97e07063fda3e92a9f549d2940a5280108725a9848a1467393bf4359fa12467b	qualified	The leadership spelling is consistent but becoming a senior officer and being one remain distinct under a modal reading.
+proverqa:medium:452:q	ace336c0fbd5dc903375797d322b0bd31cb2ba3b0f9d684854def4bd01ff7b10	error	P8 is missing, including the privacy and social circle conditions on Caroline marrying within the family.
+proverqa:hard:181:q	51dd05e919dc5d5828cddb065104d8fcd2190479084c3b8b043a384ed71b42fe	error	P10 changes the second subject to Kaitlyn and P15 restricts the general creativity rule to her.
+proverqa:hard:101:q	e905c17852e896b2d64d383173b0950a26d348eb9b940064ef577405d11f5fb1	error	P9 is missing and the general scientist rule in P18 is narrowed to Lilian.
+proverqa:hard:73:q	766f7ccd5e7298ec715d79d7bf17a5704192d4ee03d761b4ab2573f4d6ac6d47	error	P5 reverses the polarity of rejecting prejudice.
+proverqa:medium:360:q	fbf2cff8041a82ffe50cf160713419dca9dfe4ca333f70012685cb9d432696df	qualified	P7 assumes a creature domain. Curiosity and a curious mind remain separate but liking and being fond of surprises are merged.
+proverqa:easy:292:q	3fc289382113a1573e080cd315fd76924409d4f7b3d8c84d42b7f1b2a3a69cd5	faithful	The skin care company fact now links to P4 and the same predicate is used for Poopie. Boy's claim remains separate.
+proverqa:hard:351:q	bdde88212bb47c24d7a58b2ac487129d48759389800b2d9244d88dffac44d946	error	An added rule after P14 extends the exclusive alternatives to anyone facing challenges.
+proverqa:medium:366:q	47e4cb2ccfb5d85cefc96ab115aadbaf8e71ac7181535adcdd5db3d0704d815d	faithful	The publications and conference attendance links are consistent across all three people and the discovery query uses Noel.
+proverqa:easy:176:q	44595533182758e9cc9d8ebe9d584a46ba3c7993bcbade8c15cde3b59dd1f0f6	faithful	Extra parentheses retain both universal consequences and the query correctly negates Ernesto's recognition.
+proverqa:medium:71:q	34e40531fb4ad23f678c1d5d3ed528a97a48a746278cb64b7995691c3e38e63e	faithful	The query now asks about leaving a lasting legacy and the P4 abbreviation for natural talent is unambiguous.
+proverqa:hard:241:q	dd3d297101ba95d6ed5c0b9de2bdd12f95b407d5c5ca04bf8e14c87f32f6a281	error	P24 replaces vibrant painting with being artistic and P28 through P31 are missing.
+proverqa:medium:68:q	3437019ed6f1c3a273025c3cc1ce8a16abffc184e8e7231e447f409145ca4364	faithful	Both XOR conditions bind before implication and the three parts of Joel's query are unchanged.
+proverqa:easy:167:q	88162f05e067897207ff0c9080b609b2bee83d2cb2ef7b7c059eb07ef4c2c133	error	The conditional query is added as a premise and reduced to just its consequent in the final line.
+proverqa:medium:101:q	4571770c378d4a1c38040d16382823b85712fbfc6dc4dac9f85c3c6c8e949969	qualified	P4 retains both conditions but its good dance skills predicate still differs from skilled at dancing in P8.
+proverqa:hard:200:q	b7bd2ebd6aa3889d6e5fb5e2d5d53c1425e7af332b75f7fc6cc3cbed0f4f0b4a	error	P16 replaces personal growth and contributing to science with an artistic side and being an entomologist.
+proverqa:medium:414:q	af0e9d556b1c1172ffa7b4d189d7d7491335d7a8231df3d3ca176914a5ade514	error	The query gives the distinction alternative to Kyler instead of Brinley.
+proverqa:hard:393:q	bbd2afbdd128bf55cc2b56f5abc50bcdcfb59e030c7e159361279651ec3227cc	error	P16 no longer negates thinking outside the box for Zaylee and P17 loses Valery's alternatives.
+proverqa:hard:135:q	b3108d97ac9fb0e7ce54f7f6fb9b590e9a0aefbe0dc6cfba0eadecdf895d3b50	qualified	Recognition and the experimental approach are now uniform. P5 still reads bare either inclusively.
+proverqa:hard:72:q	95a60d74729e8fd1263629b6fc8536385befd5bd49040bbe90a51ec509b5253e	qualified	Computing capabilities is consistently abbreviated in P1 and P2. P12 assumes the alternatives can overlap.
+proverqa:medium:304:q	65b7fe6e8ff97a655a3f54f10e21cf731b57b16fc01a965fec6ea97a7070d785	error	P6 and P7 both give the consequent to V, introducing a third individual.
+proverqa:easy:288:q	a1bb2139a114d295b657f1ab00af34fdf00e565c89a6779125b702852a580939	faithful	P5's exclusive alternative is the whole condition. Toots's curiosity and talent predicates remain consistent.
+proverqa:hard:209:q	d0d308b079b5820caf8d996f8996a59c5794e76d1aa31084566dca829b6305ed	qualified	P11 now specifies mindfulness. P1 still uses inclusive or for Timothy's bare either.
+proverqa:easy:375:q	f33406bce5fa18a3ff84fbac8d01363e22faef38566c039bf230176a9434a398	faithful	Alyson and Ryna are consistent, distinct aliases for Allyson and Reyna. The art rule and recognition query concern Alyson.
+proverqa:hard:278:q	a140b5fd8965d9cac2ab7232571f3556f593d77387b8756bf03123647b23bb73	error	P7 and P8 are merged so the condition of P8 is asserted for everyone. Faith's fact still goes to Isabella.
+proverqa:hard:193:q	b756abb77e47e0d7e570d64a0414a7f0d1db734010dc7920fc03129442d74530	error	P8 and P13 enforce exclusivity where the source only says the two traits are not necessarily related.
+proverqa:medium:437:q	f99fd6f166f3ee5c3bf82f940e013681748f5b60871141e613d45f7b1a745b4b	faithful	Both conditions of P9 lead to enjoying cooking inside the quantifier. The two-part query about Gabrielle is preserved.
+proverqa:medium:168:q	3903cbd3c16e11621f739908d6c3554eaa08628d926c8af035b09065391188c2	faithful	P2 now links either condition to realistic goals. P5 requires both plans and focus and the query asks about Mason.
+proverqa:hard:178:q	cfd04211d73b12486b84ddadcb8abb15d4da18f4940bbaf4a95122b5967b6463	error	P16 uses shared_research_findings while P23 uses share_research_findings for Brendan's same activity.
+proverqa:medium:263:q	2fc67a846a939c486ae7fb549ae2cb5fab2dcabafb9f1a165ade966c453d4898	error	P8 gives Ben the teaching alternative that belongs to Anastasia.
+proverqa:easy:449:q	754778e685f93867805046f9f28904185d08cc616ba3a92f59490147ef7f700c	faithful	Environmental awareness has a uniform abbreviation and P2 allows both. Avianna and Allyson retain separate negative facts.
+proverqa:hard:372:q	09ad3cc0e82c9f5228ba756e13cfc368e4215121a882b0d89327ebd5bd1e7894	error	P18 substitutes complex vocabulary for expert knowledge and Ryker's conditional in P19 is absent.
+proverqa:hard:464:q	0d6db6384d54323fa51a37f64c26fc8f9eb42e0dccbc7c5bea4f9cc8a8a93ff3	error	P14 and P17 use respect_culture for respecting cultural sites, conflating this with respecting culture in P13.
+proverqa:hard:293:q	3f9fb423c2264692d6931982c50591cdc1ba045b9abaf219493a65177678f6e7	qualified	Saeedi now keeps the parade fact and training rule. General rules assume a horse domain and P9 reads bare either inclusively.
+proverqa:hard:89:q	8e91aa351cbb4f52323b56cc900e5fa6dff126d054c44ceeab52fccc99cbe43a	qualified	P1 and P10 agree on hero status but P10 and P13 assume government recognition means respect by governments.
+proverqa:easy:331:q	56225e5c54eb319a2fb5951c1a998e9d63448b7d1b37a848aac209ac74d6cbe8	faithful	The conditional gives both consequences and Gabrielle's exclusion and negated query are correct. Zaniyah is separate.
+proverqa:medium:499:q	cec3f303af17a976502351b60f864a3ed9207631759d090787944547b2e29c6a	error	P5 adds a trusted fact in addition to reliability. The explicit exclusion prohibits both.
+proverqa:hard:215:q	0b378e80a54e8e8803b9858147bb467c974c6b49a1d4c423a56f3ae84d463d87	qualified	P4 treats bare either inclusively. The talent abbreviation is consistent in P4, P11 and P14.
+proverqa:easy:480:q	531f398254444d943ecedec825e6823c7bac064038f67fbf9cc22d83bb526739	error	The negative conservation query about Hezekiah is also inserted as an unsupported premise.
+proverqa:easy:206:q	188ab53242357b423bea9ad787bcb1cd7f5509f24ba0fd2d83fda0ede2d44ad0	faithful	The spelling of Japanese skills changes uniformly in the general rule and negative query. Sugar and Felix remain distinct.
+proverqa:easy:4:q	627ada79ace6ae26a0c4591171c9a3d90db6f214e81176ce007afd51efeb1b02	faithful	Both recovery mentions agree. The exclusion and negative therapy fact link correctly to the heavy work query.
+proverqa:hard:49:q	b505162c8ed0c6ea65f713e1ae132382c385b45ca8c65388500e06e972e9508a	error	P1 still excludes both despite the explicit flexibility. P4 about connecting with nature is missing.
+proofwriter:dev:RelNeg-OWA-D5-179:Q18	60502504c48d9926912cedddd9846869f44713410b0a9442785d12d1ed7ad36a	error	P18 omits visiting the squirrel, making youth alone sufficient.
+proofwriter:dev:RelNoneg-OWA-D5-469:Q9	056a2d4349d99c76f1e1a741a7a4a18d33e12aec17c739e97885f02ee79ea396	error	P6 says the cow visits the cat although it chases the cat.
+proofwriter:dev:RelNoneg-OWA-D5-521:Q21	0bec2942c2a0e1beef6086c7d707286bf619e6ef594b6eba95f26cc4c57ce535	error	P13 replaces someone needing the tiger with the tiger needing the lion, turning the rule into a tautology.
+prontoqa:validation:177:q	e106e757c65ac8a496fd768e1f2d5e92435e9f585961e778e9fd40b88cd4e7ca	error	The block from P13 to P20 is missing, including the sterpus to tumpus link.
+prontoqa:validation:116:q	77f38eddd7b92d34c42135d4e32dcd8984b027053e344ad0ca55f9701efdc949	error	P15 makes a tautology about gorpuses and drops the rule connecting grimpuses to gorpuses.
+prontoqa:validation:96:q	3c9f952a667842691856c31537faa81a32014ecb8f4632d1d991faca5027e0e1	error	Multiple rules and the query use plain not followed by a space in place of logical negation. These formulas cannot be parsed.
+prontoqa:validation:69:q	76ce564d9ef60245f90af59a5101a7d6f75ff72c367b65e5acc1af3b1a9b3e8a	error	Missing P23, the rule making tumpuses orange.
+prontoqa:validation:141:q	6ed61a55dbafbd6faecb64d84815f42d0ce0bbce0993894459f1517d47c1cdc9	error	Missing P22, the rule connecting tumpuses to brimpuses.
+proverqa:medium:486:q	ff5ff9ca6c1a6b9b715496e9569810c3328e105be8b2d62117ee01be094cc06c	error	Both P6 and P9 incorrectly rule out working in private practice and presenting at conferences together.
+proverqa:hard:478:q	f1ef9622183acde10d261ddd34a7a539ef14a4b4c1d57b7edc5c61025bb8ceed	error	The query replaces Dayana with an invalid multiword constant.
+proverqa:hard:147:q	7c0782476a4daafa73cae04d52ffa98536257c5dda36ccaaf530e4cb3a9dc50d	error	The negative query about exploration omits Ashton and lacks an argument.
+proverqa:hard:287:q	ef2a07d9e191474296dfc830a6b8463610041edfcc8b836bb26f245a3e431fb5	error	P1 and P4 use spaces within predicates, outside the accepted syntax.
+proverqa:medium:59:q	beeac15ca5a3aa43a89c5240f1d9351b4fc16c3e952964f18fa572e155495df0	error	The multiword constants with Dr. and spaces invalidate P1 and P2.
+proverqa:medium:230:q	1aca6b886ac461c08a9c7f65670f6758f56ba28531b903a4fee130f0599efd42	error	P2 treats Scientist as one individual and the literal Dr. in P1 is invalid syntax.
+proverqa:medium:484:q	af30dcadc06bac359942a6b369cb8803099b1a1b284fef045c6a62e6cad6aa56	error	P2 leaves the person variable y free in the sharing rule.
+proverqa:hard:73:q	3032080baa01300e4d3451eea5767879416392f3d616b44f0cab03a028d1b3df	error	P7 and P8 introduce invalid universal quantifiers into the alternatives and forbid both unnecessarily.
+proverqa:hard:204:q	d9f540fe2ed7b5f381e16a56295f5e16b7a7bacb00f788c08b41dace4fbe50b6	error	P7 and P10 end in bare beauty predicates with missing arguments.
+proverqa:easy:477:q	8dfbe70105a36968258a9b9fb82d4373354da478204502d2a3e782a8991380f0	error	The query omits Rosalina earning respect, leaving only the possible conditions.
+proverqa:hard:100:q	ff0eff8d7d854fd3acb55bd0a821aee4480807e157acc1872730610cdac479eb	error	P2 leaves y free. P10 treats the general parrot rule as a fact about Josue.
+proverqa:hard:241:q	ea2202054d17b4ca862c1aebb7dc4c6c9e17f5321e83d9ed8dc8b3f4b45eeea4	error	Alia's rules lack predicate arguments, losing their subject and failing the task grammar.
+proverqa:easy:38:q	95da2497565244e821413723548f6683c46719ed96a4df454dabe38df212e131	error	P4 and P5 have invalid spaces inside the status quo predicate.
+proverqa:medium:414:q	ed94cadaae5c0999f31f9e77a57343995b0335acea71cdbfdbb09ad627d27a5f	error	P1 and P2 include Dr. and spaces in a constant, contrary to the required grammar.
+proverqa:hard:465:q	fc83e858da7877e5411bcf1437b9d9cf598037e890b372473a6c260f604e903e	error	P1 uses a malformed nested term for finding honey. P4 limits the general bear rule to Pooh.
+proverqa:medium:334:q	462cee4b61a42c15fc242515124dfa07dd511343fab111ea77238257d067fd13	error	P9 omits the parentheses on Fallon's first predicate.
+proverqa:easy:52:q	4c73e1ed78de7cee6d3686607c350da8292b12ff013f8ff9064f1e1308594ae7	error	P1 and P4 assert the wine alternatives unconditionally, dropping the vintner requirement.
+proverqa:hard:126:q	644b8b96e64e931715eb5cca553d67a6a06916188e7f4e57f38e96232c7918fd	error	P14 gives Andy an exclusion that belongs to Heath.
+proverqa:hard:278:q	cc675487089414679d74423f1341c2de89ebe6f9f94e802a7b3d0cb2b57de10a	error	P12 loses the exclusive alternative between supporting others and challenging wrongs. P7 uses an invalid nested quantifier.
+proverqa:hard:193:q	4433d3e080bacb8a5b02c4d1abb81c4fd9e681dc199742fa1079f39910775817	error	P13 gives Ashley Anne's traits and imposes an unwarranted exclusion.
+proverqa:easy:117:q	40be541582c14f3f87d9114da8c94eeb7aec732b7d86d07e6e67b36428b98862	error	P6 places the implication outside the quantifier, leaving its consequent unbound.
+proverqa:medium:433:q	9231da592813e55b2cecdb7455c5d0dbeb1772a701f24f28ebd8e73ff0cc2546	error	P3 and P5 lack the required quantifier scope parentheses.
+proverqa:medium:206:q	62f05de0254ed53a91db3acf434bc9ef552f5e6f776edf7d63996d8f479c635d	error	P4 assigns Brendan's alternatives to Ronan.
+proverqa:medium:370:q	98f213a02e8334ed921269a0d5978690cbbd08c9e3b9f65e7f1238bb949207a2	error	P3 excludes both responses where both are allowed for Huxley.
+proverqa:easy:449:q	380548c2676a822cd7be1289f5d3bce12f3ed60bd302db47d42d3a1eb88589dc	error	P2 and P3 nest formulas as predicate arguments in the awareness claims.
+proverqa:medium:280:q	5a96832b2e9f276f36b16ef4fc6e2400660fabcd821ec59d539eb130adb398a0	error	Rio's query uses a nested Luminari_sprite term for all three claims, outside the accepted grammar.
+proverqa:hard:74:q	dc181fbc89e343c5287e5be85662b2f202ca9ba1aa2bd92c54654b36d6b7ea31	error	P1 forces exclusivity and P3 treats Horse as a proper name.
+proverqa:easy:136:q	27d14e6d2ffe7d8b79b0451956a86575a68a14bde72966af8a6119eb737e6d4e	error	P4 passes a quantifier as a predicate argument and forces an unnecessary exclusion.
+proverqa:hard:259:q	b91fbfbabc9049b9800453bc350624fdaa965b6d660e34f02d926f3678ce1c91	error	P1 changes Bunny to Aileen and P11 changes Giovanni to Bunny.
+proverqa:hard:192:q	447ed812f0c4de837074ab469ad1bd27af819cbbb4ebbd7961399342359762d3	error	P15 is malformed. P8 also limits all dogs to Puppy.
+proverqa:medium:324:q	20f13f388c5efc60364cf5779618c60537fbd8efe3ef3fa0f0761f791fec2581	error	P6 narrows a general communication rule to Marie.
+proverqa:hard:423:q	b4dc1d43aef28f55019ec5125fda92f98ab3dcd78b15d37624bd0925bc7adbd0	error	P5 wrongly requires Aileen to have just one of two interests.
+proverqa:hard:237:q	f3eeb88b8411d80d7828d0634aa08a85d40f358d5713ee9841edd064510989c5	error	P13 transfers Eren's negative claim about compromising values to Raiden.
+proverqa:easy:69:q	d50cdac72ebd11947734bc4a8bf1b31f1fcf75a91008f249ec88cdd114369aa7	qualified	The query now includes when needed. P1 still interprets bare either as inclusive.
+proverqa:easy:297:q	6de707807f77e098993fcfe5f75f5013c327056f553d8bb2f20d597aa6b61cd5	faithful	The double parentheses keep both consequences under leadership and the preservation query is linked to Samuel.
+proverqa:medium:270:q	82de69c449305cd8f1a5a986cf486b7fa7f2e9f79b9fcb2cf5849a132ddd2bbf	faithful	Rock analysis is consistently called analyzing rock samples in P1 and P7. The two people and the expedition query are preserved.
+proverqa:hard:129:q	2f4efa48dea3bb930c63e15b312ed524b086082da60f0c78524a9444c68819df	error	A block of claims covering P17 through P26 vanishes, including Gavin's integrity rule.
+proverqa:hard:455:q	47aa5ffe7889d08b54a4c1477bbf383bea390604e5a8ecf1a2dcbfa7483974c3	error	P11 still asserts valuing intellect instead of the implication to being educated.
+proverqa:hard:86:q	00a17d66d3044835977c0ad59f3af518dd17c4a26751ebd48ed506763eb86e4b	qualified	The links for instincts and adaptability are repaired. P9 and P15 assume a snake domain and P16 treats venomous as distinct from having venom.
+proverqa:medium:64:q	5a7a72923b8b74f96447ec939b3c51fb73894a6af8cd22c0f5cea622a347f902	faithful	P7 removes whitespace in Memphis's fact. The urology prerequisites and Cyrus's healthcare query stay intact.
+proverqa:hard:207:q	100e2c9f72bea2236bf762b201144507ae04b690d732c9bb66f0628b115ecb3a	error	The senior officer rule now connects but both Avalynn's work ethic in P11 and Slick's interests in P12 are missing.
+proverqa:hard:223:q	8bcbd5bb263b3b49994d2947ab20b4d5d5068413e049ac546b00f3b075ea651b	qualified	P2 and P9 share the same shortened predicate. P13 still assumes either allows both and viral denotes the status of Shay's work.
+proverqa:medium:452:q	fedafe9e71136d38b8049afc4df4675ba4c4d976bdc869fadecdb41ed21537f3	error	P8 changes valuing privacy to valuing family tradition, already used as a separate condition in P11.
+proverqa:hard:181:q	897acaf0a7a4379655055963132aba4491797ac32d9a0d4afb11a73a12639a8e	error	P9 gives Kaitlyn the artistic rule about Noel. Kaitlyn's negative durability claim is also lost.
+proverqa:hard:101:q	1172ab5ecf654fb1c32f6cbe8fec7b116a3039d980e4535899d9cf45971526ac	qualified	Curiosity and advancement now connect in P18. The quantified rules assume everyone is a scientist and P7 takes bare either inclusively.
+proverqa:medium:360:q	7137e28a13a1349083c64ce1b48d77aa9912a91e999c129f8578b3d1bb7eb2ed	error	P1 uses playful and P7 uses have_playful_nature for the same source phrase, breaking the rule link.
+proverqa:easy:292:q	248bbb8e477afa1e7edf91ff9628424b8c4f10e00292c9435037eb269f9c6a82	faithful	P2, P4 and P5 consistently use found_scare_company as an abbreviated predicate for founding the skin care company. Subjects and query are unchanged.
+proverqa:hard:351:q	6cdac1413dea3e58344825384fd1841de97e9e8a027241462f72a27b03450ebd	error	P12 reverses the conditional, making ambition the antecedent.
+proverqa:medium:366:q	e74655228d56b5ece5bc7108c4a2d8484acce8c9805611b59b0e64c414c5b0a8	faithful	Breakthrough discoveries abbreviates groundbreaking discoveries consistently for Mauricio and Noel. The publication and conference links remain.
+proverqa:medium:68:q	de5fb698243b57b177d9ba8f29f619dd4f1f5d25611ff2d05e5fe421f5a47cf8	faithful	The leadership skills abbreviation links P4 and the query. The exclusion and all three query properties remain.
+proverqa:easy:167:q	78d10987d35e5ccf8ad37d69c855e539a3d11f40a1bd79e6f3c0f98669804c1a	qualified	The whole conditional query is present and correctly scoped. P1 assumes bare either is inclusive.
+proverqa:hard:200:q	2233c620840fe1485cf8a8039a8f6469ae1f7ebbfae9eb31abe00af7a73e6a8b	faithful	The extra line repeats P14 exactly. The original growth alternative and both query disjuncts remain, with no added claim.
+proverqa:medium:103:q	f4e873bdba1d023cab6027e1cfc6ea7cf5efff54259b69165033d196febd86ee	error	P4 asserts a disjunction, losing the sustainable living alternative and making love of nature an outcome.
+proverqa:medium:387:q	b71457e275d51b5973726cce23d00884b4ff60a431ba51550f322d78a128ed18	faithful	P5 is universal again. Both conditions for diversity remain and the negative query concerns Analia.
+proverqa:hard:393:q	7f8b25b95028a989211e4e0b983d95f2756573baff4fbd02a0545fb732fd39a8	error	The query and P17 use Vaery while P6 and P10 still use Valery, splitting one individual.
+proverqa:hard:135:q	6935054fd54194c7b49ddfe1993e9eb5bcfc4d8a8a02107fe44903439ded65a2	qualified	Both mentions of an experimental approach are consistent. P5 keeps an inclusive reading of a bare either.
+proverqa:hard:441:q	667ead298ff23ec56193221790d7ba4f45810f4e88aa08611a2a02ec903186b6	error	P8 reverses the Jenkins implication and P9 omits the intimidating appearance alternative.
+proverqa:medium:304:q	dd41eb8e673fcf6fc4be91d51381399abfa02dadda790a858adbf1820b7e6fd2	error	P6, P7 and P11 change terrestrial animals to terra incognita, an unrelated concept.
+proverqa:hard:454:q	0381bfb340ea4e793f85af779dc28579a022908ee3ad70ea15c7c194c65143a4	error	P4 and P8 use a consistent leadership alias but P12 still turns a general limit on doing both fully into a local exclusion.
+proverqa:hard:209:q	67d6f8840251e9a435058415a072139ae1f1bb73194c7b02618914b30104077e	qualified	P11 restores mindfulness. P1 reads bare either inclusively while P10 and P11 capture explicit exclusions.
+proverqa:easy:202:q	ad73a83df1483dd7c017bcf3e2ae1df6758d3cb1c6bbaa92deaa19dd0dace784	faithful	Speaking multiple languages is uniformly expanded in P2 and P4. Only P4 demands exclusivity and the query asks about diversity.
+proverqa:medium:160:q	8065126c929b257c2ae760b6cbed407444d1609162d6c296c9d353713793b128	error	The predicate about valuing history and art in P1 does not match P6. P1 also adds an unexplained art predicate.
+proverqa:medium:427:q	8653a1ab2c9b0e04124d04bfc897fafac5e25fb11f5c8238ad1f33625adb6b4a	faithful	Both occurrences of Jenna's introversion now concern her. Joey and Joy remain distinct and Jenna's creativity query is negative.
+proverqa:hard:178:q	432f451835849a2fb9c53070862d3b912e5191089c6deb8c3c717c9d68a30193	faithful	P16 correctly links the research sharing predicate from P23 and the conference rule. The botany conditions and plant passion query are preserved.
+proverqa:medium:445:q	d76c2a18ba0897613da0c0f5fdeaa14204e45ce1b697c194939a30674fab9e36	qualified	P7 now assumes everyone is a sheepdog and interprets bare either inclusively. Beckham and Kiddo are separate.
+proverqa:easy:235:q	cce3bc50fba59013329132b01192e94ef4e8f9aad95f9ca79fce5fcede8170e6	qualified	P1 is valid if the domain contains only elephants. Anakin's fact and negative query are consistent under that reading.
+proverqa:hard:430:q	280c8cc18910d8a46a769fe457056474d939b9cdca6868f759400cb01308b3ce	error	P12 on Dennis investing time and effort is missing and P5 still loses its subject.
+proverqa:medium:263:q	05216f3b63e94d421c3cb0302344928cb9e38e996458788da0e21c70c097f18b	error	The teaching alternative in P8 concerns Ben instead of Anastasia.
+proverqa:hard:150:q	c24234f39e59144746459fb1112319d255a1da126b1d1d3746a8893fc82fb3f2	faithful	P10 and P13 agree on the abbreviation of leadership skills. Both conditions are required and P11 remains exclusive.
+proverqa:hard:498:q	868ed6edac9e78bf19d02cd7956cd3b4b1e289539b1b3d059f651b334a70e339	faithful	Saul's support fact and P18 now agree. Injury and strength rules preserve both consequences and the query is negative.
+proverqa:hard:372:q	1da79bc2ee455da6390d37cd9432fc8f2d605b54b7114829804870d35cd0bff4	qualified	Appearing intellectual is explicit and consistent now. P3 interprets bare either inclusively.
+proverqa:hard:89:q	d2a574d7340551f9691751c513906a76abdf13c52ec169b271437e67d0ab953f	faithful	P1 and P10 agree on being considered a hero. P13 links recognition by governments and the query still negates respect by peers.
+proverqa:hard:51:q	ef66ccf11698bc22cc8c312e142ac1d90afa77844edd777c4046a18d9e872654	error	The rock rule is universal now but P1 and P8 still split maps_landforms and map_landforms.
+proverqa:medium:175:q	848034442e61be55d6162e94b96bd3c0f90bc84fa51f05a1a0ba686eb8de605f	faithful	P7 gives both retooling and updating skills. P5 distinguishes adapting one's skills from adapting quickly. Amarie is a consistent alias.
+proverqa:medium:499:q	0ef3409ec85df350567c0ed38b48d727bc95f4f6c0530f3ca3c06e8f3d98cdfa	error	P5 still changes reliability to trust, which P7 explicitly distinguishes.
+proverqa:medium:352:q	6fe29bb7a276a45453997849e92454d9aa1ecd6927ab64c7e714d3b8aaada30e	faithful	P3 and P7 agree on supporter of conservation. The same exclusions and environmental indifference query remain.
+proverqa:hard:215:q	a1cb9a08f1582463e9b11f977fd5773793324214f4366a4cb98f6b01605700e7	error	P14 nests a reversed success implication in a new rule for recognition. P1 still weakens formal education.
+proofwriter:dev:RelNoneg-OWA-D5-90:Q9	b10217ea88fef822b40e2d51eb63e92d3238bf196787087c2c7c31798d572de1	faithful	P12 keeps every subject, condition and relation. Its unused universal x changes no truth condition over a nonempty domain, though the task solver rejects it.

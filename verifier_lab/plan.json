@@ -1,0 +1,6 @@
+{
+ "seeds":[73,137,293],
+ "arms":["verdict","active4","uniform4","disagree4","consensus","qa_active","qa_uniform","full"],
+ "epochs":1, "bs":8, "lr":0.00006,
+ "test":["natlang","test","pronto"]
+}

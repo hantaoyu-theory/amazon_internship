@@ -1,0 +1,53 @@
+[
+  {
+    "job": "32.v128",
+    "reasons": [
+      "correct n=128",
+      "correct n=64"
+    ],
+    "complete": false
+  },
+  {
+    "job": "32.v768",
+    "reasons": [
+      "faithful n=64",
+      "joint n=64"
+    ],
+    "complete": false
+  },
+  {
+    "job": "32.v1536",
+    "reasons": [
+      "correct n=256",
+      "correct n=512"
+    ],
+    "complete": false
+  },
+  {
+    "job": "64.v384",
+    "reasons": [
+      "correct n=128",
+      "correct n=256",
+      "correct n=512"
+    ],
+    "complete": false
+  },
+  {
+    "job": "64.v768",
+    "reasons": [
+      "faithful n=128",
+      "faithful n=256",
+      "joint n=128",
+      "joint n=256"
+    ],
+    "complete": false
+  },
+  {
+    "job": "128.v768",
+    "reasons": [
+      "correct n=256",
+      "correct n=512"
+    ],
+    "complete": false
+  }
+]

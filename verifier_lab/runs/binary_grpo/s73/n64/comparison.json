@@ -1,0 +1,230 @@
+{
+  "results": {
+    "Initial SFT": {
+      "proverqa": {
+        "n": 32,
+        "valid": 29,
+        "correct": 24,
+        "equivalent": 0,
+        "faithful": 13,
+        "qualified": 6,
+        "error": 13,
+        "error_with_correct_verdict": 7,
+        "faithful_rejected": 13,
+        "error_accepted": 0,
+        "previously_reviewed": 31
+      },
+      "proofwriter": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "equivalent": 28,
+        "faithful": 28,
+        "qualified": 0,
+        "error": 4,
+        "error_with_correct_verdict": 4,
+        "faithful_rejected": 0,
+        "error_accepted": 0,
+        "previously_reviewed": 32
+      },
+      "prontoqa": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "equivalent": 31,
+        "faithful": 31,
+        "qualified": 0,
+        "error": 1,
+        "error_with_correct_verdict": 1,
+        "faithful_rejected": 0,
+        "error_accepted": 0,
+        "previously_reviewed": 32
+      },
+      "all": {
+        "n": 96,
+        "valid": 93,
+        "correct": 88,
+        "equivalent": 59,
+        "faithful": 72,
+        "qualified": 6,
+        "error": 18,
+        "error_with_correct_verdict": 12,
+        "faithful_rejected": 13,
+        "error_accepted": 0,
+        "previously_reviewed": 95
+      }
+    },
+    "Continued SFT": {
+      "proverqa": {
+        "n": 32,
+        "valid": 30,
+        "correct": 25,
+        "equivalent": 0,
+        "faithful": 13,
+        "qualified": 6,
+        "error": 13,
+        "error_with_correct_verdict": 7,
+        "faithful_rejected": 13,
+        "error_accepted": 0,
+        "previously_reviewed": 32
+      },
+      "proofwriter": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "equivalent": 28,
+        "faithful": 28,
+        "qualified": 0,
+        "error": 4,
+        "error_with_correct_verdict": 4,
+        "faithful_rejected": 0,
+        "error_accepted": 0,
+        "previously_reviewed": 32
+      },
+      "prontoqa": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "equivalent": 31,
+        "faithful": 31,
+        "qualified": 0,
+        "error": 1,
+        "error_with_correct_verdict": 1,
+        "faithful_rejected": 0,
+        "error_accepted": 0,
+        "previously_reviewed": 32
+      },
+      "all": {
+        "n": 96,
+        "valid": 94,
+        "correct": 89,
+        "equivalent": 59,
+        "faithful": 72,
+        "qualified": 6,
+        "error": 18,
+        "error_with_correct_verdict": 12,
+        "faithful_rejected": 13,
+        "error_accepted": 0,
+        "previously_reviewed": 96
+      }
+    },
+    "SFT + GRPO": {
+      "proverqa": {
+        "n": 32,
+        "valid": 29,
+        "correct": 25,
+        "equivalent": 0,
+        "faithful": 13,
+        "qualified": 6,
+        "error": 13,
+        "error_with_correct_verdict": 8,
+        "faithful_rejected": 13,
+        "error_accepted": 0,
+        "previously_reviewed": 26
+      },
+      "proofwriter": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "equivalent": 27,
+        "faithful": 27,
+        "qualified": 0,
+        "error": 5,
+        "error_with_correct_verdict": 5,
+        "faithful_rejected": 0,
+        "error_accepted": 0,
+        "previously_reviewed": 32
+      },
+      "prontoqa": {
+        "n": 32,
+        "valid": 32,
+        "correct": 32,
+        "equivalent": 31,
+        "faithful": 31,
+        "qualified": 0,
+        "error": 1,
+        "error_with_correct_verdict": 1,
+        "faithful_rejected": 0,
+        "error_accepted": 0,
+        "previously_reviewed": 32
+      },
+      "all": {
+        "n": 96,
+        "valid": 93,
+        "correct": 89,
+        "equivalent": 58,
+        "faithful": 71,
+        "qualified": 6,
+        "error": 19,
+        "error_with_correct_verdict": 14,
+        "faithful_rejected": 13,
+        "error_accepted": 0,
+        "previously_reviewed": 90
+      }
+    }
+  },
+  "vs_continued_sft": {
+    "correct": {
+      "wins": [],
+      "losses": []
+    },
+    "faithful": {
+      "wins": [
+        "proofwriter:dev:RelNoneg-OWA-D5-322:Q17",
+        "proofwriter:dev:RelNeg-OWA-D5-111:Q21"
+      ],
+      "losses": [
+        "proofwriter:dev:AttNoneg-OWA-D5-1122:Q20",
+        "proofwriter:dev:RelNeg-OWA-D5-224:Q3",
+        "proofwriter:dev:RelNoneg-OWA-D5-781:Q18"
+      ]
+    },
+    "equivalent": {
+      "wins": [
+        "proofwriter:dev:RelNoneg-OWA-D5-322:Q17",
+        "proofwriter:dev:RelNeg-OWA-D5-111:Q21"
+      ],
+      "losses": [
+        "proofwriter:dev:AttNoneg-OWA-D5-1122:Q20",
+        "proofwriter:dev:RelNeg-OWA-D5-224:Q3",
+        "proofwriter:dev:RelNoneg-OWA-D5-781:Q18"
+      ]
+    }
+  },
+  "changed_text": [
+    "proverqa:medium:288:q",
+    "proverqa:easy:131:q",
+    "proofwriter:dev:AttNoneg-OWA-D5-1122:Q20",
+    "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+    "proverqa:medium:303:q",
+    "proverqa:medium:127:q",
+    "proverqa:medium:230:q",
+    "proverqa:medium:64:q",
+    "proofwriter:dev:RelNoneg-OWA-D5-322:Q17",
+    "proverqa:hard:147:q",
+    "proverqa:easy:10:q",
+    "proverqa:medium:225:q",
+    "proverqa:medium:486:q",
+    "proofwriter:dev:RelNeg-OWA-D5-224:Q3",
+    "proofwriter:dev:RelNoneg-OWA-D5-781:Q18",
+    "proverqa:hard:287:q",
+    "proofwriter:dev:RelNeg-OWA-D5-111:Q21",
+    "proverqa:hard:478:q",
+    "proverqa:hard:207:q",
+    "proverqa:hard:86:q",
+    "proverqa:hard:194:q",
+    "proverqa:hard:455:q",
+    "proverqa:hard:94:q",
+    "proverqa:hard:129:q"
+  ],
+  "flops": {
+    "Initial SFT": 2129904227057664,
+    "Continued SFT": 4802298336247808,
+    "SFT + GRPO": 4800183502110720
+  },
+  "dev_sha256": {
+    "Initial SFT": "4e145137b8bd7f0cb757cfad6bd7df18a9af74292fc0734d093b3fe71e61100b",
+    "Continued SFT": "197bfcb7bc5d632f0a33cf1a23698752d1b1ecbe88897525d9c12ed1b6d7dc87",
+    "SFT + GRPO": "ba84d4e61d302f15facaaeac2625da94fd6cd6c67e0285dac2d48c5d18c68110"
+  }
+}

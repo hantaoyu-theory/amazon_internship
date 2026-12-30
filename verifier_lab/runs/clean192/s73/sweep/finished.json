@@ -1,0 +1,14 @@
+{
+  "trained": [
+    1,
+    2,
+    4,
+    5,
+    6
+  ],
+  "reused": [
+    "e3",
+    "continued_sft"
+  ],
+  "split": "dev"
+}

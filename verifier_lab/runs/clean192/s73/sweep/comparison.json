@@ -1,0 +1,1441 @@
+{
+  "counts": [
+    {
+      "checkpoint": "sft",
+      "dataset": "all",
+      "n": 96,
+      "correct": 88,
+      "faithful": 72,
+      "equivalent": 67,
+      "structural": 72,
+      "qualified": 7,
+      "errors": 17,
+      "valid": 96,
+      "errors_with_correct_verdict": 10
+    },
+    {
+      "checkpoint": "sft",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 24,
+      "faithful": 12,
+      "equivalent": 7,
+      "structural": 12,
+      "qualified": 7,
+      "errors": 13,
+      "valid": 32,
+      "errors_with_correct_verdict": 6
+    },
+    {
+      "checkpoint": "sft",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 28,
+      "equivalent": 28,
+      "structural": 28,
+      "qualified": 0,
+      "errors": 4,
+      "valid": 32,
+      "errors_with_correct_verdict": 4
+    },
+    {
+      "checkpoint": "sft",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 32,
+      "equivalent": 32,
+      "structural": 32,
+      "qualified": 0,
+      "errors": 0,
+      "valid": 32,
+      "errors_with_correct_verdict": 0
+    },
+    {
+      "checkpoint": "before1",
+      "dataset": "all",
+      "n": 96,
+      "correct": 74,
+      "faithful": 47,
+      "equivalent": 44,
+      "structural": 49,
+      "qualified": 4,
+      "errors": 45,
+      "valid": 88,
+      "errors_with_correct_verdict": 23
+    },
+    {
+      "checkpoint": "before1",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 19,
+      "faithful": 6,
+      "equivalent": 4,
+      "structural": 8,
+      "qualified": 4,
+      "errors": 22,
+      "valid": 29,
+      "errors_with_correct_verdict": 9
+    },
+    {
+      "checkpoint": "before1",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 29,
+      "faithful": 18,
+      "equivalent": 17,
+      "structural": 18,
+      "qualified": 0,
+      "errors": 14,
+      "valid": 30,
+      "errors_with_correct_verdict": 11
+    },
+    {
+      "checkpoint": "before1",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 26,
+      "faithful": 23,
+      "equivalent": 23,
+      "structural": 23,
+      "qualified": 0,
+      "errors": 9,
+      "valid": 29,
+      "errors_with_correct_verdict": 3
+    },
+    {
+      "checkpoint": "after1",
+      "dataset": "all",
+      "n": 96,
+      "correct": 73,
+      "faithful": 47,
+      "equivalent": 43,
+      "structural": 48,
+      "qualified": 4,
+      "errors": 45,
+      "valid": 87,
+      "errors_with_correct_verdict": 22
+    },
+    {
+      "checkpoint": "after1",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 18,
+      "faithful": 6,
+      "equivalent": 3,
+      "structural": 7,
+      "qualified": 4,
+      "errors": 22,
+      "valid": 28,
+      "errors_with_correct_verdict": 8
+    },
+    {
+      "checkpoint": "after1",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 29,
+      "faithful": 18,
+      "equivalent": 17,
+      "structural": 18,
+      "qualified": 0,
+      "errors": 14,
+      "valid": 30,
+      "errors_with_correct_verdict": 11
+    },
+    {
+      "checkpoint": "after1",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 26,
+      "faithful": 23,
+      "equivalent": 23,
+      "structural": 23,
+      "qualified": 0,
+      "errors": 9,
+      "valid": 29,
+      "errors_with_correct_verdict": 3
+    },
+    {
+      "checkpoint": "before2",
+      "dataset": "all",
+      "n": 96,
+      "correct": 88,
+      "faithful": 70,
+      "equivalent": 64,
+      "structural": 71,
+      "qualified": 7,
+      "errors": 19,
+      "valid": 95,
+      "errors_with_correct_verdict": 12
+    },
+    {
+      "checkpoint": "before2",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 24,
+      "faithful": 11,
+      "equivalent": 5,
+      "structural": 12,
+      "qualified": 7,
+      "errors": 14,
+      "valid": 31,
+      "errors_with_correct_verdict": 7
+    },
+    {
+      "checkpoint": "before2",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 27,
+      "equivalent": 27,
+      "structural": 27,
+      "qualified": 0,
+      "errors": 5,
+      "valid": 32,
+      "errors_with_correct_verdict": 5
+    },
+    {
+      "checkpoint": "before2",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 32,
+      "equivalent": 32,
+      "structural": 32,
+      "qualified": 0,
+      "errors": 0,
+      "valid": 32,
+      "errors_with_correct_verdict": 0
+    },
+    {
+      "checkpoint": "after2",
+      "dataset": "all",
+      "n": 96,
+      "correct": 88,
+      "faithful": 70,
+      "equivalent": 64,
+      "structural": 71,
+      "qualified": 7,
+      "errors": 19,
+      "valid": 95,
+      "errors_with_correct_verdict": 12
+    },
+    {
+      "checkpoint": "after2",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 24,
+      "faithful": 11,
+      "equivalent": 5,
+      "structural": 12,
+      "qualified": 7,
+      "errors": 14,
+      "valid": 31,
+      "errors_with_correct_verdict": 7
+    },
+    {
+      "checkpoint": "after2",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 27,
+      "equivalent": 27,
+      "structural": 27,
+      "qualified": 0,
+      "errors": 5,
+      "valid": 32,
+      "errors_with_correct_verdict": 5
+    },
+    {
+      "checkpoint": "after2",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 32,
+      "equivalent": 32,
+      "structural": 32,
+      "qualified": 0,
+      "errors": 0,
+      "valid": 32,
+      "errors_with_correct_verdict": 0
+    },
+    {
+      "checkpoint": "before3",
+      "dataset": "all",
+      "n": 96,
+      "correct": 89,
+      "faithful": 72,
+      "equivalent": 66,
+      "structural": 72,
+      "qualified": 7,
+      "errors": 17,
+      "valid": 96,
+      "errors_with_correct_verdict": 11
+    },
+    {
+      "checkpoint": "before3",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 25,
+      "faithful": 12,
+      "equivalent": 6,
+      "structural": 12,
+      "qualified": 7,
+      "errors": 13,
+      "valid": 32,
+      "errors_with_correct_verdict": 7
+    },
+    {
+      "checkpoint": "before3",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 29,
+      "equivalent": 29,
+      "structural": 29,
+      "qualified": 0,
+      "errors": 3,
+      "valid": 32,
+      "errors_with_correct_verdict": 3
+    },
+    {
+      "checkpoint": "before3",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 31,
+      "equivalent": 31,
+      "structural": 31,
+      "qualified": 0,
+      "errors": 1,
+      "valid": 32,
+      "errors_with_correct_verdict": 1
+    },
+    {
+      "checkpoint": "after3",
+      "dataset": "all",
+      "n": 96,
+      "correct": 88,
+      "faithful": 72,
+      "equivalent": 66,
+      "structural": 72,
+      "qualified": 7,
+      "errors": 17,
+      "valid": 96,
+      "errors_with_correct_verdict": 10
+    },
+    {
+      "checkpoint": "after3",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 24,
+      "faithful": 12,
+      "equivalent": 6,
+      "structural": 12,
+      "qualified": 7,
+      "errors": 13,
+      "valid": 32,
+      "errors_with_correct_verdict": 6
+    },
+    {
+      "checkpoint": "after3",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 29,
+      "equivalent": 29,
+      "structural": 29,
+      "qualified": 0,
+      "errors": 3,
+      "valid": 32,
+      "errors_with_correct_verdict": 3
+    },
+    {
+      "checkpoint": "after3",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 31,
+      "equivalent": 31,
+      "structural": 31,
+      "qualified": 0,
+      "errors": 1,
+      "valid": 32,
+      "errors_with_correct_verdict": 1
+    },
+    {
+      "checkpoint": "before4",
+      "dataset": "all",
+      "n": 96,
+      "correct": 88,
+      "faithful": 71,
+      "equivalent": 67,
+      "structural": 72,
+      "qualified": 7,
+      "errors": 18,
+      "valid": 96,
+      "errors_with_correct_verdict": 11
+    },
+    {
+      "checkpoint": "before4",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 24,
+      "faithful": 11,
+      "equivalent": 7,
+      "structural": 12,
+      "qualified": 7,
+      "errors": 14,
+      "valid": 32,
+      "errors_with_correct_verdict": 7
+    },
+    {
+      "checkpoint": "before4",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 29,
+      "equivalent": 29,
+      "structural": 29,
+      "qualified": 0,
+      "errors": 3,
+      "valid": 32,
+      "errors_with_correct_verdict": 3
+    },
+    {
+      "checkpoint": "before4",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 31,
+      "equivalent": 31,
+      "structural": 31,
+      "qualified": 0,
+      "errors": 1,
+      "valid": 32,
+      "errors_with_correct_verdict": 1
+    },
+    {
+      "checkpoint": "after4",
+      "dataset": "all",
+      "n": 96,
+      "correct": 88,
+      "faithful": 73,
+      "equivalent": 68,
+      "structural": 74,
+      "qualified": 7,
+      "errors": 16,
+      "valid": 96,
+      "errors_with_correct_verdict": 9
+    },
+    {
+      "checkpoint": "after4",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 24,
+      "faithful": 12,
+      "equivalent": 7,
+      "structural": 13,
+      "qualified": 7,
+      "errors": 13,
+      "valid": 32,
+      "errors_with_correct_verdict": 6
+    },
+    {
+      "checkpoint": "after4",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 30,
+      "equivalent": 30,
+      "structural": 30,
+      "qualified": 0,
+      "errors": 2,
+      "valid": 32,
+      "errors_with_correct_verdict": 2
+    },
+    {
+      "checkpoint": "after4",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 31,
+      "equivalent": 31,
+      "structural": 31,
+      "qualified": 0,
+      "errors": 1,
+      "valid": 32,
+      "errors_with_correct_verdict": 1
+    },
+    {
+      "checkpoint": "before5",
+      "dataset": "all",
+      "n": 96,
+      "correct": 88,
+      "faithful": 73,
+      "equivalent": 69,
+      "structural": 72,
+      "qualified": 7,
+      "errors": 16,
+      "valid": 96,
+      "errors_with_correct_verdict": 9
+    },
+    {
+      "checkpoint": "before5",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 24,
+      "faithful": 12,
+      "equivalent": 8,
+      "structural": 11,
+      "qualified": 7,
+      "errors": 13,
+      "valid": 32,
+      "errors_with_correct_verdict": 6
+    },
+    {
+      "checkpoint": "before5",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 30,
+      "equivalent": 30,
+      "structural": 30,
+      "qualified": 0,
+      "errors": 2,
+      "valid": 32,
+      "errors_with_correct_verdict": 2
+    },
+    {
+      "checkpoint": "before5",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 31,
+      "equivalent": 31,
+      "structural": 31,
+      "qualified": 0,
+      "errors": 1,
+      "valid": 32,
+      "errors_with_correct_verdict": 1
+    },
+    {
+      "checkpoint": "after5",
+      "dataset": "all",
+      "n": 96,
+      "correct": 88,
+      "faithful": 73,
+      "equivalent": 69,
+      "structural": 73,
+      "qualified": 7,
+      "errors": 16,
+      "valid": 96,
+      "errors_with_correct_verdict": 9
+    },
+    {
+      "checkpoint": "after5",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 24,
+      "faithful": 11,
+      "equivalent": 7,
+      "structural": 11,
+      "qualified": 7,
+      "errors": 14,
+      "valid": 32,
+      "errors_with_correct_verdict": 7
+    },
+    {
+      "checkpoint": "after5",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 30,
+      "equivalent": 30,
+      "structural": 30,
+      "qualified": 0,
+      "errors": 2,
+      "valid": 32,
+      "errors_with_correct_verdict": 2
+    },
+    {
+      "checkpoint": "after5",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 32,
+      "equivalent": 32,
+      "structural": 32,
+      "qualified": 0,
+      "errors": 0,
+      "valid": 32,
+      "errors_with_correct_verdict": 0
+    },
+    {
+      "checkpoint": "before6",
+      "dataset": "all",
+      "n": 96,
+      "correct": 88,
+      "faithful": 72,
+      "equivalent": 66,
+      "structural": 72,
+      "qualified": 7,
+      "errors": 17,
+      "valid": 96,
+      "errors_with_correct_verdict": 10
+    },
+    {
+      "checkpoint": "before6",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 24,
+      "faithful": 12,
+      "equivalent": 6,
+      "structural": 12,
+      "qualified": 7,
+      "errors": 13,
+      "valid": 32,
+      "errors_with_correct_verdict": 6
+    },
+    {
+      "checkpoint": "before6",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 29,
+      "equivalent": 29,
+      "structural": 29,
+      "qualified": 0,
+      "errors": 3,
+      "valid": 32,
+      "errors_with_correct_verdict": 3
+    },
+    {
+      "checkpoint": "before6",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 31,
+      "equivalent": 31,
+      "structural": 31,
+      "qualified": 0,
+      "errors": 1,
+      "valid": 32,
+      "errors_with_correct_verdict": 1
+    },
+    {
+      "checkpoint": "after6",
+      "dataset": "all",
+      "n": 96,
+      "correct": 88,
+      "faithful": 73,
+      "equivalent": 68,
+      "structural": 72,
+      "qualified": 7,
+      "errors": 16,
+      "valid": 96,
+      "errors_with_correct_verdict": 9
+    },
+    {
+      "checkpoint": "after6",
+      "dataset": "proverqa",
+      "n": 32,
+      "correct": 24,
+      "faithful": 12,
+      "equivalent": 7,
+      "structural": 11,
+      "qualified": 7,
+      "errors": 13,
+      "valid": 32,
+      "errors_with_correct_verdict": 6
+    },
+    {
+      "checkpoint": "after6",
+      "dataset": "proofwriter",
+      "n": 32,
+      "correct": 32,
+      "faithful": 29,
+      "equivalent": 29,
+      "structural": 29,
+      "qualified": 0,
+      "errors": 3,
+      "valid": 32,
+      "errors_with_correct_verdict": 3
+    },
+    {
+      "checkpoint": "after6",
+      "dataset": "prontoqa",
+      "n": 32,
+      "correct": 32,
+      "faithful": 32,
+      "equivalent": 32,
+      "structural": 32,
+      "qualified": 0,
+      "errors": 0,
+      "valid": 32,
+      "errors_with_correct_verdict": 0
+    }
+  ],
+  "review": {
+    "outputs": 1248,
+    "distinct": 192,
+    "previously_read": 121,
+    "new_reviews": 71
+  },
+  "changes": {
+    "after1": {
+      "against_start": {
+        "text": [
+          "proverqa:easy:450:q",
+          "proverqa:easy:131:q",
+          "proofwriter:dev:AttNeg-OWA-D5-107:Q14",
+          "proofwriter:dev:AttNeg-OWA-D5-1049:Q7",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proverqa:hard:291:q",
+          "proverqa:hard:194:q"
+        ],
+        "prediction": [
+          "proverqa:hard:194:q"
+        ],
+        "correct": {
+          "gained": [],
+          "lost": [
+            "proverqa:hard:194:q"
+          ]
+        },
+        "faithful": {
+          "gained": [
+            "proofwriter:dev:AttNeg-OWA-D5-1049:Q7"
+          ],
+          "lost": [
+            "proofwriter:dev:AttNeg-OWA-D5-107:Q14"
+          ]
+        },
+        "equivalent": {
+          "gained": [
+            "proofwriter:dev:AttNeg-OWA-D5-1049:Q7"
+          ],
+          "lost": [
+            "proverqa:easy:450:q",
+            "proofwriter:dev:AttNeg-OWA-D5-107:Q14"
+          ]
+        },
+        "structural": {
+          "gained": [
+            "proofwriter:dev:AttNeg-OWA-D5-1049:Q7"
+          ],
+          "lost": [
+            "proofwriter:dev:AttNeg-OWA-D5-107:Q14",
+            "proverqa:hard:194:q"
+          ]
+        },
+        "reading": [
+          "proofwriter:dev:AttNeg-OWA-D5-107:Q14",
+          "proofwriter:dev:AttNeg-OWA-D5-1049:Q7"
+        ]
+      },
+      "against_sft": {
+        "text": [
+          "proverqa:easy:157:q",
+          "proverqa:easy:497:q",
+          "proverqa:easy:69:q",
+          "proverqa:easy:297:q",
+          "proverqa:easy:437:q",
+          "proverqa:medium:288:q",
+          "proverqa:easy:450:q",
+          "proverqa:easy:131:q",
+          "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+          "proofwriter:dev:AttNoneg-OWA-D5-1284:Q18",
+          "proofwriter:dev:AttNoneg-OWA-D5-111:Q14",
+          "proofwriter:dev:AttNeg-OWA-D5-107:Q14",
+          "proverqa:medium:303:q",
+          "proverqa:medium:127:q",
+          "proverqa:medium:270:q",
+          "proverqa:medium:64:q",
+          "prontoqa:validation:30:q",
+          "prontoqa:validation:129:q",
+          "prontoqa:validation:74:q",
+          "prontoqa:validation:177:q",
+          "prontoqa:validation:140:q",
+          "prontoqa:validation:13:q",
+          "prontoqa:validation:40:q",
+          "prontoqa:validation:19:q",
+          "prontoqa:validation:152:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-502:Q8",
+          "proofwriter:dev:RelNoneg-OWA-D5-322:Q17",
+          "proverqa:medium:480:q",
+          "proofwriter:dev:RelNeg-OWA-D5-966:Q17",
+          "proverqa:hard:147:q",
+          "proverqa:easy:10:q",
+          "proverqa:medium:225:q",
+          "proofwriter:dev:RelNeg-OWA-D5-146:Q16",
+          "proverqa:medium:430:q",
+          "proverqa:medium:486:q",
+          "proverqa:medium:354:q",
+          "proofwriter:dev:RelNeg-OWA-D5-224:Q3",
+          "proofwriter:dev:RelNoneg-OWA-D5-369:Q12",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proofwriter:dev:RelNoneg-OWA-D5-781:Q18",
+          "proverqa:hard:481:q",
+          "proverqa:hard:291:q",
+          "proofwriter:dev:RelNeg-OWA-D5-925:Q2",
+          "proverqa:hard:287:q",
+          "proofwriter:dev:RelNeg-OWA-D5-111:Q21",
+          "proverqa:medium:59:q",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11",
+          "proverqa:hard:478:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-873:Q8",
+          "proverqa:hard:207:q",
+          "proverqa:hard:86:q",
+          "proverqa:hard:194:q",
+          "proverqa:hard:455:q",
+          "proverqa:hard:94:q",
+          "proverqa:hard:129:q"
+        ],
+        "prediction": [
+          "proverqa:easy:157:q",
+          "proverqa:easy:297:q",
+          "proofwriter:dev:AttNoneg-OWA-D5-111:Q14",
+          "prontoqa:validation:129:q",
+          "prontoqa:validation:74:q",
+          "prontoqa:validation:140:q",
+          "prontoqa:validation:40:q",
+          "prontoqa:validation:19:q",
+          "prontoqa:validation:152:q",
+          "proverqa:medium:354:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proverqa:hard:291:q",
+          "proverqa:hard:287:q",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11",
+          "proverqa:hard:194:q",
+          "proverqa:hard:455:q",
+          "proverqa:hard:129:q"
+        ],
+        "correct": {
+          "gained": [],
+          "lost": [
+            "proverqa:easy:157:q",
+            "proverqa:easy:297:q",
+            "proofwriter:dev:AttNoneg-OWA-D5-111:Q14",
+            "prontoqa:validation:129:q",
+            "prontoqa:validation:74:q",
+            "prontoqa:validation:140:q",
+            "prontoqa:validation:40:q",
+            "prontoqa:validation:19:q",
+            "prontoqa:validation:152:q",
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+            "proverqa:hard:291:q",
+            "proverqa:hard:287:q",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11",
+            "proverqa:hard:194:q",
+            "proverqa:hard:455:q"
+          ]
+        },
+        "faithful": {
+          "gained": [],
+          "lost": [
+            "proverqa:easy:157:q",
+            "proverqa:easy:297:q",
+            "proverqa:easy:437:q",
+            "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+            "proofwriter:dev:AttNoneg-OWA-D5-1284:Q18",
+            "proofwriter:dev:AttNoneg-OWA-D5-111:Q14",
+            "proofwriter:dev:AttNeg-OWA-D5-107:Q14",
+            "proverqa:medium:64:q",
+            "prontoqa:validation:30:q",
+            "prontoqa:validation:129:q",
+            "prontoqa:validation:74:q",
+            "prontoqa:validation:177:q",
+            "prontoqa:validation:140:q",
+            "prontoqa:validation:13:q",
+            "prontoqa:validation:40:q",
+            "prontoqa:validation:19:q",
+            "prontoqa:validation:152:q",
+            "proofwriter:dev:RelNoneg-OWA-D5-322:Q17",
+            "proofwriter:dev:RelNeg-OWA-D5-966:Q17",
+            "proverqa:medium:430:q",
+            "proofwriter:dev:RelNeg-OWA-D5-224:Q3",
+            "proofwriter:dev:RelNoneg-OWA-D5-369:Q12",
+            "proofwriter:dev:RelNoneg-OWA-D5-781:Q18",
+            "proverqa:hard:287:q",
+            "proofwriter:dev:RelNeg-OWA-D5-111:Q21"
+          ]
+        },
+        "equivalent": {
+          "gained": [
+            "proverqa:easy:437:q"
+          ],
+          "lost": [
+            "proverqa:easy:157:q",
+            "proverqa:easy:450:q",
+            "proverqa:easy:131:q",
+            "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+            "proofwriter:dev:AttNoneg-OWA-D5-1284:Q18",
+            "proofwriter:dev:AttNoneg-OWA-D5-111:Q14",
+            "proofwriter:dev:AttNeg-OWA-D5-107:Q14",
+            "proverqa:medium:64:q",
+            "prontoqa:validation:30:q",
+            "prontoqa:validation:129:q",
+            "prontoqa:validation:74:q",
+            "prontoqa:validation:177:q",
+            "prontoqa:validation:140:q",
+            "prontoqa:validation:13:q",
+            "prontoqa:validation:40:q",
+            "prontoqa:validation:19:q",
+            "prontoqa:validation:152:q",
+            "proofwriter:dev:RelNoneg-OWA-D5-322:Q17",
+            "proofwriter:dev:RelNeg-OWA-D5-966:Q17",
+            "proverqa:medium:225:q",
+            "proofwriter:dev:RelNeg-OWA-D5-224:Q3",
+            "proofwriter:dev:RelNoneg-OWA-D5-369:Q12",
+            "proofwriter:dev:RelNoneg-OWA-D5-781:Q18",
+            "proofwriter:dev:RelNeg-OWA-D5-111:Q21",
+            "proofwriter:dev:RelNoneg-OWA-D5-873:Q8"
+          ]
+        },
+        "structural": {
+          "gained": [],
+          "lost": [
+            "proverqa:easy:157:q",
+            "proverqa:easy:297:q",
+            "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+            "proofwriter:dev:AttNoneg-OWA-D5-1284:Q18",
+            "proofwriter:dev:AttNoneg-OWA-D5-111:Q14",
+            "proofwriter:dev:AttNeg-OWA-D5-107:Q14",
+            "proverqa:medium:64:q",
+            "prontoqa:validation:30:q",
+            "prontoqa:validation:129:q",
+            "prontoqa:validation:74:q",
+            "prontoqa:validation:177:q",
+            "prontoqa:validation:140:q",
+            "prontoqa:validation:13:q",
+            "prontoqa:validation:40:q",
+            "prontoqa:validation:19:q",
+            "prontoqa:validation:152:q",
+            "proofwriter:dev:RelNoneg-OWA-D5-322:Q17",
+            "proofwriter:dev:RelNeg-OWA-D5-966:Q17",
+            "proverqa:medium:430:q",
+            "proofwriter:dev:RelNeg-OWA-D5-224:Q3",
+            "proofwriter:dev:RelNoneg-OWA-D5-369:Q12",
+            "proofwriter:dev:RelNoneg-OWA-D5-781:Q18",
+            "proofwriter:dev:RelNeg-OWA-D5-111:Q21",
+            "proverqa:hard:194:q"
+          ]
+        },
+        "reading": [
+          "proverqa:easy:157:q",
+          "proverqa:easy:297:q",
+          "proverqa:easy:437:q",
+          "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+          "proofwriter:dev:AttNoneg-OWA-D5-1284:Q18",
+          "proofwriter:dev:AttNoneg-OWA-D5-111:Q14",
+          "proofwriter:dev:AttNeg-OWA-D5-107:Q14",
+          "proverqa:medium:64:q",
+          "prontoqa:validation:30:q",
+          "prontoqa:validation:129:q",
+          "prontoqa:validation:74:q",
+          "prontoqa:validation:177:q",
+          "prontoqa:validation:140:q",
+          "prontoqa:validation:13:q",
+          "prontoqa:validation:40:q",
+          "prontoqa:validation:19:q",
+          "prontoqa:validation:152:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-322:Q17",
+          "proofwriter:dev:RelNeg-OWA-D5-966:Q17",
+          "proverqa:medium:430:q",
+          "proofwriter:dev:RelNeg-OWA-D5-224:Q3",
+          "proofwriter:dev:RelNoneg-OWA-D5-369:Q12",
+          "proofwriter:dev:RelNoneg-OWA-D5-781:Q18",
+          "proverqa:hard:291:q",
+          "proverqa:hard:287:q",
+          "proofwriter:dev:RelNeg-OWA-D5-111:Q21",
+          "proverqa:hard:207:q",
+          "proverqa:hard:455:q"
+        ]
+      }
+    },
+    "after2": {
+      "against_start": {
+        "text": [
+          "proverqa:easy:69:q",
+          "proverqa:hard:287:q",
+          "proverqa:hard:478:q",
+          "proverqa:hard:129:q"
+        ],
+        "prediction": [],
+        "correct": {
+          "gained": [],
+          "lost": []
+        },
+        "faithful": {
+          "gained": [],
+          "lost": []
+        },
+        "equivalent": {
+          "gained": [],
+          "lost": []
+        },
+        "structural": {
+          "gained": [],
+          "lost": []
+        },
+        "reading": []
+      },
+      "against_sft": {
+        "text": [
+          "proverqa:easy:69:q",
+          "proverqa:easy:450:q",
+          "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+          "proverqa:medium:303:q",
+          "proverqa:medium:230:q",
+          "proverqa:medium:64:q",
+          "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+          "proverqa:medium:480:q",
+          "proverqa:hard:147:q",
+          "proverqa:medium:225:q",
+          "proverqa:medium:486:q",
+          "proverqa:medium:354:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proverqa:hard:287:q",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11",
+          "proverqa:hard:478:q",
+          "proverqa:hard:207:q",
+          "proverqa:hard:86:q",
+          "proverqa:hard:94:q",
+          "proverqa:hard:129:q"
+        ],
+        "prediction": [
+          "proverqa:medium:480:q",
+          "proverqa:medium:354:q",
+          "proverqa:hard:86:q"
+        ],
+        "correct": {
+          "gained": [
+            "proverqa:hard:86:q"
+          ],
+          "lost": [
+            "proverqa:medium:480:q"
+          ]
+        },
+        "faithful": {
+          "gained": [
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+            "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+            "proverqa:medium:480:q"
+          ]
+        },
+        "equivalent": {
+          "gained": [
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "proverqa:easy:450:q",
+            "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+            "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+            "proverqa:medium:225:q"
+          ]
+        },
+        "structural": {
+          "gained": [
+            "proverqa:hard:287:q",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+            "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+            "proverqa:medium:480:q"
+          ]
+        },
+        "reading": [
+          "proofwriter:dev:AttNeg-OWA-D5-1047:Q4",
+          "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+          "proverqa:medium:480:q",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+        ]
+      }
+    },
+    "after3": {
+      "against_start": {
+        "text": [
+          "proverqa:medium:303:q",
+          "proverqa:hard:478:q",
+          "proverqa:hard:86:q"
+        ],
+        "prediction": [
+          "proverqa:hard:86:q"
+        ],
+        "correct": {
+          "gained": [],
+          "lost": [
+            "proverqa:hard:86:q"
+          ]
+        },
+        "faithful": {
+          "gained": [],
+          "lost": []
+        },
+        "equivalent": {
+          "gained": [],
+          "lost": []
+        },
+        "structural": {
+          "gained": [],
+          "lost": []
+        },
+        "reading": []
+      },
+      "against_sft": {
+        "text": [
+          "proverqa:easy:297:q",
+          "proverqa:medium:288:q",
+          "proverqa:easy:450:q",
+          "proverqa:medium:303:q",
+          "proverqa:medium:230:q",
+          "proverqa:medium:64:q",
+          "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+          "prontoqa:validation:196:q",
+          "proverqa:medium:480:q",
+          "proverqa:medium:225:q",
+          "proverqa:medium:486:q",
+          "proverqa:medium:354:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proverqa:hard:287:q",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11",
+          "proverqa:hard:207:q",
+          "proverqa:hard:86:q"
+        ],
+        "prediction": [
+          "proverqa:medium:354:q"
+        ],
+        "correct": {
+          "gained": [],
+          "lost": []
+        },
+        "faithful": {
+          "gained": [
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+            "prontoqa:validation:196:q"
+          ]
+        },
+        "equivalent": {
+          "gained": [
+            "proverqa:medium:480:q",
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "proverqa:easy:450:q",
+            "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+            "prontoqa:validation:196:q",
+            "proverqa:medium:225:q"
+          ]
+        },
+        "structural": {
+          "gained": [
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+            "proverqa:hard:287:q",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "proverqa:easy:297:q",
+            "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+            "prontoqa:validation:196:q"
+          ]
+        },
+        "reading": [
+          "proofwriter:dev:AttNoneg-OWA-D5-370:Q7",
+          "prontoqa:validation:196:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+        ]
+      }
+    },
+    "after4": {
+      "against_start": {
+        "text": [
+          "proverqa:easy:297:q",
+          "proofwriter:dev:AttNoneg-OWA-D5-370:Q7"
+        ],
+        "prediction": [],
+        "correct": {
+          "gained": [],
+          "lost": []
+        },
+        "faithful": {
+          "gained": [
+            "proverqa:easy:297:q",
+            "proofwriter:dev:AttNoneg-OWA-D5-370:Q7"
+          ],
+          "lost": []
+        },
+        "equivalent": {
+          "gained": [
+            "proofwriter:dev:AttNoneg-OWA-D5-370:Q7"
+          ],
+          "lost": []
+        },
+        "structural": {
+          "gained": [
+            "proverqa:easy:297:q",
+            "proofwriter:dev:AttNoneg-OWA-D5-370:Q7"
+          ],
+          "lost": []
+        },
+        "reading": [
+          "proverqa:easy:297:q",
+          "proofwriter:dev:AttNoneg-OWA-D5-370:Q7"
+        ]
+      },
+      "against_sft": {
+        "text": [
+          "proverqa:easy:450:q",
+          "proverqa:medium:303:q",
+          "proverqa:medium:270:q",
+          "proverqa:medium:230:q",
+          "proverqa:medium:64:q",
+          "prontoqa:validation:196:q",
+          "proverqa:medium:480:q",
+          "proverqa:medium:225:q",
+          "proverqa:medium:486:q",
+          "proverqa:medium:354:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proverqa:hard:287:q",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11",
+          "proverqa:hard:207:q",
+          "proverqa:hard:86:q"
+        ],
+        "prediction": [
+          "proverqa:medium:354:q"
+        ],
+        "correct": {
+          "gained": [],
+          "lost": []
+        },
+        "faithful": {
+          "gained": [
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "prontoqa:validation:196:q"
+          ]
+        },
+        "equivalent": {
+          "gained": [
+            "proverqa:medium:270:q",
+            "proverqa:medium:480:q",
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "proverqa:easy:450:q",
+            "prontoqa:validation:196:q",
+            "proverqa:medium:225:q"
+          ]
+        },
+        "structural": {
+          "gained": [
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+            "proverqa:hard:287:q",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "prontoqa:validation:196:q"
+          ]
+        },
+        "reading": [
+          "prontoqa:validation:196:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+        ]
+      }
+    },
+    "after5": {
+      "against_start": {
+        "text": [
+          "proverqa:easy:297:q",
+          "proverqa:easy:450:q",
+          "prontoqa:validation:196:q"
+        ],
+        "prediction": [],
+        "correct": {
+          "gained": [],
+          "lost": []
+        },
+        "faithful": {
+          "gained": [
+            "prontoqa:validation:196:q"
+          ],
+          "lost": [
+            "proverqa:easy:297:q"
+          ]
+        },
+        "equivalent": {
+          "gained": [
+            "prontoqa:validation:196:q"
+          ],
+          "lost": [
+            "proverqa:easy:450:q"
+          ]
+        },
+        "structural": {
+          "gained": [
+            "prontoqa:validation:196:q"
+          ],
+          "lost": []
+        },
+        "reading": [
+          "proverqa:easy:297:q",
+          "prontoqa:validation:196:q"
+        ]
+      },
+      "against_sft": {
+        "text": [
+          "proverqa:easy:297:q",
+          "proverqa:easy:450:q",
+          "proverqa:medium:270:q",
+          "proverqa:medium:64:q",
+          "proverqa:medium:486:q",
+          "proverqa:medium:354:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11",
+          "proverqa:hard:207:q",
+          "proverqa:hard:86:q"
+        ],
+        "prediction": [
+          "proverqa:medium:354:q"
+        ],
+        "correct": {
+          "gained": [],
+          "lost": []
+        },
+        "faithful": {
+          "gained": [
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "proverqa:easy:297:q"
+          ]
+        },
+        "equivalent": {
+          "gained": [
+            "proverqa:medium:270:q",
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "proverqa:easy:450:q"
+          ]
+        },
+        "structural": {
+          "gained": [
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+            "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+          ],
+          "lost": [
+            "proverqa:easy:297:q"
+          ]
+        },
+        "reading": [
+          "proverqa:easy:297:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11"
+        ]
+      }
+    },
+    "after6": {
+      "against_start": {
+        "text": [
+          "proverqa:easy:297:q",
+          "proverqa:easy:450:q",
+          "prontoqa:validation:196:q"
+        ],
+        "prediction": [],
+        "correct": {
+          "gained": [],
+          "lost": []
+        },
+        "faithful": {
+          "gained": [
+            "prontoqa:validation:196:q"
+          ],
+          "lost": []
+        },
+        "equivalent": {
+          "gained": [
+            "proverqa:easy:450:q",
+            "prontoqa:validation:196:q"
+          ],
+          "lost": []
+        },
+        "structural": {
+          "gained": [
+            "prontoqa:validation:196:q"
+          ],
+          "lost": [
+            "proverqa:easy:297:q"
+          ]
+        },
+        "reading": [
+          "prontoqa:validation:196:q"
+        ]
+      },
+      "against_sft": {
+        "text": [
+          "proverqa:easy:297:q",
+          "proverqa:medium:486:q",
+          "proverqa:medium:354:q",
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19",
+          "proofwriter:dev:RelNeg-OWA-D5-183:Q11",
+          "proverqa:hard:207:q",
+          "proverqa:hard:86:q"
+        ],
+        "prediction": [
+          "proverqa:medium:354:q"
+        ],
+        "correct": {
+          "gained": [],
+          "lost": []
+        },
+        "faithful": {
+          "gained": [
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19"
+          ],
+          "lost": []
+        },
+        "equivalent": {
+          "gained": [
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19"
+          ],
+          "lost": []
+        },
+        "structural": {
+          "gained": [
+            "proofwriter:dev:RelNoneg-OWA-D5-584:Q19"
+          ],
+          "lost": [
+            "proverqa:easy:297:q"
+          ]
+        },
+        "reading": [
+          "proofwriter:dev:RelNoneg-OWA-D5-584:Q19"
+        ]
+      }
+    }
+  },
+  "replay": {
+    "rollouts": 4128,
+    "checked": 3969,
+    "passed": 3160,
+    "invalid": 159
+  }
+}

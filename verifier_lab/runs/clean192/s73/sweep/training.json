@@ -1,0 +1,1015 @@
+{
+  "grpo": [
+    {
+      "sft_flops": 706460903014400,
+      "grpo_flops": 4109335531094016,
+      "grpo_costs": {
+        "rollout": 1379608642453504,
+        "old_policy": 543483368046592,
+        "student_update": 2186243520593920,
+        "teacher": 0
+      },
+      "total_flops": 4815796434108416,
+      "share": 0.14669658750748096,
+      "deviation": 0.0032909237725866625,
+      "matched": true,
+      "rollout_costs": {
+        "mixed": 543483368046592,
+        "all_fail": 439756393283584,
+        "all_pass": 396368881123328
+      },
+      "zero_advantage_flops": 836125274406912,
+      "epoch": 1,
+      "prefix_sha256": "ce1ed99fd1e288978815187a5e8f412f880e4b5d8bcd1973e374932cd071ad8d",
+      "adapter_sha256": "71d1f8b683ce5fcf3d7e270da06a887dd43726e62a6222aa36d8d47578e4570c",
+      "batches": 8,
+      "updates": 16,
+      "reasons": {
+        "counterexample": 222,
+        "equivalent": 380,
+        "invalid": 126,
+        "length": 28
+      },
+      "groups": {
+        "proverqa": {
+          "visits": 63,
+          "unique": 63,
+          "samples": 252,
+          "passes": 48,
+          "all_pass": 4,
+          "all_fail": 42,
+          "mixed": 17,
+          "unique_mixed": 17
+        },
+        "proofwriter": {
+          "visits": 63,
+          "unique": 63,
+          "samples": 252,
+          "passes": 151,
+          "all_pass": 22,
+          "all_fail": 12,
+          "mixed": 29,
+          "unique_mixed": 29
+        },
+        "prontoqa": {
+          "visits": 63,
+          "unique": 63,
+          "samples": 252,
+          "passes": 181,
+          "all_pass": 28,
+          "all_fail": 4,
+          "mixed": 31,
+          "unique_mixed": 31
+        },
+        "all": {
+          "visits": 189,
+          "unique": 189,
+          "samples": 756,
+          "passes": 380,
+          "all_pass": 54,
+          "all_fail": 58,
+          "mixed": 77,
+          "unique_mixed": 77
+        }
+      },
+      "first_batch": {
+        "proverqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 6,
+          "all_pass": 0,
+          "all_fail": 5,
+          "mixed": 3,
+          "unique_mixed": 3
+        },
+        "proofwriter": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 26,
+          "all_pass": 3,
+          "all_fail": 0,
+          "mixed": 5,
+          "unique_mixed": 5
+        },
+        "prontoqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 25,
+          "all_pass": 3,
+          "all_fail": 0,
+          "mixed": 5,
+          "unique_mixed": 5
+        },
+        "all": {
+          "visits": 24,
+          "unique": 24,
+          "samples": 96,
+          "passes": 57,
+          "all_pass": 6,
+          "all_fail": 5,
+          "mixed": 13,
+          "unique_mixed": 13
+        }
+      },
+      "common_prompts": {
+        "proverqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 12,
+          "all_pass": 0,
+          "all_fail": 11,
+          "mixed": 6,
+          "unique_mixed": 6
+        },
+        "proofwriter": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 50,
+          "all_pass": 7,
+          "all_fail": 2,
+          "mixed": 8,
+          "unique_mixed": 8
+        },
+        "prontoqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 60,
+          "all_pass": 11,
+          "all_fail": 0,
+          "mixed": 6,
+          "unique_mixed": 6
+        },
+        "all": {
+          "visits": 51,
+          "unique": 51,
+          "samples": 204,
+          "passes": 122,
+          "all_pass": 18,
+          "all_fail": 13,
+          "mixed": 20,
+          "unique_mixed": 20
+        }
+      }
+    },
+    {
+      "sft_flops": 1412921806028800,
+      "grpo_flops": 3405839895625728,
+      "grpo_costs": {
+        "rollout": 1953849113313280,
+        "old_policy": 289082387464192,
+        "student_update": 1162908394848256,
+        "teacher": 0
+      },
+      "total_flops": 4818761701654528,
+      "share": 0.2932126329350695,
+      "deviation": 0.003908687844693226,
+      "matched": true,
+      "rollout_costs": {
+        "all_pass": 1310448068067328,
+        "mixed": 289082387464192,
+        "all_fail": 354318657781760
+      },
+      "zero_advantage_flops": 1664766725849088,
+      "epoch": 2,
+      "prefix_sha256": "d99fcd352d7247693529c5ea05be6362a43821d9fc366dfbca8e3bc356a21ad4",
+      "adapter_sha256": "0a55720ae25050612834e661b1943175b766cacc884f5245dc0ea68d03713754",
+      "batches": 12,
+      "updates": 24,
+      "reasons": {
+        "equivalent": 825,
+        "counterexample": 205,
+        "invalid": 18,
+        "length": 20
+      },
+      "groups": {
+        "proverqa": {
+          "visits": 89,
+          "unique": 64,
+          "samples": 356,
+          "passes": 139,
+          "all_pass": 19,
+          "all_fail": 42,
+          "mixed": 28,
+          "unique_mixed": 25
+        },
+        "proofwriter": {
+          "visits": 89,
+          "unique": 64,
+          "samples": 356,
+          "passes": 336,
+          "all_pass": 77,
+          "all_fail": 2,
+          "mixed": 10,
+          "unique_mixed": 8
+        },
+        "prontoqa": {
+          "visits": 89,
+          "unique": 64,
+          "samples": 356,
+          "passes": 350,
+          "all_pass": 83,
+          "all_fail": 0,
+          "mixed": 6,
+          "unique_mixed": 6
+        },
+        "all": {
+          "visits": 267,
+          "unique": 192,
+          "samples": 1068,
+          "passes": 825,
+          "all_pass": 179,
+          "all_fail": 44,
+          "mixed": 44,
+          "unique_mixed": 39
+        }
+      },
+      "first_batch": {
+        "proverqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 15,
+          "all_pass": 3,
+          "all_fail": 3,
+          "mixed": 2,
+          "unique_mixed": 2
+        },
+        "proofwriter": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 31,
+          "all_pass": 7,
+          "all_fail": 0,
+          "mixed": 1,
+          "unique_mixed": 1
+        },
+        "prontoqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 31,
+          "all_pass": 7,
+          "all_fail": 0,
+          "mixed": 1,
+          "unique_mixed": 1
+        },
+        "all": {
+          "visits": 24,
+          "unique": 24,
+          "samples": 96,
+          "passes": 77,
+          "all_pass": 17,
+          "all_fail": 3,
+          "mixed": 4,
+          "unique_mixed": 4
+        }
+      },
+      "common_prompts": {
+        "proverqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 30,
+          "all_pass": 6,
+          "all_fail": 7,
+          "mixed": 4,
+          "unique_mixed": 4
+        },
+        "proofwriter": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 67,
+          "all_pass": 16,
+          "all_fail": 0,
+          "mixed": 1,
+          "unique_mixed": 1
+        },
+        "prontoqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 67,
+          "all_pass": 16,
+          "all_fail": 0,
+          "mixed": 1,
+          "unique_mixed": 1
+        },
+        "all": {
+          "visits": 51,
+          "unique": 51,
+          "samples": 204,
+          "passes": 164,
+          "all_pass": 38,
+          "all_fail": 7,
+          "mixed": 6,
+          "unique_mixed": 6
+        }
+      }
+    },
+    {
+      "sft_flops": 2119382709043200,
+      "grpo_flops": 2678946912272384,
+      "grpo_costs": {
+        "rollout": 1700041599483904,
+        "old_policy": 194899950436352,
+        "student_update": 784005362352128,
+        "teacher": 0
+      },
+      "total_flops": 4798329621315584,
+      "share": 0.44169177115892205,
+      "deviation": -0.0003479955592533557,
+      "matched": true,
+      "rollout_costs": {
+        "all_pass": 1234454485925888,
+        "mixed": 194899950436352,
+        "all_fail": 270687163121664
+      },
+      "zero_advantage_flops": 1505141649047552,
+      "epoch": 3,
+      "prefix_sha256": "406294365c39d93faea2c17cc522aef836f2fa295984becc1ce83cfce3ee1c36",
+      "adapter_sha256": "65a5977696ffa334b5b3c3e05a2c017cacd8283f926d17b616482c703e76f86d",
+      "batches": 10,
+      "updates": 18,
+      "reasons": {
+        "equivalent": 757,
+        "counterexample": 148,
+        "invalid": 9,
+        "length": 10
+      },
+      "groups": {
+        "proverqa": {
+          "visits": 77,
+          "unique": 64,
+          "samples": 308,
+          "passes": 153,
+          "all_pass": 28,
+          "all_fail": 31,
+          "mixed": 18,
+          "unique_mixed": 17
+        },
+        "proofwriter": {
+          "visits": 77,
+          "unique": 64,
+          "samples": 308,
+          "passes": 304,
+          "all_pass": 73,
+          "all_fail": 0,
+          "mixed": 4,
+          "unique_mixed": 4
+        },
+        "prontoqa": {
+          "visits": 77,
+          "unique": 64,
+          "samples": 308,
+          "passes": 300,
+          "all_pass": 72,
+          "all_fail": 1,
+          "mixed": 4,
+          "unique_mixed": 4
+        },
+        "all": {
+          "visits": 231,
+          "unique": 192,
+          "samples": 924,
+          "passes": 757,
+          "all_pass": 173,
+          "all_fail": 32,
+          "mixed": 26,
+          "unique_mixed": 25
+        }
+      },
+      "first_batch": {
+        "proverqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 17,
+          "all_pass": 3,
+          "all_fail": 3,
+          "mixed": 2,
+          "unique_mixed": 2
+        },
+        "proofwriter": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 32,
+          "all_pass": 8,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "prontoqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 31,
+          "all_pass": 7,
+          "all_fail": 0,
+          "mixed": 1,
+          "unique_mixed": 1
+        },
+        "all": {
+          "visits": 24,
+          "unique": 24,
+          "samples": 96,
+          "passes": 80,
+          "all_pass": 18,
+          "all_fail": 3,
+          "mixed": 3,
+          "unique_mixed": 3
+        }
+      },
+      "common_prompts": {
+        "proverqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 34,
+          "all_pass": 6,
+          "all_fail": 6,
+          "mixed": 5,
+          "unique_mixed": 5
+        },
+        "proofwriter": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 68,
+          "all_pass": 17,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "prontoqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 67,
+          "all_pass": 16,
+          "all_fail": 0,
+          "mixed": 1,
+          "unique_mixed": 1
+        },
+        "all": {
+          "visits": 51,
+          "unique": 51,
+          "samples": 204,
+          "passes": 169,
+          "all_pass": 39,
+          "all_fail": 6,
+          "mixed": 6,
+          "unique_mixed": 6
+        }
+      }
+    },
+    {
+      "sft_flops": 2825843612057600,
+      "grpo_flops": 2022188422529024,
+      "grpo_costs": {
+        "rollout": 1357389091307520,
+        "old_policy": 132359195459584,
+        "student_update": 532440135761920,
+        "teacher": 0
+      },
+      "total_flops": 4848032034586624,
+      "share": 0.5828846822582001,
+      "deviation": 0.010006673872213323,
+      "matched": true,
+      "rollout_costs": {
+        "all_pass": 1044785472471040,
+        "mixed": 132359195459584,
+        "all_fail": 180244423376896
+      },
+      "zero_advantage_flops": 1225029895847936,
+      "epoch": 4,
+      "prefix_sha256": "57f676153784e1de0f3eab603d546849f75eed38f5405caaa63d127388139e15",
+      "adapter_sha256": "2a5390e4f0b656c5af61eda8c6616bbacf78ed6a4661dcd6197982613b249b42",
+      "batches": 8,
+      "updates": 12,
+      "reasons": {
+        "equivalent": 632,
+        "counterexample": 111,
+        "invalid": 1
+      },
+      "groups": {
+        "proverqa": {
+          "visits": 62,
+          "unique": 62,
+          "samples": 248,
+          "passes": 139,
+          "all_pass": 25,
+          "all_fail": 21,
+          "mixed": 16,
+          "unique_mixed": 16
+        },
+        "proofwriter": {
+          "visits": 62,
+          "unique": 62,
+          "samples": 248,
+          "passes": 246,
+          "all_pass": 60,
+          "all_fail": 0,
+          "mixed": 2,
+          "unique_mixed": 2
+        },
+        "prontoqa": {
+          "visits": 62,
+          "unique": 62,
+          "samples": 248,
+          "passes": 247,
+          "all_pass": 61,
+          "all_fail": 0,
+          "mixed": 1,
+          "unique_mixed": 1
+        },
+        "all": {
+          "visits": 186,
+          "unique": 186,
+          "samples": 744,
+          "passes": 632,
+          "all_pass": 146,
+          "all_fail": 21,
+          "mixed": 19,
+          "unique_mixed": 19
+        }
+      },
+      "first_batch": {
+        "proverqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 23,
+          "all_pass": 3,
+          "all_fail": 1,
+          "mixed": 4,
+          "unique_mixed": 4
+        },
+        "proofwriter": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 32,
+          "all_pass": 8,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "prontoqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 32,
+          "all_pass": 8,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "all": {
+          "visits": 24,
+          "unique": 24,
+          "samples": 96,
+          "passes": 87,
+          "all_pass": 19,
+          "all_fail": 1,
+          "mixed": 4,
+          "unique_mixed": 4
+        }
+      },
+      "common_prompts": {
+        "proverqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 42,
+          "all_pass": 7,
+          "all_fail": 4,
+          "mixed": 6,
+          "unique_mixed": 6
+        },
+        "proofwriter": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 68,
+          "all_pass": 17,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "prontoqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 68,
+          "all_pass": 17,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "all": {
+          "visits": 51,
+          "unique": 51,
+          "samples": 204,
+          "passes": 178,
+          "all_pass": 41,
+          "all_fail": 4,
+          "mixed": 6,
+          "unique_mixed": 6
+        }
+      }
+    },
+    {
+      "sft_flops": 3532304515072000,
+      "grpo_flops": 1273093130289152,
+      "grpo_costs": {
+        "rollout": 789935111536640,
+        "old_policy": 96197978882048,
+        "student_update": 386960039870464,
+        "teacher": 0
+      },
+      "total_flops": 4805397645361152,
+      "share": 0.7350701806086493,
+      "deviation": 0.0011245094502398967,
+      "matched": true,
+      "rollout_costs": {
+        "all_pass": 628367885860864,
+        "mixed": 96197978882048,
+        "all_fail": 65369246793728
+      },
+      "zero_advantage_flops": 693737132654592,
+      "epoch": 5,
+      "prefix_sha256": "1b45587c3463da3d3846b0b7a46cb2294840436cc94551d91e594730dacd4242",
+      "adapter_sha256": "b676d77160dbc0e9f5cc5ab1c06f2f9071edd7c4e1ec1cdc3253a9ebecaa36a0",
+      "batches": 5,
+      "updates": 10,
+      "reasons": {
+        "equivalent": 382,
+        "counterexample": 45,
+        "invalid": 5
+      },
+      "groups": {
+        "proverqa": {
+          "visits": 36,
+          "unique": 36,
+          "samples": 144,
+          "passes": 95,
+          "all_pass": 18,
+          "all_fail": 7,
+          "mixed": 11,
+          "unique_mixed": 11
+        },
+        "proofwriter": {
+          "visits": 36,
+          "unique": 36,
+          "samples": 144,
+          "passes": 144,
+          "all_pass": 36,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "prontoqa": {
+          "visits": 36,
+          "unique": 36,
+          "samples": 144,
+          "passes": 143,
+          "all_pass": 35,
+          "all_fail": 0,
+          "mixed": 1,
+          "unique_mixed": 1
+        },
+        "all": {
+          "visits": 108,
+          "unique": 108,
+          "samples": 432,
+          "passes": 382,
+          "all_pass": 89,
+          "all_fail": 7,
+          "mixed": 12,
+          "unique_mixed": 12
+        }
+      },
+      "first_batch": {
+        "proverqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 24,
+          "all_pass": 4,
+          "all_fail": 1,
+          "mixed": 3,
+          "unique_mixed": 3
+        },
+        "proofwriter": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 32,
+          "all_pass": 8,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "prontoqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 32,
+          "all_pass": 8,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "all": {
+          "visits": 24,
+          "unique": 24,
+          "samples": 96,
+          "passes": 88,
+          "all_pass": 20,
+          "all_fail": 1,
+          "mixed": 3,
+          "unique_mixed": 3
+        }
+      },
+      "common_prompts": {
+        "proverqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 45,
+          "all_pass": 8,
+          "all_fail": 2,
+          "mixed": 7,
+          "unique_mixed": 7
+        },
+        "proofwriter": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 68,
+          "all_pass": 17,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "prontoqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 68,
+          "all_pass": 17,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "all": {
+          "visits": 51,
+          "unique": 51,
+          "samples": 204,
+          "passes": 181,
+          "all_pass": 42,
+          "all_fail": 2,
+          "mixed": 7,
+          "unique_mixed": 7
+        }
+      }
+    },
+    {
+      "sft_flops": 4238765418086400,
+      "grpo_flops": 585111323541504,
+      "grpo_costs": {
+        "rollout": 358470966837248,
+        "old_policy": 45124054417408,
+        "student_update": 181516302286848,
+        "teacher": 0
+      },
+      "total_flops": 4823876741627904,
+      "share": 0.8787051670511697,
+      "deviation": 0.0049743211724799785,
+      "matched": true,
+      "rollout_costs": {
+        "all_pass": 294325044903936,
+        "mixed": 45124054417408,
+        "all_fail": 19021867515904
+      },
+      "zero_advantage_flops": 313346912419840,
+      "epoch": 6,
+      "prefix_sha256": "9c424a8a5f3e2aadc62f5ec8b4bb7db6f63ca6d250394fe12bb2099de0f67017",
+      "adapter_sha256": "7620fd930598050118fae86963b9f80feb13cf1c48cbb679325d0b27298f2e4e",
+      "batches": 3,
+      "updates": 6,
+      "reasons": {
+        "equivalent": 184,
+        "counterexample": 20
+      },
+      "groups": {
+        "proverqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 48,
+          "all_pass": 9,
+          "all_fail": 2,
+          "mixed": 6,
+          "unique_mixed": 6
+        },
+        "proofwriter": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 68,
+          "all_pass": 17,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "prontoqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 68,
+          "all_pass": 17,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "all": {
+          "visits": 51,
+          "unique": 51,
+          "samples": 204,
+          "passes": 184,
+          "all_pass": 43,
+          "all_fail": 2,
+          "mixed": 6,
+          "unique_mixed": 6
+        }
+      },
+      "first_batch": {
+        "proverqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 25,
+          "all_pass": 5,
+          "all_fail": 1,
+          "mixed": 2,
+          "unique_mixed": 2
+        },
+        "proofwriter": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 32,
+          "all_pass": 8,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "prontoqa": {
+          "visits": 8,
+          "unique": 8,
+          "samples": 32,
+          "passes": 32,
+          "all_pass": 8,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "all": {
+          "visits": 24,
+          "unique": 24,
+          "samples": 96,
+          "passes": 89,
+          "all_pass": 21,
+          "all_fail": 1,
+          "mixed": 2,
+          "unique_mixed": 2
+        }
+      },
+      "common_prompts": {
+        "proverqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 48,
+          "all_pass": 9,
+          "all_fail": 2,
+          "mixed": 6,
+          "unique_mixed": 6
+        },
+        "proofwriter": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 68,
+          "all_pass": 17,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "prontoqa": {
+          "visits": 17,
+          "unique": 17,
+          "samples": 68,
+          "passes": 68,
+          "all_pass": 17,
+          "all_fail": 0,
+          "mixed": 0,
+          "unique_mixed": 0
+        },
+        "all": {
+          "visits": 51,
+          "unique": 51,
+          "samples": 204,
+          "passes": 184,
+          "all_pass": 43,
+          "all_fail": 2,
+          "mixed": 6,
+          "unique_mixed": 6
+        }
+      }
+    }
+  ],
+  "continued_sft": {
+    "flops": 4802253871906816,
+    "target_flops": 4800000000000000,
+    "prefix_flops": 2119382709043200,
+    "stage_flops": 2682871162863616,
+    "stage_breakdown": {
+      "rollout": 0,
+      "old_policy": 0,
+      "student_update": 2682871162863616,
+      "teacher": 0
+    },
+    "estimator": "qwen3-linear-lora16-v1",
+    "matched": true,
+    "visits": 729,
+    "unique": 192,
+    "steps": 31,
+    "updates": 31,
+    "prefix_sha256": "406294365c39d93faea2c17cc522aef836f2fa295984becc1ce83cfce3ee1c36",
+    "adapter_sha256": "d61d6ca8d4aec6bab1004d9274e1438bc85f6896000bfc6db01c7d3ad594a116"
+  },
+  "common_prompts": [
+    "proverqa:easy:46:q",
+    "proofwriter:train:AttNeg-OWA-D5-542:Q13",
+    "prontoqa:train:5074:q",
+    "proverqa:medium:95:q",
+    "proofwriter:train:AttNoneg-OWA-D5-1365:Q15",
+    "prontoqa:train:997:q",
+    "proverqa:medium:332:q",
+    "proofwriter:train:AttNeg-OWA-D5-494:Q10",
+    "prontoqa:train:8302:q",
+    "proverqa:medium:232:q",
+    "proofwriter:train:AttNeg-OWA-D5-75:Q2",
+    "prontoqa:train:1256:q",
+    "proverqa:medium:388:q",
+    "proofwriter:train:RelNoneg-OWA-D5-509:Q12",
+    "prontoqa:train:4836:q",
+    "proverqa:hard:203:q",
+    "proofwriter:train:AttNoneg-OWA-D5-833:Q1",
+    "prontoqa:train:3382:q",
+    "proverqa:easy:80:q",
+    "proofwriter:train:AttNoneg-OWA-D5-394:Q1",
+    "prontoqa:train:5075:q",
+    "proverqa:easy:6:q",
+    "proofwriter:train:AttNoneg-OWA-D5-379:Q20",
+    "prontoqa:train:1929:q",
+    "proverqa:easy:77:q",
+    "proofwriter:train:AttNoneg-OWA-D5-1423:Q6",
+    "prontoqa:train:7687:q",
+    "proverqa:hard:165:q",
+    "proofwriter:train:AttNoneg-OWA-D5-1379:Q7",
+    "prontoqa:train:3811:q",
+    "proverqa:easy:412:q",
+    "proofwriter:train:AttNeg-OWA-D5-1051:Q13",
+    "prontoqa:train:1654:q",
+    "proverqa:medium:242:q",
+    "proofwriter:train:RelNoneg-OWA-D5-724:Q3",
+    "prontoqa:train:5900:q",
+    "proverqa:medium:29:q",
+    "proofwriter:train:AttNoneg-OWA-D5-1238:Q4",
+    "prontoqa:train:6855:q",
+    "proverqa:hard:269:q",
+    "proofwriter:train:AttNoneg-OWA-D5-625:Q16",
+    "prontoqa:train:3143:q",
+    "proverqa:hard:120:q",
+    "proofwriter:train:RelNoneg-OWA-D5-386:Q12",
+    "prontoqa:train:6133:q",
+    "proverqa:easy:338:q",
+    "proofwriter:train:AttNeg-OWA-D5-371:Q12",
+    "prontoqa:train:5358:q",
+    "proverqa:hard:35:q",
+    "proofwriter:train:AttNoneg-OWA-D5-70:Q11",
+    "prontoqa:train:6638:q"
+  ]
+}

@@ -1,0 +1,1271 @@
+﻿training,original,id,english,query,gold,prediction
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q1,Anne is young.,young(Anne),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q2,Anne is not young.,¬young(Anne),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q5,Charlie is round.,round(Charlie),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q6,Charlie is not round.,¬round(Charlie),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q7,Charlie is young.,young(Charlie),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q8,Charlie is not young.,¬young(Charlie),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q9,Charlie is cold.,cold(Charlie),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q10,Charlie is not cold.,¬cold(Charlie),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q11,Charlie is furry.,furry(Charlie),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q12,Charlie is not furry.,¬furry(Charlie),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q13,Anne is not big.,¬big(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q14,Anne is round.,round(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q15,Dave is not big.,¬big(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q16,Fiona is young.,young(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q17,Dave is not round.,¬round(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q18,Fiona is big.,big(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q19,Dave is not smart.,¬smart(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q20,Anne is kind.,kind(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q21,Dave is not kind.,¬kind(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q22,Anne is cold.,cold(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q23,Fiona is not cold.,¬cold(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q24,Dave is cold.,cold(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q1,Harry is white.,white(Harry),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q2,Charlie is not nice.,¬nice(Charlie),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q3,Charlie is furry.,furry(Charlie),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q4,Charlie is not furry.,¬furry(Charlie),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q5,Bob is furry.,furry(Bob),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q6,Charlie is not smart.,¬smart(Charlie),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q7,Bob is smart.,smart(Bob),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q8,Charlie is not quiet.,¬quiet(Charlie),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q9,Bob is quiet.,quiet(Bob),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q10,Harry is not smart.,¬smart(Harry),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q11,Harry is quiet.,quiet(Harry),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q12,Harry is not quiet.,¬quiet(Harry),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q13,Fiona is not quiet.,¬quiet(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q14,Fiona is nice.,nice(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q15,Fiona is not white.,¬white(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q16,Fiona is smart.,smart(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q17,Charlie is not white.,¬white(Charlie),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q18,Charlie is round.,round(Charlie),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q19,Harry is not round.,¬round(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q1,Bob is furry.,furry(Bob),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q2,Bob is not big.,¬big(Bob),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q3,Bob is blue.,blue(Bob),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q5,Harry is not young.,¬young(Harry),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q6,Bob is young.,young(Bob),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q7,Charlie is kind.,kind(Charlie),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q8,Charlie is not kind.,¬kind(Charlie),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q9,Charlie is rough.,rough(Charlie),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q10,Erin is not rough.,¬rough(Erin),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q11,Erin is not young.,¬young(Erin),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q12,Charlie is young.,young(Charlie),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q13,Erin is not red.,¬red(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q14,Bob is red.,red(Bob),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q15,Charlie is not red.,¬red(Charlie),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q16,Harry is red.,red(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q1,Bob is young.,young(Bob),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q2,Bob is not young.,¬young(Bob),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q3,Anne is green.,green(Anne),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q4,Harry is not furry.,¬furry(Harry),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q5,Harry is nice.,nice(Harry),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q6,Anne is not big.,¬big(Anne),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q7,Harry is green.,green(Harry),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q8,Harry is not green.,¬green(Harry),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q9,Harry is big.,big(Harry),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q10,Harry is not big.,¬big(Harry),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q11,Harry is round.,round(Harry),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q12,Harry is not round.,¬round(Harry),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q13,Bob is not round.,¬round(Bob),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q14,Bob is green.,green(Bob),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q15,Erin is not furry.,¬furry(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q16,Bob is nice.,nice(Bob),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q17,Erin is not green.,¬green(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q19,Erin is not young.,¬young(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q20,Anne is young.,young(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q1,Bob is white.,white(Bob),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q2,Bob is not blue.,¬blue(Bob),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q3,Harry is blue.,blue(Harry),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q4,Dave is not big.,¬big(Dave),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q5,Harry is cold.,cold(Harry),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q6,Gary is not big.,¬big(Gary),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q7,Dave is white.,white(Dave),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q8,Dave is not white.,¬white(Dave),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q9,Dave is blue.,blue(Dave),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q10,Dave is not blue.,¬blue(Dave),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q11,Gary is blue.,blue(Gary),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q12,Gary is not blue.,¬blue(Gary),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q13,Harry is not big.,¬big(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q15,Harry is not nice.,¬nice(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q16,Harry is rough.,rough(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q17,Bob is not rough.,¬rough(Bob),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q18,Harry is kind.,kind(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q1,Anne is smart.,smart(Anne),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q2,Charlie is not young.,¬young(Charlie),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q3,Anne is big.,big(Anne),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q4,Anne is not big.,¬big(Anne),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q5,Gary is kind.,kind(Gary),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q6,Anne is not young.,¬young(Anne),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q7,Charlie is kind.,kind(Charlie),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q9,Gary is big.,big(Gary),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q10,Erin is not smart.,¬smart(Erin),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q11,Erin is big.,big(Erin),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q12,Erin is not big.,¬big(Erin),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q1,Gary is not young.,¬young(Gary),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q2,Erin is not smart.,¬smart(Erin),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q3,Harry is not quiet.,¬quiet(Harry),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q4,Harry is quiet.,quiet(Harry),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q5,Erin is young.,young(Erin),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q6,Bob is not furry.,¬furry(Bob),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q7,Bob is young.,young(Bob),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q8,Bob is not young.,¬young(Bob),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q9,Bob is nice.,nice(Bob),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q10,Bob is not nice.,¬nice(Bob),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q11,Bob is not quiet.,¬quiet(Bob),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q12,Bob is quiet.,quiet(Bob),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q13,Gary is not furry.,¬furry(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q15,Gary is not smart.,¬smart(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q16,Gary is blue.,blue(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q17,Gary is not round.,¬round(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q18,Gary is quiet.,quiet(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q1,Charlie is furry.,furry(Charlie),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q2,Charlie is not rough.,¬rough(Charlie),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q3,Fiona is rough.,rough(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q4,Fiona is not rough.,¬rough(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q5,Fiona is cold.,cold(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q6,Fiona is not cold.,¬cold(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q7,Fiona is furry.,furry(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q8,Dave is not red.,¬red(Dave),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q9,Fiona is smart.,smart(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q10,Fiona is not smart.,¬smart(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q11,Fiona is red.,red(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q12,Fiona is not red.,¬red(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q13,Harry is not smart.,¬smart(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q15,Harry is not furry.,¬furry(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q16,Dave is kind.,kind(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q17,Harry is not rough.,¬rough(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q18,Dave is young.,young(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q19,Charlie is not young.,¬young(Charlie),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q20,Harry is kind.,kind(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q21,Charlie is not kind.,¬kind(Charlie),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q22,Harry is young.,young(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q1,Dave is not nice.,¬nice(Dave),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q2,Dave is not furry.,¬furry(Dave),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q3,Dave is green.,green(Dave),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q4,Erin is not nice.,¬nice(Erin),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q5,Dave is big.,big(Dave),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q6,Harry is not big.,¬big(Harry),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q7,Anne is round.,round(Anne),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q8,Anne is not round.,¬round(Anne),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q9,Anne is quiet.,quiet(Anne),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q10,Anne is not quiet.,¬quiet(Anne),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q13,Erin is not big.,¬big(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q14,Harry is round.,round(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q15,Dave is not quiet.,¬quiet(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q16,Erin is green.,green(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q17,Dave is not round.,¬round(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q18,Erin is quiet.,quiet(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q19,Erin is not furry.,¬furry(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q20,Dave is smart.,smart(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q2,Harry is not red.,¬red(Harry),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q3,Harry is smart.,smart(Harry),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q4,Fiona is not quiet.,¬quiet(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q5,Fiona is smart.,smart(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q6,Erin is not red.,¬red(Erin),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q7,Fiona is red.,red(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q8,Fiona is not red.,¬red(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q9,Fiona is rough.,rough(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q10,Fiona is not rough.,¬rough(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q11,Fiona is green.,green(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q12,Fiona is not green.,¬green(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q13,Dave is not quiet.,¬quiet(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q14,Dave is smart.,smart(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q15,Dave is not green.,¬green(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q16,Erin is green.,green(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q17,Dave is not white.,¬white(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q18,Harry is rough.,rough(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q19,Erin is not white.,¬white(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q20,Fiona is big.,big(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q21,Dave is not rough.,¬rough(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q22,Harry is white.,white(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q23,Erin is not rough.,¬rough(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q24,Erin is big.,big(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q1,Erin is blue.,blue(Erin),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q2,Anne is not furry.,¬furry(Anne),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q3,Dave is not young.,¬young(Dave),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q4,Erin is not big.,¬big(Erin),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q5,Dave is nice.,nice(Dave),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q6,Anne is not blue.,¬blue(Anne),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q9,Anne is white.,white(Anne),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q10,Anne is not white.,¬white(Anne),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q11,Anne is cold.,cold(Anne),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q12,Anne is not cold.,¬cold(Anne),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q13,Harry is not cold.,¬cold(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q14,Erin is cold.,cold(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q15,Harry is not white.,¬white(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q16,Dave is white.,white(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q17,Harry is not blue.,¬blue(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q18,Harry is big.,big(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q19,Dave is not furry.,¬furry(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q20,Anne is young.,young(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q21,Harry is not furry.,¬furry(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q22,Harry is young.,young(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q1,Fiona is nice.,nice(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q2,Bob is not blue.,¬blue(Bob),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q3,Bob is not nice.,¬nice(Bob),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q4,Bob is nice.,nice(Bob),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q5,Fiona is kind.,kind(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q6,Fiona is not kind.,¬kind(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q7,Fiona is rough.,rough(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q8,Fiona is not rough.,¬rough(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q11,Fiona is quiet.,quiet(Fiona),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q12,Fiona is not quiet.,¬quiet(Fiona),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q13,Bob is not kind.,¬kind(Bob),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q14,Bob is rough.,rough(Bob),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q15,Anne is not kind.,¬kind(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q16,Bob is green.,green(Bob),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q17,Dave is not quiet.,¬quiet(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q18,Anne is quiet.,quiet(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q19,Dave is not white.,¬white(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q20,Dave is nice.,nice(Dave),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q21,Anne is not nice.,¬nice(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q22,Bob is white.,white(Bob),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q1,Fiona is cold.,cold(Fiona),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q2,Harry is not kind.,¬kind(Harry),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q3,Bob is green.,green(Bob),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q4,Bob is not green.,¬green(Bob),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q5,Bob is blue.,blue(Bob),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q6,Bob is not blue.,¬blue(Bob),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q7,Bob is nice.,nice(Bob),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q8,Bob is not nice.,¬nice(Bob),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q9,Bob is cold.,cold(Bob),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q10,Bob is not cold.,¬cold(Bob),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q11,Bob is kind.,kind(Bob),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q12,Bob is not kind.,¬kind(Bob),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q13,Anne is not green.,¬green(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q15,Fiona is not green.,¬green(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q16,Fiona is nice.,nice(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q17,Anne is not smart.,¬smart(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q18,Fiona is red.,red(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q19,Fiona is not smart.,¬smart(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q20,Harry is smart.,smart(Harry),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q1,Bob is round.,round(Bob),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q3,Bob is white.,white(Bob),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q4,Erin is not round.,¬round(Erin),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q5,Erin is young.,young(Erin),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q6,Erin is not cold.,¬cold(Erin),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q7,Erin is big.,big(Erin),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q8,Dave is not cold.,¬cold(Dave),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q9,Dave is big.,big(Dave),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q10,Dave is not big.,¬big(Dave),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q11,Bob is big.,big(Bob),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q12,Bob is not big.,¬big(Bob),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q13,Charlie is not big.,¬big(Charlie),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q14,Charlie is white.,white(Charlie),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q1,Fiona is smart.,smart(Fiona),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q2,Charlie is not kind.,¬kind(Charlie),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q3,Anne is green.,green(Anne),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q4,Charlie is not smart.,¬smart(Charlie),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q5,Anne is kind.,kind(Anne),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q6,Anne is not kind.,¬kind(Anne),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q7,Anne is red.,red(Anne),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q8,Anne is not red.,¬red(Anne),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q11,Anne is smart.,smart(Anne),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q12,Anne is not smart.,¬smart(Anne),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q13,Fiona is not rough.,¬rough(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q14,Gary is kind.,kind(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q15,Fiona is not kind.,¬kind(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q16,Fiona is red.,red(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q17,Gary is not rough.,¬rough(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q18,Charlie is blue.,blue(Charlie),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q19,Fiona is not green.,¬green(Fiona),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q20,Gary is green.,green(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q1,Anne is young.,young(Anne),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q2,Charlie is not blue.,¬blue(Charlie),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q3,Erin is nice.,nice(Erin),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q4,Charlie is not nice.,¬nice(Charlie),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q5,Charlie is kind.,kind(Charlie),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q6,Charlie is not young.,¬young(Charlie),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q7,Dave is blue.,blue(Dave),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q8,Dave is not blue.,¬blue(Dave),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q9,Dave is green.,green(Dave),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q10,Dave is not green.,¬green(Dave),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q11,Dave is young.,young(Dave),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q12,Dave is not young.,¬young(Dave),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q13,Erin is not quiet.,¬quiet(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q14,Anne is nice.,nice(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q15,Anne is not kind.,¬kind(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q16,Erin is young.,young(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q18,Erin is green.,green(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q19,Anne is not blue.,¬blue(Anne),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q20,Erin is blue.,blue(Erin),Unknown,Unknown
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q1,Harry is smart.,smart(Harry),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q2,Harry is not quiet.,¬quiet(Harry),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q3,Anne is rough.,rough(Anne),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q4,Anne is not rough.,¬rough(Anne),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q5,Fiona is round.,round(Fiona),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q6,Fiona is not round.,¬round(Fiona),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q8,Fiona is not rough.,¬rough(Fiona),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q9,Fiona is cold.,cold(Fiona),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q10,Fiona is not cold.,¬cold(Fiona),False,False
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q11,Fiona is smart.,smart(Fiona),True,True
+768,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q12,Fiona is not smart.,¬smart(Fiona),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q1,The mouse visits the lion.,"visits(Mouse, Lion)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q2,The squirrel is not red.,¬red(Squirrel),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q3,The mouse likes the mouse.,"likes(Mouse, Mouse)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q4,The mouse does not like the mouse.,"¬likes(Mouse, Mouse)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q5,The mouse likes the squirrel.,"likes(Mouse, Squirrel)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q6,The mouse does not like the squirrel.,"¬likes(Mouse, Squirrel)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q7,The squirrel is cold.,cold(Squirrel),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q8,The squirrel is not cold.,¬cold(Squirrel),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q9,The squirrel likes the mouse.,"likes(Squirrel, Mouse)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q10,The squirrel does not like the mouse.,"¬likes(Squirrel, Mouse)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q11,The squirrel likes the squirrel.,"likes(Squirrel, Squirrel)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q12,The squirrel does not like the squirrel.,"¬likes(Squirrel, Squirrel)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q13,The cat does not like the mouse.,"¬likes(Cat, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q14,The lion likes the squirrel.,"likes(Lion, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q15,The lion does not visit the squirrel.,"¬visits(Lion, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q16,The cat visits the squirrel.,"visits(Cat, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q17,The mouse is not red.,¬red(Mouse),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q18,The lion likes the mouse.,"likes(Lion, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q19,The squirrel does not eat the cat.,"¬eats(Squirrel, Cat)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q21,The cat does not visit the mouse.,"¬visits(Cat, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q22,The lion eats the lion.,"eats(Lion, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q23,The squirrel does not like the lion.,"¬likes(Squirrel, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q24,The mouse eats the mouse.,"eats(Mouse, Mouse)",Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q1,Harry is cold.,cold(Harry),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q2,Bob is not kind.,¬kind(Bob),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q5,Harry is kind.,kind(Harry),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q6,Harry is not kind.,¬kind(Harry),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q7,Harry is blue.,blue(Harry),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q8,Harry is not blue.,¬blue(Harry),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q9,Harry is white.,white(Harry),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q10,Harry is not white.,¬white(Harry),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q11,Harry is not nice.,¬nice(Harry),True,True
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q12,Harry is nice.,nice(Harry),False,False
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q13,Charlie is not white.,¬white(Charlie),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q14,Gary is white.,white(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q15,Gary is not furry.,¬furry(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q16,Gary is blue.,blue(Gary),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q17,Bob is not blue.,¬blue(Bob),Unknown,Unknown
+768,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q18,Charlie is blue.,blue(Charlie),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q1,The mouse sees the rabbit.,"sees(Mouse, Rabbit)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q2,The mouse is not kind.,¬kind(Mouse),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q3,The bear is rough.,rough(Bear),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q4,The bear is not rough.,¬rough(Bear),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q5,The bear needs the rabbit.,"needs(Bear, Rabbit)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q6,The bear does not need the rabbit.,"¬needs(Bear, Rabbit)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q9,The rabbit is rough.,rough(Rabbit),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q10,The rabbit is not rough.,¬rough(Rabbit),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q11,The rabbit needs the rabbit.,"needs(Rabbit, Rabbit)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q12,The rabbit does not need the rabbit.,"¬needs(Rabbit, Rabbit)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q13,The squirrel does not need the mouse.,"¬needs(Squirrel, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q14,The rabbit is kind.,kind(Rabbit),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q15,The squirrel is not rough.,¬rough(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q16,The squirrel needs the rabbit.,"needs(Squirrel, Rabbit)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q17,The bear is not kind.,¬kind(Bear),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q18,The mouse is rough.,rough(Mouse),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q19,The bear does not eat the mouse.,"¬eats(Bear, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q20,The rabbit eats the rabbit.,"eats(Rabbit, Rabbit)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q21,The squirrel is not blue.,¬blue(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q22,The rabbit sees the rabbit.,"sees(Rabbit, Rabbit)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q23,The squirrel does not eat the squirrel.,"¬eats(Squirrel, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q24,The bear is green.,green(Bear),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q1,The squirrel is cold.,cold(Squirrel),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q2,The bald eagle does not chase the squirrel.,"¬chases(BaldEagle, Squirrel)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q3,The bald eagle is kind.,kind(BaldEagle),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q4,The bald eagle is not kind.,¬kind(BaldEagle),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q5,The cow eats the cow.,"eats(Cow, Cow)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q6,The cow does not eat the cow.,"¬eats(Cow, Cow)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q7,The cow is green.,green(Cow),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q8,The cow is not green.,¬green(Cow),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q9,The cow chases the cow.,"chases(Cow, Cow)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q10,The cow does not chase the cow.,"¬chases(Cow, Cow)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q11,The cow needs the mouse.,"needs(Cow, Mouse)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q12,The cow does not need the mouse.,"¬needs(Cow, Mouse)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q13,The bald eagle does not need the bald eagle.,"¬needs(BaldEagle, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q14,The mouse needs the bald eagle.,"needs(Mouse, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q15,The squirrel does not eat the cow.,"¬eats(Squirrel, Cow)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q16,The bald eagle chases the cow.,"chases(BaldEagle, Cow)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q18,The squirrel chases the cow.,"chases(Squirrel, Cow)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q19,The squirrel is not kind.,¬kind(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q20,The cow chases the squirrel.,"chases(Cow, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q21,The cow does not chase the mouse.,"¬chases(Cow, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q22,The squirrel is green.,green(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q23,The cow does not eat the bald eagle.,"¬eats(Cow, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q24,The squirrel chases the bald eagle.,"chases(Squirrel, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q1,The dog eats the bald eagle.,"eats(Dog, BaldEagle)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q2,The bald eagle is not young.,¬young(BaldEagle),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q3,The bald eagle is red.,red(BaldEagle),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q4,The bald eagle is not red.,¬red(BaldEagle),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q5,The bald eagle eats the bald eagle.,"eats(BaldEagle, BaldEagle)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q6,The bald eagle does not eat the bald eagle.,"¬eats(BaldEagle, BaldEagle)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q7,The tiger is young.,young(Tiger),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q8,The tiger is not young.,¬young(Tiger),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q9,The tiger is red.,red(Tiger),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q10,The tiger is not red.,¬red(Tiger),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q11,The tiger eats the bald eagle.,"eats(Tiger, BaldEagle)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q12,The tiger does not eat the bald eagle.,"¬eats(Tiger, BaldEagle)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q13,The cow does not eat the tiger.,"¬eats(Cow, Tiger)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q14,The cow eats the bald eagle.,"eats(Cow, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q15,The dog is not young.,¬young(Dog),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q16,The dog needs the bald eagle.,"needs(Dog, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q18,The cow is red.,red(Cow),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q19,The dog does not see the tiger.,"¬sees(Dog, Tiger)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q20,The cow is green.,green(Cow),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q21,The tiger does not see the dog.,"¬sees(Tiger, Dog)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q22,The dog sees the dog.,"sees(Dog, Dog)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q23,The cow does not eat the dog.,"¬eats(Cow, Dog)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q24,The bald eagle is green.,green(BaldEagle),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q1,The lion is red.,red(Lion),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q2,The lion does not eat the squirrel.,"¬eats(Lion, Squirrel)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q3,The cow chases the bear.,"chases(Cow, Bear)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q4,The squirrel is not rough.,¬rough(Squirrel),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q5,The lion chases the squirrel.,"chases(Lion, Squirrel)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q6,The lion does not chase the squirrel.,"¬chases(Lion, Squirrel)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q7,The squirrel visits the bear.,"visits(Squirrel, Bear)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q8,The squirrel does not visit the bear.,"¬visits(Squirrel, Bear)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q9,The bear is red.,red(Bear),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q10,The bear is not red.,¬red(Bear),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q11,The bear is rough.,rough(Bear),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q12,The bear is not rough.,¬rough(Bear),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q13,The cow does not chase the squirrel.,"¬chases(Cow, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q14,The squirrel visits the lion.,"visits(Squirrel, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q15,The bear does not visit the lion.,"¬visits(Bear, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q17,The lion does not visit the lion.,"¬visits(Lion, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q18,The cow is rough.,rough(Cow),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q19,The cow is not cold.,¬cold(Cow),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q20,The cow is red.,red(Cow),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q21,The squirrel does not eat the cow.,"¬eats(Squirrel, Cow)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q22,The cow chases the lion.,"chases(Cow, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q23,The bear does not chase the cow.,"¬chases(Bear, Cow)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q24,The lion eats the cow.,"eats(Lion, Cow)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q1,The lion is not big.,¬big(Lion),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q2,The lion is big.,big(Lion),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q5,The tiger visits the dog.,"visits(Tiger, Dog)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q6,The dog does not visit the dog.,"¬visits(Dog, Dog)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q7,The dog chases the dog.,"chases(Dog, Dog)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q8,The tiger does not chase the dog.,"¬chases(Tiger, Dog)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q9,The tiger is not red.,¬red(Tiger),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q10,The dog is red.,red(Dog),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q11,The lion is not nice.,¬nice(Lion),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q12,The lion is nice.,nice(Lion),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q13,The dog does not chase the mouse.,"¬chases(Dog, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q14,The mouse visits the dog.,"visits(Mouse, Dog)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q15,The mouse does not chase the dog.,"¬chases(Mouse, Dog)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q16,The lion visits the dog.,"visits(Lion, Dog)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q17,The mouse is not red.,¬red(Mouse),Unknown,False
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q18,The tiger visits the mouse.,"visits(Tiger, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q19,The dog does not eat the tiger.,"¬eats(Dog, Tiger)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q20,The tiger chases the mouse.,"chases(Tiger, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q21,The lion does not eat the mouse.,"¬eats(Lion, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q22,The mouse visits the lion.,"visits(Mouse, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q23,The tiger is not cold.,¬cold(Tiger),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q24,The mouse visits the tiger.,"visits(Mouse, Tiger)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q1,The dog is blue.,blue(Dog),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q2,The mouse is round.,round(Mouse),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q3,The mouse sees the squirrel.,"sees(Mouse, Squirrel)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q4,The squirrel does not see the squirrel.,"¬sees(Squirrel, Squirrel)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q5,The mouse needs the rabbit.,"needs(Mouse, Rabbit)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q6,The mouse does not need the rabbit.,"¬needs(Mouse, Rabbit)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q7,The mouse is green.,green(Mouse),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q8,The mouse is not green.,¬green(Mouse),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q9,The mouse is blue.,blue(Mouse),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q10,The mouse is not blue.,¬blue(Mouse),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q11,The mouse needs the dog.,"needs(Mouse, Dog)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q12,The mouse does not need the dog.,"¬needs(Mouse, Dog)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q13,The rabbit does not visit the rabbit.,"¬visits(Rabbit, Rabbit)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q14,The squirrel visits the rabbit.,"visits(Squirrel, Rabbit)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q15,The mouse does not need the mouse.,"¬needs(Mouse, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q16,The rabbit is blue.,blue(Rabbit),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q17,The dog does not visit the rabbit.,"¬visits(Dog, Rabbit)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q18,The rabbit needs the rabbit.,"needs(Rabbit, Rabbit)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q19,The squirrel does not see the mouse.,"¬sees(Squirrel, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q20,The squirrel visits the squirrel.,"visits(Squirrel, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q22,The mouse visits the mouse.,"visits(Mouse, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q23,The mouse does not visit the squirrel.,"¬visits(Mouse, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q24,The dog visits the mouse.,"visits(Dog, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q1,The cow chases the squirrel.,"chases(Cow, Squirrel)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q2,The lion does not eat the rabbit.,"¬eats(Lion, Rabbit)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q3,The rabbit eats the lion.,"eats(Rabbit, Lion)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q4,The cow does not eat the lion.,"¬eats(Cow, Lion)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q5,The rabbit likes the rabbit.,"likes(Rabbit, Rabbit)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q6,The rabbit does not like the rabbit.,"¬likes(Rabbit, Rabbit)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q7,The lion chases the squirrel.,"chases(Lion, Squirrel)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q8,The lion does not chase the squirrel.,"¬chases(Lion, Squirrel)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q9,The lion eats the lion.,"eats(Lion, Lion)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q10,The lion does not eat the lion.,"¬eats(Lion, Lion)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q13,The lion is not kind.,¬kind(Lion),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q14,The rabbit is kind.,kind(Rabbit),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q15,The cow is not kind.,¬kind(Cow),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q16,The squirrel is kind.,kind(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q17,The rabbit does not chase the lion.,"¬chases(Rabbit, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q18,The rabbit likes the cow.,"likes(Rabbit, Cow)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q19,The rabbit does not eat the squirrel.,"¬eats(Rabbit, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q20,The squirrel is blue.,blue(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q21,The squirrel does not like the lion.,"¬likes(Squirrel, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q22,The squirrel chases the squirrel.,"chases(Squirrel, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q23,The cow is not green.,¬green(Cow),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q24,The squirrel chases the lion.,"chases(Squirrel, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q1,The cat chases the dog.,"chases(Cat, Dog)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q2,The dog does not need the cat.,"¬needs(Dog, Cat)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q3,The cat needs the bald eagle.,"needs(Cat, BaldEagle)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q4,The cat does not chase the bear.,"¬chases(Cat, Bear)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q5,The cat visits the dog.,"visits(Cat, Dog)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q6,The cat does not visit the dog.,"¬visits(Cat, Dog)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q7,The dog is nice.,nice(Dog),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q8,The dog is not nice.,¬nice(Dog),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q9,The cat is nice.,nice(Cat),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q10,The cat is not nice.,¬nice(Cat),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q11,The cat chases the cat.,"chases(Cat, Cat)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q12,The cat does not chase the cat.,"¬chases(Cat, Cat)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q13,The bald eagle is not nice.,¬nice(BaldEagle),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q14,The dog chases the dog.,"chases(Dog, Dog)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q15,The dog is not kind.,¬kind(Dog),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q16,The bear chases the cat.,"chases(Bear, Cat)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q17,The bear is not kind.,¬kind(Bear),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q18,The bald eagle chases the dog.,"chases(BaldEagle, Dog)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q20,The dog is round.,round(Dog),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q21,The cat does not chase the bald eagle.,"¬chases(Cat, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q22,The bear visits the bear.,"visits(Bear, Bear)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q23,The dog is not red.,¬red(Dog),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q24,The cat visits the bald eagle.,"visits(Cat, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q1,The lion chases the squirrel.,"chases(Lion, Squirrel)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q2,The squirrel is not round.,¬round(Squirrel),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q3,The bald eagle is young.,young(BaldEagle),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q4,The bald eagle is not young.,¬young(BaldEagle),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q5,The lion sees the rabbit.,"sees(Lion, Rabbit)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q6,The squirrel does not see the rabbit.,"¬sees(Squirrel, Rabbit)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q7,The rabbit sees the rabbit.,"sees(Rabbit, Rabbit)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q8,The rabbit does not see the rabbit.,"¬sees(Rabbit, Rabbit)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q9,The rabbit likes the squirrel.,"likes(Rabbit, Squirrel)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q10,The rabbit does not like the squirrel.,"¬likes(Rabbit, Squirrel)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q11,The squirrel chases the rabbit.,"chases(Squirrel, Rabbit)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q12,The squirrel does not chase the rabbit.,"¬chases(Squirrel, Rabbit)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q13,The lion does not like the squirrel.,"¬likes(Lion, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q14,The rabbit sees the lion.,"sees(Rabbit, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q15,The squirrel is not nice.,¬nice(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q16,The squirrel likes the rabbit.,"likes(Squirrel, Rabbit)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q17,The lion does not like the bald eagle.,"¬likes(Lion, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q19,The rabbit does not chase the lion.,"¬chases(Rabbit, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q20,The bald eagle chases the squirrel.,"chases(BaldEagle, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q21,The squirrel does not see the lion.,"¬sees(Squirrel, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q22,The rabbit sees the bald eagle.,"sees(Rabbit, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q23,The rabbit does not chase the squirrel.,"¬chases(Rabbit, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q24,The lion is red.,red(Lion),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q3,The bear visits the cat.,"visits(Bear, Cat)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q4,The bear does not visit the cat.,"¬visits(Bear, Cat)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q5,The bear needs the bald eagle.,"needs(Bear, BaldEagle)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q6,The bear does not need the bald eagle.,"¬needs(Bear, BaldEagle)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q7,The bald eagle is blue.,blue(BaldEagle),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q8,The bald eagle is not blue.,¬blue(BaldEagle),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q9,The bald eagle visits the cat.,"visits(BaldEagle, Cat)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q10,The bald eagle does not visit the cat.,"¬visits(BaldEagle, Cat)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q11,The cat is nice.,nice(Cat),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q12,The bald eagle does not need the bald eagle.,"¬needs(BaldEagle, BaldEagle)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q13,The squirrel does not visit the cat.,"¬visits(Squirrel, Cat)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q14,The cat needs the bald eagle.,"needs(Cat, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q15,The cat does not visit the cat.,"¬visits(Cat, Cat)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q16,The squirrel needs the bald eagle.,"needs(Squirrel, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q17,The squirrel does not chase the cat.,"¬chases(Squirrel, Cat)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q18,The squirrel is blue.,blue(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q19,The bear is not cold.,¬cold(Bear),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q20,The bald eagle is green.,green(BaldEagle),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q21,The squirrel does not visit the squirrel.,"¬visits(Squirrel, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q22,The bald eagle is cold.,cold(BaldEagle),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q23,The squirrel is not big.,¬big(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q24,The cat is cold.,cold(Cat),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q1,The squirrel is cold.,cold(Squirrel),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q2,The squirrel visits the lion.,"visits(Squirrel, Lion)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q3,The lion is young.,young(Lion),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q4,The lion is not young.,¬young(Lion),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q5,The lion visits the bald eagle.,"visits(Lion, BaldEagle)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q6,The lion does not visit the bald eagle.,"¬visits(Lion, BaldEagle)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q7,The bald eagle visits the squirrel.,"visits(BaldEagle, Squirrel)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q8,The bald eagle does not visit the squirrel.,"¬visits(BaldEagle, Squirrel)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q9,The bald eagle is young.,young(BaldEagle),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q10,The bald eagle is not young.,¬young(BaldEagle),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q11,The bald eagle visits the bald eagle.,"visits(BaldEagle, BaldEagle)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q12,The bald eagle does not visit the bald eagle.,"¬visits(BaldEagle, BaldEagle)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q13,The squirrel does not chase the bald eagle.,"¬chases(Squirrel, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q14,The squirrel visits the bald eagle.,"visits(Squirrel, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q15,The lion is not green.,¬green(Lion),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q16,The mouse needs the lion.,"needs(Mouse, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q17,The mouse is not green.,¬green(Mouse),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q18,The squirrel is young.,young(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q19,The squirrel is not blue.,¬blue(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q20,The squirrel visits the squirrel.,"visits(Squirrel, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q22,The mouse chases the squirrel.,"chases(Mouse, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q23,The mouse does not need the bald eagle.,"¬needs(Mouse, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q24,The lion visits the lion.,"visits(Lion, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q1,The mouse likes the squirrel.,"likes(Mouse, Squirrel)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q2,The bald eagle eats the lion.,"eats(BaldEagle, Lion)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q3,The squirrel is nice.,nice(Squirrel),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q4,The squirrel is not nice.,¬nice(Squirrel),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q5,The squirrel likes the mouse.,"likes(Squirrel, Mouse)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q6,The squirrel does not like the mouse.,"¬likes(Squirrel, Mouse)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q7,The squirrel needs the bald eagle.,"needs(Squirrel, BaldEagle)",True,True
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q8,The squirrel does not need the bald eagle.,"¬needs(Squirrel, BaldEagle)",False,False
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q9,The squirrel is round.,round(Squirrel),True,True
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q10,The squirrel is not round.,¬round(Squirrel),False,False
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q13,The mouse is not round.,¬round(Mouse),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q14,The lion eats the mouse.,"eats(Lion, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q15,The mouse does not like the mouse.,"¬likes(Mouse, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q16,The bald eagle is round.,round(BaldEagle),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q17,The mouse does not eat the mouse.,"¬eats(Mouse, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q18,The bald eagle likes the mouse.,"likes(BaldEagle, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q19,The mouse does not need the bald eagle.,"¬needs(Mouse, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q20,The lion needs the mouse.,"needs(Lion, Mouse)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q21,The lion does not need the lion.,"¬needs(Lion, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q22,The squirrel is blue.,blue(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q23,The bald eagle does not eat the bald eagle.,"¬eats(BaldEagle, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q24,The bald eagle likes the lion.,"likes(BaldEagle, Lion)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q1,The bald eagle likes the tiger.,"likes(BaldEagle, Tiger)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q2,The squirrel is not young.,¬young(Squirrel),False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q3,The bear is young.,young(Bear),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q4,The bald eagle does not need the squirrel.,"¬needs(BaldEagle, Squirrel)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q5,The tiger is round.,round(Tiger),True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q6,The bear does not need the squirrel.,"¬needs(Bear, Squirrel)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q7,The bear needs the tiger.,"needs(Bear, Tiger)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q9,The tiger needs the squirrel.,"needs(Tiger, Squirrel)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q10,The tiger does not need the squirrel.,"¬needs(Tiger, Squirrel)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q11,The tiger needs the tiger.,"needs(Tiger, Tiger)",True,True
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q12,The tiger does not need the tiger.,"¬needs(Tiger, Tiger)",False,False
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q13,The squirrel does not need the squirrel.,"¬needs(Squirrel, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q14,The squirrel is green.,green(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q15,The squirrel is not cold.,¬cold(Squirrel),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q16,The squirrel needs the tiger.,"needs(Squirrel, Tiger)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q17,The tiger is not young.,¬young(Tiger),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q18,The bald eagle needs the bear.,"needs(BaldEagle, Bear)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q19,The bald eagle is not nice.,¬nice(BaldEagle),Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q20,The squirrel sees the bald eagle.,"sees(Squirrel, BaldEagle)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q21,The bald eagle does not see the bear.,"¬sees(BaldEagle, Bear)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q22,The bear likes the bear.,"likes(Bear, Bear)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q23,The bear does not like the squirrel.,"¬likes(Bear, Squirrel)",Unknown,Unknown
+768,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q24,The bear needs the bald eagle.,"needs(Bear, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q1,Anne is young.,young(Anne),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q2,Anne is not young.,¬young(Anne),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q5,Charlie is round.,round(Charlie),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q6,Charlie is not round.,¬round(Charlie),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q7,Charlie is young.,young(Charlie),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q8,Charlie is not young.,¬young(Charlie),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q9,Charlie is cold.,cold(Charlie),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q10,Charlie is not cold.,¬cold(Charlie),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q11,Charlie is furry.,furry(Charlie),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q12,Charlie is not furry.,¬furry(Charlie),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q13,Anne is not big.,¬big(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q14,Anne is round.,round(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q15,Dave is not big.,¬big(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q16,Fiona is young.,young(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q17,Dave is not round.,¬round(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q18,Fiona is big.,big(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q19,Dave is not smart.,¬smart(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q20,Anne is kind.,kind(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q21,Dave is not kind.,¬kind(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q22,Anne is cold.,cold(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q23,Fiona is not cold.,¬cold(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-752:Q3,proofwriter:dev:AttNoneg-OWA-D5-752:Q24,Dave is cold.,cold(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q1,Harry is white.,white(Harry),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q2,Charlie is not nice.,¬nice(Charlie),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q3,Charlie is furry.,furry(Charlie),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q4,Charlie is not furry.,¬furry(Charlie),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q5,Bob is furry.,furry(Bob),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q6,Charlie is not smart.,¬smart(Charlie),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q7,Bob is smart.,smart(Bob),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q8,Charlie is not quiet.,¬quiet(Charlie),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q9,Bob is quiet.,quiet(Bob),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q10,Harry is not smart.,¬smart(Harry),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q11,Harry is quiet.,quiet(Harry),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q12,Harry is not quiet.,¬quiet(Harry),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q13,Fiona is not quiet.,¬quiet(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q14,Fiona is nice.,nice(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q15,Fiona is not white.,¬white(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q16,Fiona is smart.,smart(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q17,Charlie is not white.,¬white(Charlie),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q18,Charlie is round.,round(Charlie),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1122:Q20,proofwriter:dev:AttNoneg-OWA-D5-1122:Q19,Harry is not round.,¬round(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q1,Bob is furry.,furry(Bob),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q2,Bob is not big.,¬big(Bob),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q3,Bob is blue.,blue(Bob),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q5,Harry is not young.,¬young(Harry),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q6,Bob is young.,young(Bob),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q7,Charlie is kind.,kind(Charlie),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q8,Charlie is not kind.,¬kind(Charlie),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q9,Charlie is rough.,rough(Charlie),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q10,Erin is not rough.,¬rough(Erin),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q11,Erin is not young.,¬young(Erin),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q12,Charlie is young.,young(Charlie),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q13,Erin is not red.,¬red(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q14,Bob is red.,red(Bob),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q15,Charlie is not red.,¬red(Charlie),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1047:Q4,proofwriter:dev:AttNeg-OWA-D5-1047:Q16,Harry is red.,red(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q1,Bob is young.,young(Bob),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q2,Bob is not young.,¬young(Bob),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q3,Anne is green.,green(Anne),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q4,Harry is not furry.,¬furry(Harry),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q5,Harry is nice.,nice(Harry),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q6,Anne is not big.,¬big(Anne),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q7,Harry is green.,green(Harry),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q8,Harry is not green.,¬green(Harry),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q9,Harry is big.,big(Harry),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q10,Harry is not big.,¬big(Harry),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q11,Harry is round.,round(Harry),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q12,Harry is not round.,¬round(Harry),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q13,Bob is not round.,¬round(Bob),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q14,Bob is green.,green(Bob),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q15,Erin is not furry.,¬furry(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q16,Bob is nice.,nice(Bob),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q17,Erin is not green.,¬green(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q19,Erin is not young.,¬young(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-1284:Q18,proofwriter:dev:AttNoneg-OWA-D5-1284:Q20,Anne is young.,young(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q1,Bob is white.,white(Bob),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q2,Bob is not blue.,¬blue(Bob),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q3,Harry is blue.,blue(Harry),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q4,Dave is not big.,¬big(Dave),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q5,Harry is cold.,cold(Harry),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q6,Gary is not big.,¬big(Gary),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q7,Dave is white.,white(Dave),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q8,Dave is not white.,¬white(Dave),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q9,Dave is blue.,blue(Dave),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q10,Dave is not blue.,¬blue(Dave),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q11,Gary is blue.,blue(Gary),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q12,Gary is not blue.,¬blue(Gary),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q13,Harry is not big.,¬big(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q15,Harry is not nice.,¬nice(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q16,Harry is rough.,rough(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q17,Bob is not rough.,¬rough(Bob),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-111:Q14,proofwriter:dev:AttNoneg-OWA-D5-111:Q18,Harry is kind.,kind(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q1,Anne is smart.,smart(Anne),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q2,Charlie is not young.,¬young(Charlie),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q3,Anne is big.,big(Anne),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q4,Anne is not big.,¬big(Anne),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q5,Gary is kind.,kind(Gary),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q6,Anne is not young.,¬young(Anne),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q7,Charlie is kind.,kind(Charlie),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q9,Gary is big.,big(Gary),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q10,Erin is not smart.,¬smart(Erin),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q11,Erin is big.,big(Erin),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-641:Q8,proofwriter:dev:AttNeg-OWA-D5-641:Q12,Erin is not big.,¬big(Erin),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q1,Gary is not young.,¬young(Gary),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q2,Erin is not smart.,¬smart(Erin),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q3,Harry is not quiet.,¬quiet(Harry),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q4,Harry is quiet.,quiet(Harry),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q5,Erin is young.,young(Erin),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q6,Bob is not furry.,¬furry(Bob),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q7,Bob is young.,young(Bob),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q8,Bob is not young.,¬young(Bob),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q9,Bob is nice.,nice(Bob),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q10,Bob is not nice.,¬nice(Bob),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q11,Bob is not quiet.,¬quiet(Bob),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q12,Bob is quiet.,quiet(Bob),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q13,Gary is not furry.,¬furry(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q15,Gary is not smart.,¬smart(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q16,Gary is blue.,blue(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q17,Gary is not round.,¬round(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1028:Q14,proofwriter:dev:AttNeg-OWA-D5-1028:Q18,Gary is quiet.,quiet(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q1,Charlie is furry.,furry(Charlie),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q2,Charlie is not rough.,¬rough(Charlie),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q3,Fiona is rough.,rough(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q4,Fiona is not rough.,¬rough(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q5,Fiona is cold.,cold(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q6,Fiona is not cold.,¬cold(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q7,Fiona is furry.,furry(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q8,Dave is not red.,¬red(Dave),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q9,Fiona is smart.,smart(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q10,Fiona is not smart.,¬smart(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q11,Fiona is red.,red(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q12,Fiona is not red.,¬red(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q13,Harry is not smart.,¬smart(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q15,Harry is not furry.,¬furry(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q16,Dave is kind.,kind(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q17,Harry is not rough.,¬rough(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q18,Dave is young.,young(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q19,Charlie is not young.,¬young(Charlie),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q20,Harry is kind.,kind(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q21,Charlie is not kind.,¬kind(Charlie),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-107:Q14,proofwriter:dev:AttNeg-OWA-D5-107:Q22,Harry is young.,young(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q1,Dave is not nice.,¬nice(Dave),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q2,Dave is not furry.,¬furry(Dave),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q3,Dave is green.,green(Dave),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q4,Erin is not nice.,¬nice(Erin),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q5,Dave is big.,big(Dave),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q6,Harry is not big.,¬big(Harry),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q7,Anne is round.,round(Anne),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q8,Anne is not round.,¬round(Anne),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q9,Anne is quiet.,quiet(Anne),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q10,Anne is not quiet.,¬quiet(Anne),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q13,Erin is not big.,¬big(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q14,Harry is round.,round(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q15,Dave is not quiet.,¬quiet(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q16,Erin is green.,green(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q17,Dave is not round.,¬round(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q18,Erin is quiet.,quiet(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q19,Erin is not furry.,¬furry(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1015:Q12,proofwriter:dev:AttNeg-OWA-D5-1015:Q20,Dave is smart.,smart(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q2,Harry is not red.,¬red(Harry),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q3,Harry is smart.,smart(Harry),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q4,Fiona is not quiet.,¬quiet(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q5,Fiona is smart.,smart(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q6,Erin is not red.,¬red(Erin),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q7,Fiona is red.,red(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q8,Fiona is not red.,¬red(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q9,Fiona is rough.,rough(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q10,Fiona is not rough.,¬rough(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q11,Fiona is green.,green(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q12,Fiona is not green.,¬green(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q13,Dave is not quiet.,¬quiet(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q14,Dave is smart.,smart(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q15,Dave is not green.,¬green(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q16,Erin is green.,green(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q17,Dave is not white.,¬white(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q18,Harry is rough.,rough(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q19,Erin is not white.,¬white(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q20,Fiona is big.,big(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q21,Dave is not rough.,¬rough(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q22,Harry is white.,white(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q23,Erin is not rough.,¬rough(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-56:Q1,proofwriter:dev:AttNeg-OWA-D5-56:Q24,Erin is big.,big(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q1,Erin is blue.,blue(Erin),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q2,Anne is not furry.,¬furry(Anne),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q3,Dave is not young.,¬young(Dave),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q4,Erin is not big.,¬big(Erin),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q5,Dave is nice.,nice(Dave),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q6,Anne is not blue.,¬blue(Anne),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q9,Anne is white.,white(Anne),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q10,Anne is not white.,¬white(Anne),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q11,Anne is cold.,cold(Anne),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q12,Anne is not cold.,¬cold(Anne),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q13,Harry is not cold.,¬cold(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q14,Erin is cold.,cold(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q15,Harry is not white.,¬white(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q16,Dave is white.,white(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q17,Harry is not blue.,¬blue(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q18,Harry is big.,big(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q19,Dave is not furry.,¬furry(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q20,Anne is young.,young(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q21,Harry is not furry.,¬furry(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1049:Q7,proofwriter:dev:AttNeg-OWA-D5-1049:Q22,Harry is young.,young(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q1,Fiona is nice.,nice(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q2,Bob is not blue.,¬blue(Bob),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q3,Bob is not nice.,¬nice(Bob),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q4,Bob is nice.,nice(Bob),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q5,Fiona is kind.,kind(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q6,Fiona is not kind.,¬kind(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q7,Fiona is rough.,rough(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q8,Fiona is not rough.,¬rough(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q11,Fiona is quiet.,quiet(Fiona),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q12,Fiona is not quiet.,¬quiet(Fiona),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q13,Bob is not kind.,¬kind(Bob),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q14,Bob is rough.,rough(Bob),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q15,Anne is not kind.,¬kind(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q16,Bob is green.,green(Bob),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q17,Dave is not quiet.,¬quiet(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q18,Anne is quiet.,quiet(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q19,Dave is not white.,¬white(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q20,Dave is nice.,nice(Dave),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q21,Anne is not nice.,¬nice(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-320:Q10,proofwriter:dev:AttNeg-OWA-D5-320:Q22,Bob is white.,white(Bob),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q1,Fiona is cold.,cold(Fiona),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q2,Harry is not kind.,¬kind(Harry),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q3,Bob is green.,green(Bob),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q4,Bob is not green.,¬green(Bob),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q5,Bob is blue.,blue(Bob),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q6,Bob is not blue.,¬blue(Bob),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q7,Bob is nice.,nice(Bob),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q8,Bob is not nice.,¬nice(Bob),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q9,Bob is cold.,cold(Bob),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q10,Bob is not cold.,¬cold(Bob),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q11,Bob is kind.,kind(Bob),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q12,Bob is not kind.,¬kind(Bob),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q13,Anne is not green.,¬green(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q15,Fiona is not green.,¬green(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q16,Fiona is nice.,nice(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q17,Anne is not smart.,¬smart(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q18,Fiona is red.,red(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q19,Fiona is not smart.,¬smart(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-329:Q14,proofwriter:dev:AttNoneg-OWA-D5-329:Q20,Harry is smart.,smart(Harry),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q1,Bob is round.,round(Bob),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q3,Bob is white.,white(Bob),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q4,Erin is not round.,¬round(Erin),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q5,Erin is young.,young(Erin),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q6,Erin is not cold.,¬cold(Erin),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q7,Erin is big.,big(Erin),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q8,Dave is not cold.,¬cold(Dave),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q9,Dave is big.,big(Dave),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q10,Dave is not big.,¬big(Dave),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q11,Bob is big.,big(Bob),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q12,Bob is not big.,¬big(Bob),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q13,Charlie is not big.,¬big(Charlie),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-831:Q2,proofwriter:dev:AttNeg-OWA-D5-831:Q14,Charlie is white.,white(Charlie),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q1,Fiona is smart.,smart(Fiona),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q2,Charlie is not kind.,¬kind(Charlie),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q3,Anne is green.,green(Anne),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q4,Charlie is not smart.,¬smart(Charlie),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q5,Anne is kind.,kind(Anne),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q6,Anne is not kind.,¬kind(Anne),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q7,Anne is red.,red(Anne),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q8,Anne is not red.,¬red(Anne),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q11,Anne is smart.,smart(Anne),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q12,Anne is not smart.,¬smart(Anne),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q13,Fiona is not rough.,¬rough(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q14,Gary is kind.,kind(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q15,Fiona is not kind.,¬kind(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q16,Fiona is red.,red(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q17,Gary is not rough.,¬rough(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q18,Charlie is blue.,blue(Charlie),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q19,Fiona is not green.,¬green(Fiona),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-73:Q10,proofwriter:dev:AttNoneg-OWA-D5-73:Q20,Gary is green.,green(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q1,Anne is young.,young(Anne),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q2,Charlie is not blue.,¬blue(Charlie),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q3,Erin is nice.,nice(Erin),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q4,Charlie is not nice.,¬nice(Charlie),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q5,Charlie is kind.,kind(Charlie),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q6,Charlie is not young.,¬young(Charlie),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q7,Dave is blue.,blue(Dave),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q8,Dave is not blue.,¬blue(Dave),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q9,Dave is green.,green(Dave),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q10,Dave is not green.,¬green(Dave),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q11,Dave is young.,young(Dave),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q12,Dave is not young.,¬young(Dave),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q13,Erin is not quiet.,¬quiet(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q14,Anne is nice.,nice(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q15,Anne is not kind.,¬kind(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q16,Erin is young.,young(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q18,Erin is green.,green(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q19,Anne is not blue.,¬blue(Anne),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-523:Q17,proofwriter:dev:AttNeg-OWA-D5-523:Q20,Erin is blue.,blue(Erin),Unknown,Unknown
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q1,Harry is smart.,smart(Harry),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q2,Harry is not quiet.,¬quiet(Harry),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q3,Anne is rough.,rough(Anne),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q4,Anne is not rough.,¬rough(Anne),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q5,Fiona is round.,round(Fiona),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q6,Fiona is not round.,¬round(Fiona),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q8,Fiona is not rough.,¬rough(Fiona),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q9,Fiona is cold.,cold(Fiona),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q10,Fiona is not cold.,¬cold(Fiona),False,False
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q11,Fiona is smart.,smart(Fiona),True,True
+192,proofwriter:dev:AttNoneg-OWA-D5-370:Q7,proofwriter:dev:AttNoneg-OWA-D5-370:Q12,Fiona is not smart.,¬smart(Fiona),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q1,The mouse visits the lion.,"visits(Mouse, Lion)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q2,The squirrel is not red.,¬red(Squirrel),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q3,The mouse likes the mouse.,"likes(Mouse, Mouse)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q4,The mouse does not like the mouse.,"¬likes(Mouse, Mouse)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q5,The mouse likes the squirrel.,"likes(Mouse, Squirrel)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q6,The mouse does not like the squirrel.,"¬likes(Mouse, Squirrel)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q7,The squirrel is cold.,cold(Squirrel),True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q8,The squirrel is not cold.,¬cold(Squirrel),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q9,The squirrel likes the mouse.,"likes(Squirrel, Mouse)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q10,The squirrel does not like the mouse.,"¬likes(Squirrel, Mouse)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q11,The squirrel likes the squirrel.,"likes(Squirrel, Squirrel)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q12,The squirrel does not like the squirrel.,"¬likes(Squirrel, Squirrel)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q13,The cat does not like the mouse.,"¬likes(Cat, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q14,The lion likes the squirrel.,"likes(Lion, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q15,The lion does not visit the squirrel.,"¬visits(Lion, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q16,The cat visits the squirrel.,"visits(Cat, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q17,The mouse is not red.,¬red(Mouse),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q18,The lion likes the mouse.,"likes(Lion, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q19,The squirrel does not eat the cat.,"¬eats(Squirrel, Cat)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q21,The cat does not visit the mouse.,"¬visits(Cat, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q22,The lion eats the lion.,"eats(Lion, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q23,The squirrel does not like the lion.,"¬likes(Squirrel, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-1009:Q20,proofwriter:dev:RelNoneg-OWA-D5-1009:Q24,The mouse eats the mouse.,"eats(Mouse, Mouse)",Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q1,Harry is cold.,cold(Harry),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q2,Bob is not kind.,¬kind(Bob),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q5,Harry is kind.,kind(Harry),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q6,Harry is not kind.,¬kind(Harry),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q7,Harry is blue.,blue(Harry),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q8,Harry is not blue.,¬blue(Harry),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q9,Harry is white.,white(Harry),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q10,Harry is not white.,¬white(Harry),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q11,Harry is not nice.,¬nice(Harry),True,True
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q12,Harry is nice.,nice(Harry),False,False
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q13,Charlie is not white.,¬white(Charlie),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q14,Gary is white.,white(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q15,Gary is not furry.,¬furry(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q16,Gary is blue.,blue(Gary),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q17,Bob is not blue.,¬blue(Bob),Unknown,Unknown
+192,proofwriter:dev:AttNeg-OWA-D5-1105:Q3,proofwriter:dev:AttNeg-OWA-D5-1105:Q18,Charlie is blue.,blue(Charlie),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q1,The mouse sees the rabbit.,"sees(Mouse, Rabbit)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q2,The mouse is not kind.,¬kind(Mouse),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q3,The bear is rough.,rough(Bear),True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q4,The bear is not rough.,¬rough(Bear),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q5,The bear needs the rabbit.,"needs(Bear, Rabbit)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q6,The bear does not need the rabbit.,"¬needs(Bear, Rabbit)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q9,The rabbit is rough.,rough(Rabbit),True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q10,The rabbit is not rough.,¬rough(Rabbit),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q11,The rabbit needs the rabbit.,"needs(Rabbit, Rabbit)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q12,The rabbit does not need the rabbit.,"¬needs(Rabbit, Rabbit)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q13,The squirrel does not need the mouse.,"¬needs(Squirrel, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q14,The rabbit is kind.,kind(Rabbit),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q15,The squirrel is not rough.,¬rough(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q16,The squirrel needs the rabbit.,"needs(Squirrel, Rabbit)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q17,The bear is not kind.,¬kind(Bear),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q18,The mouse is rough.,rough(Mouse),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q19,The bear does not eat the mouse.,"¬eats(Bear, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q20,The rabbit eats the rabbit.,"eats(Rabbit, Rabbit)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q21,The squirrel is not blue.,¬blue(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q22,The rabbit sees the rabbit.,"sees(Rabbit, Rabbit)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q23,The squirrel does not eat the squirrel.,"¬eats(Squirrel, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-502:Q8,proofwriter:dev:RelNoneg-OWA-D5-502:Q24,The bear is green.,green(Bear),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q1,The squirrel is cold.,cold(Squirrel),True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q2,The bald eagle does not chase the squirrel.,"¬chases(BaldEagle, Squirrel)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q3,The bald eagle is kind.,kind(BaldEagle),True,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q4,The bald eagle is not kind.,¬kind(BaldEagle),False,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q5,The cow eats the cow.,"eats(Cow, Cow)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q6,The cow does not eat the cow.,"¬eats(Cow, Cow)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q7,The cow is green.,green(Cow),True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q8,The cow is not green.,¬green(Cow),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q9,The cow chases the cow.,"chases(Cow, Cow)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q10,The cow does not chase the cow.,"¬chases(Cow, Cow)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q11,The cow needs the mouse.,"needs(Cow, Mouse)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q12,The cow does not need the mouse.,"¬needs(Cow, Mouse)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q13,The bald eagle does not need the bald eagle.,"¬needs(BaldEagle, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q14,The mouse needs the bald eagle.,"needs(Mouse, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q15,The squirrel does not eat the cow.,"¬eats(Squirrel, Cow)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q16,The bald eagle chases the cow.,"chases(BaldEagle, Cow)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q18,The squirrel chases the cow.,"chases(Squirrel, Cow)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q19,The squirrel is not kind.,¬kind(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q20,The cow chases the squirrel.,"chases(Cow, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q21,The cow does not chase the mouse.,"¬chases(Cow, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q22,The squirrel is green.,green(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q23,The cow does not eat the bald eagle.,"¬eats(Cow, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-322:Q17,proofwriter:dev:RelNoneg-OWA-D5-322:Q24,The squirrel chases the bald eagle.,"chases(Squirrel, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q1,The dog eats the bald eagle.,"eats(Dog, BaldEagle)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q2,The bald eagle is not young.,¬young(BaldEagle),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q3,The bald eagle is red.,red(BaldEagle),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q4,The bald eagle is not red.,¬red(BaldEagle),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q5,The bald eagle eats the bald eagle.,"eats(BaldEagle, BaldEagle)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q6,The bald eagle does not eat the bald eagle.,"¬eats(BaldEagle, BaldEagle)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q7,The tiger is young.,young(Tiger),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q8,The tiger is not young.,¬young(Tiger),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q9,The tiger is red.,red(Tiger),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q10,The tiger is not red.,¬red(Tiger),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q11,The tiger eats the bald eagle.,"eats(Tiger, BaldEagle)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q12,The tiger does not eat the bald eagle.,"¬eats(Tiger, BaldEagle)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q13,The cow does not eat the tiger.,"¬eats(Cow, Tiger)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q14,The cow eats the bald eagle.,"eats(Cow, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q15,The dog is not young.,¬young(Dog),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q16,The dog needs the bald eagle.,"needs(Dog, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q18,The cow is red.,red(Cow),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q19,The dog does not see the tiger.,"¬sees(Dog, Tiger)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q20,The cow is green.,green(Cow),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q21,The tiger does not see the dog.,"¬sees(Tiger, Dog)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q22,The dog sees the dog.,"sees(Dog, Dog)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q23,The cow does not eat the dog.,"¬eats(Cow, Dog)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-966:Q17,proofwriter:dev:RelNeg-OWA-D5-966:Q24,The bald eagle is green.,green(BaldEagle),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q1,The lion is red.,red(Lion),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q2,The lion does not eat the squirrel.,"¬eats(Lion, Squirrel)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q3,The cow chases the bear.,"chases(Cow, Bear)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q4,The squirrel is not rough.,¬rough(Squirrel),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q5,The lion chases the squirrel.,"chases(Lion, Squirrel)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q6,The lion does not chase the squirrel.,"¬chases(Lion, Squirrel)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q7,The squirrel visits the bear.,"visits(Squirrel, Bear)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q8,The squirrel does not visit the bear.,"¬visits(Squirrel, Bear)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q9,The bear is red.,red(Bear),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q10,The bear is not red.,¬red(Bear),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q11,The bear is rough.,rough(Bear),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q12,The bear is not rough.,¬rough(Bear),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q13,The cow does not chase the squirrel.,"¬chases(Cow, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q14,The squirrel visits the lion.,"visits(Squirrel, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q15,The bear does not visit the lion.,"¬visits(Bear, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q17,The lion does not visit the lion.,"¬visits(Lion, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q18,The cow is rough.,rough(Cow),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q19,The cow is not cold.,¬cold(Cow),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q20,The cow is red.,red(Cow),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q21,The squirrel does not eat the cow.,"¬eats(Squirrel, Cow)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q22,The cow chases the lion.,"chases(Cow, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q23,The bear does not chase the cow.,"¬chases(Bear, Cow)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-146:Q16,proofwriter:dev:RelNeg-OWA-D5-146:Q24,The lion eats the cow.,"eats(Lion, Cow)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q1,The lion is not big.,¬big(Lion),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q2,The lion is big.,big(Lion),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q5,The tiger visits the dog.,"visits(Tiger, Dog)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q6,The dog does not visit the dog.,"¬visits(Dog, Dog)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q7,The dog chases the dog.,"chases(Dog, Dog)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q8,The tiger does not chase the dog.,"¬chases(Tiger, Dog)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q9,The tiger is not red.,¬red(Tiger),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q10,The dog is red.,red(Dog),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q11,The lion is not nice.,¬nice(Lion),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q12,The lion is nice.,nice(Lion),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q13,The dog does not chase the mouse.,"¬chases(Dog, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q14,The mouse visits the dog.,"visits(Mouse, Dog)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q15,The mouse does not chase the dog.,"¬chases(Mouse, Dog)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q16,The lion visits the dog.,"visits(Lion, Dog)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q17,The mouse is not red.,¬red(Mouse),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q18,The tiger visits the mouse.,"visits(Tiger, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q19,The dog does not eat the tiger.,"¬eats(Dog, Tiger)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q20,The tiger chases the mouse.,"chases(Tiger, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q21,The lion does not eat the mouse.,"¬eats(Lion, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q22,The mouse visits the lion.,"visits(Mouse, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q23,The tiger is not cold.,¬cold(Tiger),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-224:Q3,proofwriter:dev:RelNeg-OWA-D5-224:Q24,The mouse visits the tiger.,"visits(Mouse, Tiger)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q1,The dog is blue.,blue(Dog),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q2,The mouse is round.,round(Mouse),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q3,The mouse sees the squirrel.,"sees(Mouse, Squirrel)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q4,The squirrel does not see the squirrel.,"¬sees(Squirrel, Squirrel)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q5,The mouse needs the rabbit.,"needs(Mouse, Rabbit)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q6,The mouse does not need the rabbit.,"¬needs(Mouse, Rabbit)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q7,The mouse is green.,green(Mouse),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q8,The mouse is not green.,¬green(Mouse),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q9,The mouse is blue.,blue(Mouse),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q10,The mouse is not blue.,¬blue(Mouse),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q11,The mouse needs the dog.,"needs(Mouse, Dog)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q12,The mouse does not need the dog.,"¬needs(Mouse, Dog)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q13,The rabbit does not visit the rabbit.,"¬visits(Rabbit, Rabbit)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q14,The squirrel visits the rabbit.,"visits(Squirrel, Rabbit)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q15,The mouse does not need the mouse.,"¬needs(Mouse, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q16,The rabbit is blue.,blue(Rabbit),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q17,The dog does not visit the rabbit.,"¬visits(Dog, Rabbit)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q18,The rabbit needs the rabbit.,"needs(Rabbit, Rabbit)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q19,The squirrel does not see the mouse.,"¬sees(Squirrel, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q20,The squirrel visits the squirrel.,"visits(Squirrel, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q22,The mouse visits the mouse.,"visits(Mouse, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q23,The mouse does not visit the squirrel.,"¬visits(Mouse, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-199:Q21,proofwriter:dev:RelNeg-OWA-D5-199:Q24,The dog visits the mouse.,"visits(Dog, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q1,The cow chases the squirrel.,"chases(Cow, Squirrel)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q2,The lion does not eat the rabbit.,"¬eats(Lion, Rabbit)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q3,The rabbit eats the lion.,"eats(Rabbit, Lion)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q4,The cow does not eat the lion.,"¬eats(Cow, Lion)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q5,The rabbit likes the rabbit.,"likes(Rabbit, Rabbit)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q6,The rabbit does not like the rabbit.,"¬likes(Rabbit, Rabbit)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q7,The lion chases the squirrel.,"chases(Lion, Squirrel)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q8,The lion does not chase the squirrel.,"¬chases(Lion, Squirrel)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q9,The lion eats the lion.,"eats(Lion, Lion)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q10,The lion does not eat the lion.,"¬eats(Lion, Lion)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q13,The lion is not kind.,¬kind(Lion),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q14,The rabbit is kind.,kind(Rabbit),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q15,The cow is not kind.,¬kind(Cow),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q16,The squirrel is kind.,kind(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q17,The rabbit does not chase the lion.,"¬chases(Rabbit, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q18,The rabbit likes the cow.,"likes(Rabbit, Cow)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q19,The rabbit does not eat the squirrel.,"¬eats(Rabbit, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q20,The squirrel is blue.,blue(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q21,The squirrel does not like the lion.,"¬likes(Squirrel, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q22,The squirrel chases the squirrel.,"chases(Squirrel, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q23,The cow is not green.,¬green(Cow),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-369:Q12,proofwriter:dev:RelNoneg-OWA-D5-369:Q24,The squirrel chases the lion.,"chases(Squirrel, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q1,The cat chases the dog.,"chases(Cat, Dog)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q2,The dog does not need the cat.,"¬needs(Dog, Cat)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q3,The cat needs the bald eagle.,"needs(Cat, BaldEagle)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q4,The cat does not chase the bear.,"¬chases(Cat, Bear)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q5,The cat visits the dog.,"visits(Cat, Dog)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q6,The cat does not visit the dog.,"¬visits(Cat, Dog)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q7,The dog is nice.,nice(Dog),True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q8,The dog is not nice.,¬nice(Dog),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q9,The cat is nice.,nice(Cat),True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q10,The cat is not nice.,¬nice(Cat),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q11,The cat chases the cat.,"chases(Cat, Cat)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q12,The cat does not chase the cat.,"¬chases(Cat, Cat)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q13,The bald eagle is not nice.,¬nice(BaldEagle),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q14,The dog chases the dog.,"chases(Dog, Dog)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q15,The dog is not kind.,¬kind(Dog),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q16,The bear chases the cat.,"chases(Bear, Cat)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q17,The bear is not kind.,¬kind(Bear),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q18,The bald eagle chases the dog.,"chases(BaldEagle, Dog)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q20,The dog is round.,round(Dog),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q21,The cat does not chase the bald eagle.,"¬chases(Cat, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q22,The bear visits the bear.,"visits(Bear, Bear)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q23,The dog is not red.,¬red(Dog),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-584:Q19,proofwriter:dev:RelNoneg-OWA-D5-584:Q24,The cat visits the bald eagle.,"visits(Cat, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q1,The lion chases the squirrel.,"chases(Lion, Squirrel)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q2,The squirrel is not round.,¬round(Squirrel),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q3,The bald eagle is young.,young(BaldEagle),True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q4,The bald eagle is not young.,¬young(BaldEagle),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q5,The lion sees the rabbit.,"sees(Lion, Rabbit)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q6,The squirrel does not see the rabbit.,"¬sees(Squirrel, Rabbit)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q7,The rabbit sees the rabbit.,"sees(Rabbit, Rabbit)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q8,The rabbit does not see the rabbit.,"¬sees(Rabbit, Rabbit)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q9,The rabbit likes the squirrel.,"likes(Rabbit, Squirrel)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q10,The rabbit does not like the squirrel.,"¬likes(Rabbit, Squirrel)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q11,The squirrel chases the rabbit.,"chases(Squirrel, Rabbit)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q12,The squirrel does not chase the rabbit.,"¬chases(Squirrel, Rabbit)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q13,The lion does not like the squirrel.,"¬likes(Lion, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q14,The rabbit sees the lion.,"sees(Rabbit, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q15,The squirrel is not nice.,¬nice(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q16,The squirrel likes the rabbit.,"likes(Squirrel, Rabbit)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q17,The lion does not like the bald eagle.,"¬likes(Lion, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q19,The rabbit does not chase the lion.,"¬chases(Rabbit, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q20,The bald eagle chases the squirrel.,"chases(BaldEagle, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q21,The squirrel does not see the lion.,"¬sees(Squirrel, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q22,The rabbit sees the bald eagle.,"sees(Rabbit, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q23,The rabbit does not chase the squirrel.,"¬chases(Rabbit, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-781:Q18,proofwriter:dev:RelNoneg-OWA-D5-781:Q24,The lion is red.,red(Lion),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q3,The bear visits the cat.,"visits(Bear, Cat)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q4,The bear does not visit the cat.,"¬visits(Bear, Cat)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q5,The bear needs the bald eagle.,"needs(Bear, BaldEagle)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q6,The bear does not need the bald eagle.,"¬needs(Bear, BaldEagle)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q7,The bald eagle is blue.,blue(BaldEagle),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q8,The bald eagle is not blue.,¬blue(BaldEagle),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q9,The bald eagle visits the cat.,"visits(BaldEagle, Cat)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q10,The bald eagle does not visit the cat.,"¬visits(BaldEagle, Cat)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q11,The cat is nice.,nice(Cat),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q12,The bald eagle does not need the bald eagle.,"¬needs(BaldEagle, BaldEagle)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q13,The squirrel does not visit the cat.,"¬visits(Squirrel, Cat)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q14,The cat needs the bald eagle.,"needs(Cat, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q15,The cat does not visit the cat.,"¬visits(Cat, Cat)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q16,The squirrel needs the bald eagle.,"needs(Squirrel, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q17,The squirrel does not chase the cat.,"¬chases(Squirrel, Cat)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q18,The squirrel is blue.,blue(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q19,The bear is not cold.,¬cold(Bear),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q20,The bald eagle is green.,green(BaldEagle),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q21,The squirrel does not visit the squirrel.,"¬visits(Squirrel, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q22,The bald eagle is cold.,cold(BaldEagle),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q23,The squirrel is not big.,¬big(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-925:Q2,proofwriter:dev:RelNeg-OWA-D5-925:Q24,The cat is cold.,cold(Cat),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q1,The squirrel is cold.,cold(Squirrel),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q2,The squirrel visits the lion.,"visits(Squirrel, Lion)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q3,The lion is young.,young(Lion),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q4,The lion is not young.,¬young(Lion),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q5,The lion visits the bald eagle.,"visits(Lion, BaldEagle)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q6,The lion does not visit the bald eagle.,"¬visits(Lion, BaldEagle)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q7,The bald eagle visits the squirrel.,"visits(BaldEagle, Squirrel)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q8,The bald eagle does not visit the squirrel.,"¬visits(BaldEagle, Squirrel)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q9,The bald eagle is young.,young(BaldEagle),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q10,The bald eagle is not young.,¬young(BaldEagle),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q11,The bald eagle visits the bald eagle.,"visits(BaldEagle, BaldEagle)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q12,The bald eagle does not visit the bald eagle.,"¬visits(BaldEagle, BaldEagle)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q13,The squirrel does not chase the bald eagle.,"¬chases(Squirrel, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q14,The squirrel visits the bald eagle.,"visits(Squirrel, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q15,The lion is not green.,¬green(Lion),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q16,The mouse needs the lion.,"needs(Mouse, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q17,The mouse is not green.,¬green(Mouse),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q18,The squirrel is young.,young(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q19,The squirrel is not blue.,¬blue(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q20,The squirrel visits the squirrel.,"visits(Squirrel, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q22,The mouse chases the squirrel.,"chases(Mouse, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q23,The mouse does not need the bald eagle.,"¬needs(Mouse, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-111:Q21,proofwriter:dev:RelNeg-OWA-D5-111:Q24,The lion visits the lion.,"visits(Lion, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q1,The mouse likes the squirrel.,"likes(Mouse, Squirrel)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q2,The bald eagle eats the lion.,"eats(BaldEagle, Lion)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q3,The squirrel is nice.,nice(Squirrel),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q4,The squirrel is not nice.,¬nice(Squirrel),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q5,The squirrel likes the mouse.,"likes(Squirrel, Mouse)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q6,The squirrel does not like the mouse.,"¬likes(Squirrel, Mouse)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q7,The squirrel needs the bald eagle.,"needs(Squirrel, BaldEagle)",True,True
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q8,The squirrel does not need the bald eagle.,"¬needs(Squirrel, BaldEagle)",False,False
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q9,The squirrel is round.,round(Squirrel),True,True
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q10,The squirrel is not round.,¬round(Squirrel),False,False
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q13,The mouse is not round.,¬round(Mouse),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q14,The lion eats the mouse.,"eats(Lion, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q15,The mouse does not like the mouse.,"¬likes(Mouse, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q16,The bald eagle is round.,round(BaldEagle),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q17,The mouse does not eat the mouse.,"¬eats(Mouse, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q18,The bald eagle likes the mouse.,"likes(BaldEagle, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q19,The mouse does not need the bald eagle.,"¬needs(Mouse, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q20,The lion needs the mouse.,"needs(Lion, Mouse)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q21,The lion does not need the lion.,"¬needs(Lion, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q22,The squirrel is blue.,blue(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q23,The bald eagle does not eat the bald eagle.,"¬eats(BaldEagle, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNeg-OWA-D5-183:Q11,proofwriter:dev:RelNeg-OWA-D5-183:Q24,The bald eagle likes the lion.,"likes(BaldEagle, Lion)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q1,The bald eagle likes the tiger.,"likes(BaldEagle, Tiger)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q2,The squirrel is not young.,¬young(Squirrel),False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q3,The bear is young.,young(Bear),True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q4,The bald eagle does not need the squirrel.,"¬needs(BaldEagle, Squirrel)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q5,The tiger is round.,round(Tiger),True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q6,The bear does not need the squirrel.,"¬needs(Bear, Squirrel)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q7,The bear needs the tiger.,"needs(Bear, Tiger)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q9,The tiger needs the squirrel.,"needs(Tiger, Squirrel)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q10,The tiger does not need the squirrel.,"¬needs(Tiger, Squirrel)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q11,The tiger needs the tiger.,"needs(Tiger, Tiger)",True,True
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q12,The tiger does not need the tiger.,"¬needs(Tiger, Tiger)",False,False
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q13,The squirrel does not need the squirrel.,"¬needs(Squirrel, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q14,The squirrel is green.,green(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q15,The squirrel is not cold.,¬cold(Squirrel),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q16,The squirrel needs the tiger.,"needs(Squirrel, Tiger)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q17,The tiger is not young.,¬young(Tiger),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q18,The bald eagle needs the bear.,"needs(BaldEagle, Bear)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q19,The bald eagle is not nice.,¬nice(BaldEagle),Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q20,The squirrel sees the bald eagle.,"sees(Squirrel, BaldEagle)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q21,The bald eagle does not see the bear.,"¬sees(BaldEagle, Bear)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q22,The bear likes the bear.,"likes(Bear, Bear)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q23,The bear does not like the squirrel.,"¬likes(Bear, Squirrel)",Unknown,Unknown
+192,proofwriter:dev:RelNoneg-OWA-D5-873:Q8,proofwriter:dev:RelNoneg-OWA-D5-873:Q24,The bear needs the bald eagle.,"needs(Bear, BaldEagle)",Unknown,Unknown

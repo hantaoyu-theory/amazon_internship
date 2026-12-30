@@ -1,0 +1,918 @@
+\documentclass{article} % For LaTeX2e
+\usepackage{iclr2027_conference,times,graphicx,booktabs,multirow,float,xcolor}
+
+\newcommand{\avgnum}[2]{\makebox[2.6em][r]{#1}\makebox[3.3em][l]{\,#2}}
+
+% Optional math commands from https://github.com/goodfeli/dlbook_notation.
+\input{math_commands.tex}
+
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\usepackage{url}
+
+
+\title{Instruct, Not Answer: Using Instruction Privileges in On-Policy Context Distillation}
+
+% Authors must not appear in the submitted version. They should be hidden
+% as long as the \iclrfinalcopy macro remains commented out below.
+% Non-anonymous submissions will be rejected without review.
+
+\author{\parbox[t]{\dimexpr\textwidth-2\tabcolsep\relax}{\centering\normalfont \textbf{Hantao Yu$^{1}$ \thanks{Work done during an internship at Amazon Web Services.} \hspace{0.1em}, Xiaoxue Han$^{2}$, Udaya Ghai$^{2}$, Ferhat Erata$^{2}$, Joseph Lilien$^{2}$,}\\[2pt] \textbf{Aman Goel$^{2}$, Ali Torkamani$^{2}$}\\[1em] $^{1}$Columbia University \qquad $^{2}$Amazon Web Services\\[0.8em] \texttt{hantao.yu@columbia.edu}\\ \texttt{\{xxhan,ughai,erata,lilienj,goelaman,alitor\}@amazon.com} }}
+
+% The \author macro works with any number of authors. There are two commands
+% used to separate the names and addresses of multiple authors: \And and \AND.
+%
+% Using \And between authors leaves it to \LaTeX{} to determine where to break
+% the lines. Using \AND forces a linebreak at that point. So, if \LaTeX{}
+% puts 3 of 4 authors names on the first line, and the last on the second
+% line, try using \AND instead of \And before the third author name.
+
+\newcommand{\fix}{\marginpar{FIX}}
+\newcommand{\new}{\marginpar{NEW}}
+\usepackage[most]{tcolorbox}
+\definecolor{promptblue}{HTML}{DBEAFE}
+
+\definecolor{posgreen}{HTML}{2F9E44}
+\definecolor{negred}{HTML}{E03131}
+\iclrfinalcopy
+\lhead{}
+
+%\iclrfinalcopy % Uncomment for camera-ready version, but NOT for submission.
+\begin{document}
+
+
+\maketitle
+\fancyhead{}                       % Remove the publication header
+
+
+
+\begin{abstract}
+On-Policy Context Distillation (OPCD) has recently emerged as a powerful technique for transferring context to student models and for self-improvement. In OPCD, the teacher is conditioned on privileged information, and the goal is to minimize the Kullback-Leibler (KL) divergence between the privileged teacher and the student, evaluated on student-generated tokens. Many existing studies show that using instance-specific gold answers or gold demonstrations as the default privilege can hurt training performance, especially out-of-distribution (OOD). In this work, we instead design general instructions that target common student mistakes observed on the training samples, and show that such simple instructions can outperform gold as the OPCD privilege. In autoformalization tasks, using a matched formatting instruction as the privilege could outperform gold in OOD accuracy by a large margin. In 7 out of 8 experiments using ProverQA, ProofWriter, and ProntoQA as datasets, and Qwen3-Thinking and Olmo3-Thinking families as models, matched instruction privileges outperform gold in OOD by 4 to 17 points, while remaining on par with gold in-domain. Each instruction is only a few sentences (and thus contains much less information compared to all instance-specific gold) and is applied uniformly to every training sample. These results indicate that a general instruction, which applies equally to source and target domain examples, can be substantially more transferable than instance-specific gold in OPCD while maintaining in-domain performance.
+\end{abstract}
+
+\section{Introduction}
+
+Context Distillation (CD) transfers behaviors from a teacher conditioned on privileged context to a student, and is a common approach to task-specific post-training. Prior work shows that CD can internalize instructions, explanations, concrete demonstrations, output schema and factual knowledge \citep{2022arXiv220915189S, choi-etal-2023-fixed, caccia2025trainingplugnplayknowledgemodules}. CD methods usually minimize the tokenwise Kullback-Leibler (KL) divergence between the teacher and the student conditioning on teacher-generated tokens \citep{2021arXiv211200861A, 2022arXiv220915189S}, i.e. off-policy context distillation. However, off-policy distillation means that the student is only trained on traces that teacher generates most frequently, so students cannot correct mistakes on traces that it puts more weights on, resulting in compound errors. Consequently, On-Policy (Context) Distillation (OPCD) has been a popular technique designed to mitigate this distribution-mismatch issue \citep{ICLR2024_5be69a58, gu2024minillm, 2026arXiv260118734Z, 2026arXiv260212275Y, kim2026selfdistillation, kaur2026rethinking, pan2026rlcsd, kim2026opsdcompressesrlvrteaches, hubotter2026reinforcement}, where KL divergence is minimized conditioning on student-generated tokens.
+
+Recently, studies have shown that adding privilege contexts to the teacher could degrade OPCD training performance, especially OOD performance, across math and science \citep{li2026demopsddisagreementmodulatedpolicyselfdistillation, kaur2026rethinking, jukić2026geometricselfdistillationreasoninggeneralization, wang2026tracedistillingmatterstokenrouted}. However, the degradation observed by these studies use \emph{instance-specific gold demonstration or answer} as teacher privileges, meaning that the privilege is a correct reference solution to \emph{each} problem. Additionally, since gold privileges are often harder to build and could be noisy, other privileges such as system prompts have been used as privilege contexts in OPCD \citep{2026arXiv260212275Y, zhu2026facesonpolicydistillationpitfalls, wang2026contextreturnsrobustinternalization, rezaei2026rubricguidedselfdistillationposttrainingrubric}. However, there is limited understanding of whether domain-specific instructions could obtain better in-domain and OOD performance than instance-specific gold privilege in OPCD. Therefore, we ask the following question:
+\begin{center}
+    \textit{Can short and reusable instruction privileges improve in-domain student performance while supporting better cross-dataset generalization than instance-specific gold in OPCD?}
+\end{center}
+
+Our question makes autoformalization the perfect testbed because it is easy to understand the mistakes the model makes and therefore design targeting privileges. Autoformalization is a crucial area to enable large scale math research and verification thanks to the math breakthroughs and their formalization efforts using frontier models \citep{openai2026discretegeometry, openai2026tenadvances, anthropic2026fermatslasttheorem}.  Concretely, autoformalization requires the model to translate natural language statements (that include several premises and a question based on these premises) to some formal targets that can be solved to a verdict: \textsc{True}, \textsc{False} or \textsc{Unknown} by a solver. The goal is to make solver output equal to the answer to the question. In this paper, we focus on first-order-logic (FOL), which is the standard target for logical reasoning. See Section \ref{sec: autoformalization} for a detailed explanation of autoformalization and privilege design in OPCD, and Section \ref{sec: why autoformalization} for a detailed explanation why we believe autoformalization is the ideal testbed for answering this question. 
+
+
+
+
+\textbf{Main Results.} Using Qwen3-Thinking family \citep{qwen3} and Olmo3-Thinking family \citep{olmo2026olmo3} as our models and standard logical datasets including ProverQA \citep{qi2025large}, ProofWriter \citep{tafjord-etal-2021-proofwriter} and ProntoQA \citep{PrOntoQA}, we give a positive answer to our main question (see Figure \ref{fig:placeholder} as a highlight of experimental results).
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=\linewidth]{figures/thesis_barplot.pdf}
+    \caption{Pass$^4$ accuracy change of using gold FOL and one matched instruction for each dataset as privileges, compared to not using any privilege baseline (OPD). PR, PW, PT refer to ProverQA, ProofWriter and ProntoQA datasets. Model $A \rightarrow$ Model $B$ refers to teacher-student pairs in OPCD, and dataset $X \rightarrow$ dataset $Y$ refers to OOD performance trained on dataset $X$ and evaluated on dataset $Y$. The error bars denote $\pm 1$ standard error.}
+    \label{fig:placeholder}
+\end{figure}
+
+\textbf{Gold privilege helps in-domain but hurts OOD.} Our experiments indicate that using gold FOL as privilege generally improves student's in-domain performance but hurts OOD performance, aligning with existing OPCD results in math and science.
+
+\textbf{Instruction privilege helps in-domain while avoiding most OOD degradation.} We identify formatting problems the student makes on training sets, and design generic formatting instructions as teacher privileges. Shown in Figure \ref{fig:placeholder}, our instructions outperform gold in most OOD settings (7 out of 8) and have similar performances compared to gold in-domain (5 out of 8) \footnote{We give explanations for why gold dominates in-domain ProntoQA in Section \ref{sec: experimental results}: ProntoQA is cleaner in formatting so formatting instructions are less useful.}. Our instructions are simply a few sentences that only contain a specific formatting instruction (e.g. ``translating XOR relationship to $\oplus$"). Compared to gold privileges that need to contain the correct FOL formulas for each problem, our instructions contain much less information, and are applied uniformly to every single problem. These improvements indicate that simple instructions targeting source and target datasets can be well internalized by OPCD, and we can use much less information in privileges to obtain better training results.
+
+
+
+
+\section{Preliminaries}
+
+In this section, we will explain the basics of context distillation and autoformalization. Throughout, we will use $\theta_T$ to denote the teacher distribution, $\theta_S$ to denote the student distribution, $x$ to denote the prompt and $y$ to denote the output. $\KL$ is the KL divergence.
+
+
+
+\subsection{Knowledge Distillation for LLMs}
+
+Knowledge distillation \citep{44873, kim-rush-2016-sequence, DBLP:journals/corr/abs-1910-01108} lets the student mimic the teacher's behavior by optimizing towards the teacher's soft probability distribution at any given sequence. In particular, given a base input or prompt $x$ and a reference output sequence $y$, the loss (average per-token KL divergence) is defined as
+\[
+\mathcal{L}_{\textup{KD}}(\theta_T,\theta_S,x,y) = \frac{1}{|y|}\sum_{i=1}^{|y|} \KL(\theta_T(\cdot|x,y_{<i})||\theta_S(\cdot|x,y_{<i})).
+\] In off-policy knowledge distillation, $y$ is generated by the teacher $y \sim \theta_T(\cdot|x)$. However, since $\theta_T$ and $\theta_S$ are different distributions, it is possible that the student encounters partial sequences that are not usually encountered by the teacher, resulting in under-performance as the student has not been trained on such partial sequences. On-policy distillation is designed to navigate this problem: $y \sim \theta_S(\cdot|x)$ is now chosen from student's own distribution such that the teacher can correct the student's mistakes at the student's own traces.
+
+\subsection{Context Distillation for LLMs}
+\label{sec: context distillation for LLMs}
+
+Context distillation (CD) provides the teacher with special privilege $c$ that is embedded in the prompt. For example, $c$ could be the gold demonstration or label, and standard knowledge distillation is when $c = \emptyset$. Consequently, the teacher's distribution becomes $\theta_T(\cdot |c,x,y_{<i})$, and we minimize the KL divergence between privileged teacher's distribution and student distribution. For standard off-policy context distillation, the loss thus becomes
+\[
+\mathcal{L}_{\textup{off}}(\theta_T,\theta_S,x) = \E_{y \sim \theta_T(\cdot|c,x)}\Big[\frac{1}{|y|}\sum_{i=1}^{|y|}\KL(\theta_T(\cdot|c,x,y_{<i})||\theta_S(\cdot|x,y_{<i}))\Big].
+\] For OPCD, $y$ is sampled from student distribution, and the loss is (notice that the only difference is the distribution of $y$ under expectation)
+\[
+\mathcal{L}_{\textup{on}}(\theta_T,\theta_S,x) = \E_{y \sim \theta_S(\cdot|x)}\Big[\frac{1}{|y|}\sum_{i=1}^{|y|}D_{\textup{KL}}(\theta_T(\cdot|c,x,y_{<i})||\theta_S(\cdot|x,y_{<i}))\Big].
+\] When the teacher and student are the same model, OPCD becomes On-Policy Self-Distillation (OPSD). 
+
+\subsection{Autoformalization}
+\label{sec: autoformalization}
+
+Autoformalization is the task of translating natural language to some formal targets. In this paper, we focus on first-order logic (FOL), which is the standard target for logical reasoning. Each sample in the dataset contains a set of premises and a question, and the model translates all of them into FOL formulas. The Vampire solver \citep{kovacs2013vampire} takes in the FOL translation and returns the verdict to the question (see Figure \ref{fig: opcd} for an example of training students on autoformalization using OPCD). 
+
+\begin{figure}[t]
+\begin{center}
+    \includegraphics[width=\linewidth]{figures/opcd_autoformal.pdf}
+\end{center}
+\caption{Illustration of training students on autoformalization with OPCD. Standard OPD uses no privilege in the teacher, and standard OPCD uses gold FOL. This paper studies using different types of formatting instructions as privileges.}
+\label{fig: opcd}
+\end{figure}
+
+Note that a model can make many mistakes during translation. For example, it might forget to close a parenthesis, translate the same predicate to different names that the solver cannot recognize (\emph{like} and \emph{likes} are lexically identical, but a solver does not know and will identify them as separate predicates), or hallucinate a premise that never exists. Figure \ref{fig: opcd} illustrates the failure mode where $\forall$ is dropped in the translation. All these errors could make the solver output the wrong verdict.
+
+\section{Why Autoformalization is ideal for our goals}
+\label{sec: why autoformalization}
+
+Autoformalization is well suited to studying \emph{what makes a good privilege} because it
+pairs an objective verifier with a rich, decomposable privilege space. First, correctness is
+decided by a symbolic solver (e.g. Vampire, z3) rather than a noisy judge: every rollout yields a discrete
+\textsc{True}/\textsc{False}/\textsc{Unknown} verdict. Second, the failure modes are \emph{discrete and diagnosable}: a formula
+is unparseable, drops a $\forall$, mistranslates an XOR, or names one concept two ways, so we can attribute each wrong verdict to a specific cause and write a several-line instruction that targets it (see Figure \ref{fig:errortypes} below for examples). In free-form generation (e.g. math and science) these errors are
+entangled and hard to isolate. Third, the \emph{same} formatting rules govern all three datasets (and likely to all other logical datasets in autoformalization tasks), so we can construct source$\to$target pairs whose
+correct privilege is \emph{known to be shared} and directly measure whether a privilege transfers, exactly the property that separates a reusable instruction from instance-specific gold. Finally, both privilege types arise naturally within the same task (a gold FOL formula per instance
+vs.\ a dataset-level formatting rule), enabling a clean, controlled head-to-head under identical training and evaluation. 
+
+
+
+
+\section{Experimental Setup}
+\label{sec: experimental setup}
+
+Our goal is to evaluate how teacher privileges in OPCD affect training in autoformalization. The training objectives for both can be found at Section \ref{sec: context distillation for LLMs}, and the autoformalization task is introduced in Section \ref{sec: autoformalization}. For comparison, we also conduct experiments for off-policy CD and direct question-answering on the same datasets. In direct question-answering experiments, the privilege is the gold verdict (\textsc{True}/\textsc{False}/\textsc{Unknown}). The system prompts that we use can be found in Appendix \ref{sec: system prompts}.
+
+\textbf{Models.} We experiment with the Qwen3-Thinking family \citep{qwen3} and the Olmo3-Thinking family \citep{olmo2026olmo3}. For Qwen3 family, the student is Qwen3-1.7B and the teacher has two scales: Qwen3-4B and Qwen3-8B. For Olmo3 family, the student is Olmo3-7B and the teacher is Olmo3-32B.
+
+\textbf{Datasets.} For training and evaluation data, we use ProverQA \citep{qi2025large}, ProofWriter \citep{tafjord-etal-2021-proofwriter} and ProntoQA \citep{PrOntoQA} datasets for autoformalization and direct question-answering. These three datasets are all standard benchmarks for logical reasoning. We use the gold FOL formulas provided in ProverQA dataset for autoformalization tasks, deterministic regex converters to generate the gold FOL formulas for ProofWriter and ProntoQA, and gold verdict in all datasets for direct question-answering. 
+
+\textbf{Evaluation metrics.} We use average@8 and pass$^4$ verdict accuracy as our main evaluation metrics in both the autoformalization-solver pipeline and direct question-answering. The model is trained once, and the evaluation on a trained model is performed eight times with different random seeds. Average@8 is the percentage of rollouts that give the correct verdict among all $300 \times 8 = 2400$ rollouts, and pass$^4$ is the average, over all test problems, of $\binom{c}{4}\big/\binom{8}{4}$, where $c \in \{0,1,\dots,8\}$ is the number of correct rollouts among the $8$ for that problem. Pass$^4$ rewards \emph{consistency} and grows steeply with $c$ (e.g.\ $c=8,6,4$ contribute $1.0$, $0.21$, and $0.014$, and $c<4$ contributes $0$), making it a stricter measure of whether a model \emph{reliably}, rather than only occasionally, produces the correct answer. Pass$^k$ has been used extensively to evaluate LLMs and agents \citep{yao2024tau, anonymous2026sequentprover}.
+
+\textbf{Implementation details.} For all datasets we use 1200 training samples and 300 evaluation samples. We set maximum length in training and generation consistently to avoid most truncation effects. For distillation, we use full vocabulary logit distillation with forward KL divergence without clipping. Rollouts and evaluation use temperature 0.7. All experiments are conducted on H100 GPUs with LoRA \citep{hu2022lora}. Full experimental details can be found in Appendix \ref{sec: experimental details}.
+
+\section{Experimental Results}
+\label{sec: experimental results}
+
+
+\subsection{Gold FOL Privilege Improves Verdict Accuracy}
+
+\begin{table}[t]
+\caption{Autoformalization results on ProverQA, ProofWriter and
+ProntoQA. Numbers in parentheses indicate the change of accuracy when gold FOL is added to the teacher prompt as privilege.}
+\label{tab:autoformalization}
+\vspace{1ex}
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l cc cc cc}
+\toprule
+& \multicolumn{2}{c}{ProverQA}
+& \multicolumn{2}{c}{ProofWriter}
+& \multicolumn{2}{c}{ProntoQA} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& avg@8 & pass$^4$
+& avg@8 & pass$^4$
+& avg@8 & pass$^4$ \\
+\midrule
+Base (no distillation)
+& \avgnum{53.3}{} & \avgnum{22.5}{}
+& \avgnum{56.7}{} & \avgnum{28.9}{}
+& \avgnum{67.0}{} & \avgnum{42.5}{} \\
+OPSD (temp=1.0)
+& \avgnum{53.4}{} & \avgnum{22.4}{}
+& \avgnum{54.7}{} & \avgnum{25.9}{}
+& \avgnum{67.2}{} & \avgnum{43.3}{} \\
+\midrule
+\multicolumn{7}{l}{\textit{Teacher: Qwen3-4B}} \\
+CD
+& \avgnum{58.7}{} & \avgnum{28.0}{}
+& \avgnum{73.5}{} & \avgnum{40.8}{}
+& \avgnum{90.1}{} & \avgnum{73.2}{} \\
+CD with gold
+& \avgnum{\textbf{68.4}}{\textcolor{red}{(+9.7)}}
+& \avgnum{\textbf{42.7}}{\textcolor{red}{(+14.7)}}
+& \avgnum{81.0}{\textcolor{red}{(+7.5)}}
+& \avgnum{51.4}{\textcolor{red}{(+10.6)}}
+& \avgnum{90.4}{\textcolor{red}{(+0.3)}}
+& \avgnum{71.5}{(-1.7)} \\
+OPCD
+& \avgnum{62.3}{} & \avgnum{33.2}{}
+& \avgnum{79.8}{} & \avgnum{53.2}{}
+& \avgnum{93.9}{} & \avgnum{82.5}{} \\
+OPCD with gold
+& \avgnum{66.0}{\textcolor{red}{(+3.7)}}
+& \avgnum{42.0}{\textcolor{red}{(+8.8)}}
+& \avgnum{\textbf{83.3}}{\textcolor{red}{(+3.5)}}
+& \avgnum{\textbf{58.2}}{\textcolor{red}{(+5.0)}}
+& \avgnum{\textbf{96.7}}{\textcolor{red}{(+2.8)}}
+& \avgnum{\textbf{89.1}}{\textcolor{red}{(+6.6)}} \\
+\midrule
+\multicolumn{7}{l}{\textit{Teacher: Qwen3-8B}} \\
+CD
+& \avgnum{65.5}{} & \avgnum{39.9}{}
+& \avgnum{87.7}{} & \avgnum{69.8}{}
+& \avgnum{90.9}{} & \avgnum{77.3}{} \\
+CD with gold
+& \avgnum{68.0}{\textcolor{red}{(+2.5)}}
+& \avgnum{41.8}{\textcolor{red}{(+1.9)}}
+& \avgnum{87.6}{(-0.1)}
+& \avgnum{67.7}{(-2.1)}
+& \avgnum{95.1}{\textcolor{red}{(+4.2)}}
+& \avgnum{84.2}{\textcolor{red}{(+6.9)}} \\
+OPCD
+& \avgnum{66.2}{} & \avgnum{43.8}{}
+& \avgnum{\textbf{91.0}}{}
+& \avgnum{\textbf{76.3}}{}
+& \avgnum{91.7}{} & \avgnum{79.4}{} \\
+OPCD with gold
+& \avgnum{\textbf{69.4}}{\textcolor{red}{(+3.2)}}
+& \avgnum{\textbf{47.0}}{\textcolor{red}{(+3.2)}}
+& \avgnum{89.0}{(-2.0)}
+& \avgnum{73.6}{(-2.7)}
+& \avgnum{\textbf{96.3}}{\textcolor{red}{(+4.6)}}
+& \avgnum{\textbf{89.0}}{\textcolor{red}{(+9.6)}} \\
+\bottomrule
+\end{tabular}%
+}
+\par\vspace{-12pt}
+\end{table}
+
+
+
+Table \ref{tab:autoformalization} reports the Qwen3 results for autoformalization on ProverQA, ProofWriter and ProntoQA when $c = \emptyset$ and the gold FOL. We evaluate base student (Qwen3-1.7B) as a baseline, and perform self-distillation with no privilege using a different temperature (1.0) to exclude distillation effects. We can see from the table that gold privilege consistently helps with distillation for both CD and OPCD. When teacher is Qwen3-4B, adding gold privilege to the teacher improves the pass$^4$ accuracy by $+8.8,+5.0,+6.6$ across three datasets in OPCD. 
+
+\begin{table}[t]
+\caption{Direct question-answering results on three benchmarks. Numbers in parentheses indicate the change of accuracy when gold verdict is added to the teacher prompt as privilege.}
+\label{tab:directqa}
+\vspace{1ex}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{l cc cc cc}
+\toprule
+& \multicolumn{2}{c}{ProverQA}
+& \multicolumn{2}{c}{ProofWriter}
+& \multicolumn{2}{c}{ProntoQA} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+& average@8 & pass$^4$
+& average@8 & pass$^4$
+& average@8 & pass$^4$ \\
+\midrule
+\multicolumn{7}{l}{\textit{Qwen3-1.7B, no distillation}} \\
+Base
+& \avgnum{78.5}{} & \avgnum{64.7}{}
+& \avgnum{79.0}{} & \avgnum{69.6}{}
+& \avgnum{82.8}{} & \avgnum{68.0}{} \\
+\midrule
+\multicolumn{7}{l}{\textit{Teacher: Qwen3-4B}} \\
+CD
+& \avgnum{84.2}{} & \avgnum{70.9}{}
+& \avgnum{78.0}{} & \avgnum{63.2}{}
+& \avgnum{85.9}{} & \avgnum{67.4}{} \\
+CD with verdict
+& \avgnum{85.4}{\textcolor{red}{(+1.2)}}
+& \avgnum{72.1}{\textcolor{red}{(+1.2)}}
+& \avgnum{78.2}{\textcolor{red}{(+0.2)}}
+& \avgnum{61.2}{(-2.0)}
+& \avgnum{85.3}{(-0.6)}
+& \avgnum{65.3}{(-2.1)} \\
+OPCD
+& \avgnum{85.8}{} & \avgnum{75.3}{}
+& \avgnum{81.5}{} & \avgnum{70.6}{}
+& \avgnum{\textbf{93.5}}{}
+& \avgnum{\textbf{82.1}}{} \\
+OPCD with verdict
+& \avgnum{\textbf{86.2}}{\textcolor{red}{(+0.4)}}
+& \avgnum{\textbf{75.4}}{\textcolor{red}{(+0.1)}}
+& \avgnum{\textbf{82.1}}{\textcolor{red}{(+0.6)}}
+& \avgnum{\textbf{74.0}}{\textcolor{red}{(+3.4)}}
+& \avgnum{\textbf{93.5}}{(+0.0)}
+& \avgnum{\textbf{82.1}}{(+0.0)} \\
+\midrule
+\multicolumn{7}{l}{\textit{Teacher: Qwen3-8B}} \\
+CD
+& \avgnum{84.7}{} & \avgnum{71.8}{}
+& \avgnum{82.8}{} & \avgnum{72.7}{}
+& \avgnum{96.6}{} & \avgnum{91.0}{} \\
+CD with verdict
+& \avgnum{86.0}{\textcolor{red}{(+1.3)}}
+& \avgnum{74.1}{\textcolor{red}{(+2.3)}}
+& \avgnum{83.4}{\textcolor{red}{(+0.6)}}
+& \avgnum{72.5}{(-0.2)}
+& \avgnum{97.2}{\textcolor{red}{(+0.6)}}
+& \avgnum{91.2}{\textcolor{red}{(+0.2)}} \\
+OPCD
+& \avgnum{86.8}{}
+& \avgnum{\textbf{77.9}}{}
+& \avgnum{\textbf{85.5}}{}
+& \avgnum{\textbf{78.1}}{}
+& \avgnum{\textbf{97.9}}{}
+& \avgnum{\textbf{95.3}}{} \\
+OPCD with verdict
+& \avgnum{\textbf{87.4}}{\textcolor{red}{(+0.6)}}
+& \avgnum{76.7}{(-1.2)}
+& \avgnum{85.4}{(-0.1)}
+& \avgnum{77.1}{(-1.0)}
+& \avgnum{97.8}{(-0.1)}
+& \avgnum{94.8}{(-0.5)} \\
+\bottomrule
+\end{tabular}%
+}
+% \par\vspace{-2pt}
+\end{table}
+
+For comparison, Table \ref{tab:directqa} reports CD and OPCD results on direct question-answering tasks on ProverQA, ProofWriter and ProntoQA. Both CD and OPCD still improve direct question-answering capabilities, but verdict privilege has almost no effect on improving the accuracy on all datasets.
+
+Additionally, OPCD dominates CD (best performing method, with or without gold) for both autoformalization and direct question-answering. In ProofWriter autoformalization task, OPCD achieves $58.2$ pass$^4$ accuracy compared to CD's $51.4$ when teacher is Qwen3-4B, and achieves $76.3$ pass$^4$ accuracy compared to CD's $69.8$ when teacher is Qwen3-8B. In ProntoQA autoformalization task, the gap is substantial as well: $89.1$ compared to $73.2$ for Qwen3-4B teacher and $89.0$ compared to $84.2$ for Qwen3-8B teacher. In direct question-answering task, OPCD's lead is even larger.
+
+
+% \subsection{Pass\^{}4 Metric Favors OPCD}
+
+% In both Table \ref{tab:autoformalization} and \ref{tab:directqa} we observe that the gap between OPCD and CD on pass$^4$ is larger than on average@8. In Table \ref{tab:autoformalization}, the average accuracy shift from CD to its OPCD counterpart is $-0.11$ on average@8 but $+2.13$ on pass$^4$. On ProofWriter it is $+1.69$ on average@8 and $+4.4$ on pass$^4$. OPCD achieving larger pass$^4$ gains suggests training with OPCD gains more consistency.
+
+
+
+% \subsection{OPCD Scales Better when Teacher is Larger}
+
+% For self-distillation (teacher is Qwen3-1.7B), Table \ref{tab:autoformalization} and \ref{tab:directqa} show that CD is on-bar with OPCD in both autoformalization and direct question-answering. In autoformalization, CD with gold FOL privilege achieves the best performance on both datasets at both metrics. However, when teacher is larger (Qwen3-4B, 8B and 14B), OPCD consistently outperforms CD with or without gold FOL privilege: when the teacher is Qwen3-4B without gold information, OPCD leads CD by 12.4 in ProofWriter pass$^4$ accuracy. The same phenomenon can be seen in direct question-answering, although the gaps are smaller.
+
+
+\subsection{Formatting Errors are the Problem}
+
+We analyze the rollouts that a Qwen3-1.7B model produce on training sets to understand what type of mistakes the student makes. We find out that formatting errors are the major errors, and Figure \ref{fig:errortypes} shows all major formatting error types that we find might be responsible for the wrong verdicts. We observe that many such formatting problems are incorrect translations of connectives and quantifiers, which makes gold FOL a natural candidate to fix them (having a gold FOL demonstration lets the model know how to produce correctly-formatted and parseable FOL formulas). Table \ref{tab:errordecomp-1p7b} reports the error percentages of Qwen3-1.7B on all training sets before any training. It is clear that different datasets have different formatting problems.
+
+\textbf{ProverQA.} Generally suffers from various formatting problems. In particular, XOR$\rightarrow \lor$ (translating XOR relationship to $\lor$) is the most common mistake that Qwen3-1.7B base model makes, while it also has big unparseable, $\forall$-drop and $\forall$-scope problems.
+    
+\textbf{ProofWriter.} ProofWriter also suffers from various formatting problems which are similar to ProverQA. However, ProofWriter does not have any XOR relationship, so there is no XOR $\rightarrow \lor$ problem in ProofWriter. Dropping $\forall$ is the most common mistake.
+    
+\textbf{ProntoQA.} The cleanest dataset in terms of formatting problems. Similar to ProofWriter, ProntoQA also does not have any XOR relationship. Dropping $\forall$ and coref-split (translating the same concept into different predicate names so Vampire solver could not identify) are the major problems in terms of formatting. However, ProntoQA suffers the most from semantic problems compared to the other two datasets, meaning that the FOL formulas produced by Qwen3-1.7B model do not have the correct semantic meaning as the natural language.
+    
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/errortypes.pdf}
+\caption{Description of all formatting errors and their corresponding instructions. Note that a single rollout could exhibit multiple formatting errors.}
+\label{fig:errortypes}
+\par\vspace{-15pt}
+\end{figure}
+
+\begin{table}[t]
+\caption{Error decomposition for the Qwen3-1.7B student, across all three datasets. The numbers are the percentage of rollouts in the training set that contains a specific type of error. Red denotes the most common problems for each dataset and blue denotes the semantic problem for ProntoQA.}
+\label{tab:errordecomp-1p7b}
+\vspace{1ex}
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l cccccc}
+\toprule
+Dataset & Unparseable & XOR$\to \lor$ & $\forall$-drop & $\forall$-scope & Coref-split & Semantic \\
+\midrule
+ProverQA    & 12.5 & \textcolor{red}{30.9} & 14.3 &  7.1 & 2.8 &  2.8 \\
+ProofWriter &  8.3 &  0.0 & \textcolor{red}{28.6} & 10.9 & 0.8 &  1.0 \\
+ProntoQA    &  4.5 &  0.0 & \textcolor{red}{11.9} &  0.4 & 8.2 & \textcolor{blue}{10.7} \\
+\bottomrule
+\end{tabular}
+\par\vspace{-15pt}
+\end{table}
+
+
+
+
+\subsection{Formatting Instructions as Privilege}
+
+We use formatting instructions as privileges in OPCD and compare them with using gold FOL (see Figure \ref{fig:errortypes} for instructions we use). These formatting instructions do not provide any demonstration of what gold FOL should look like for any specific instance, but they inform the teacher specific rules that they should follow when generating the final FOL. Each instruction only contains a single piece of information that is generic to all problems in all datasets, so it contains much less information compared to instance-specific gold FOL formulas. 
+
+As a baseline, we first embed these instructions directly into the prompts to Qwen3-1.7B. Table \ref{tab:direct-prompting} contains the changes when we add the privileges directly into the student prompts. Since gold privilege already contains the answers, adding them into the student prompt gives a substantial improvement overall. However, in-prompt formatting instructions give almost no improvement, and hurt model performance in many cases.
+
+\begin{table}[t]
+\caption{Direct-prompting with in-prompt privileges for Qwen3-1.7B (no training): avg@8 and pass$^4$ changes are shown.}
+\label{tab:direct-prompting}
+\vspace{1ex}
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1}
+\begin{tabular}{@{}l c c c c c c@{}}
+\toprule
+Dataset & Gold & Unparseable & XOR
+& $\forall$-drop & $\forall$-scope & Coref \\
+\midrule
+ProverQA
+& +36.9 / +53.8
+& -3.4 / -6.2
+& +0.7 / +0.3
+& -7.1 / -8.4
+& -1.1 / -1.6
+& -2.4 / -2.0 \\
+ProofWriter
+& +35.0 / +51.3
+& -3.8 / -5.6
+& -1.5 / -3.3
+& +8.1 / +0.0
+& -4.3 / -6.7
+& -4.1 / -7.5 \\
+ProntoQA
+& +24.5 / +30.2
+& -3.7 / -0.8
+& -0.2 / +0.9
+& -0.3 / -2.7
+& -2.5 / +1.1
+& -1.8 / -0.1 \\
+\bottomrule
+\end{tabular}
+
+\end{table}
+
+Table \ref{tab:indomain-p4-opcd} reports the pass$^4$ improvement on ProverQA, ProofWriter and ProntoQA of using these formatting instructions as privileges in OPCD compared to not having any privilege. We can see from table that for ProverQA and ProofWriter, the best instructions dominate gold: Coref-split instruction achieves $+13.0$ and $+3.3$ compared to gold's $+8.8$ and $3.2$ on ProverQA and $\forall$-drop instruction achieves $+17.1$ and $+3.0$ compared to gold's $+5.0$ and $-2.7$ on ProofWriter. On ProntoQA, gold dominates all instructions because as we have seen in Table \ref{tab:errordecomp-1p7b}, ProntoQA is the cleanest dataset with much fewer formatting errors but much higher semantic errors.
+
+
+\begin{table}[t]
+\caption{In-distribution pass$^4$ improvement over no-privilege
+(base) OPCD. Teachers are Qwen3-4B and Qwen3-8B and student is
+Qwen3-1.7B.}
+\label{tab:indomain-p4-opcd}
+\vspace{1ex}
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1}
+\begin{tabular}{ll@{\hspace{1.5em}}c@{\hspace{1.5em}}cccccc@{\hspace{1.5em}}c}
+\toprule
+Dataset & Teacher & +Gold & +Unpars & +XOR
+& +$\forall$-drop & +$\forall$-scope & +Coref & Avg & Best \\
+\midrule
+\multirow{2}{*}{ProverQA}
+ & 4B & +8.8 & +9.2 & +5.7 & +0.6 & +5.3
+ & \textbf{+13.0} & +6.8 & \textbf{46.2} \\
+ & 8B & +3.2 & +2.9 & \textbf{+3.9} & -3.1 & +0.3
+ & +3.3 & +1.5 & \textbf{47.7} \\
+\midrule
+\multirow{2}{*}{ProofWriter}
+ & 4B & +5.0 & +5.7 & +1.2 & \textbf{+17.1} & +0.9
+ & +0.5 & +5.1 & \textbf{70.3} \\
+ & 8B & -2.7 & +2.0 & +2.0 & \textbf{+3.0} & -0.7
+ & -4.8 & +0.3 & \textbf{79.3} \\
+\midrule
+\multirow{2}{*}{ProntoQA}
+ & 4B & \textbf{+6.6} & +1.1 & -0.5 & -1.1 & -3.0
+ & -15.9 & -3.9 & \textbf{89.1} \\
+ & 8B & \textbf{+9.6} & +0.2 & -1.5 & -1.8 & -3.6
+ & -4.1 & -2.2 & \textbf{89.0} \\
+\bottomrule
+\end{tabular}
+\par\vspace{-12pt}
+\end{table}
+
+We also look at the error percentage change after training (Qwen3-4B teacher) in Table \ref{tab:errordecomp-delta}. Gold privilege generally reduces formatting errors in eval samples, but surprisingly increases semantic problems ($+3.7,+3.2$ for ProverQA and ProofWriter), and some formatting errors ($+12.6$ for Coref in ProverQA). Our instructions avoid these problems in general. A complete table including Qwen3-8B teacher can be found in Appendix \ref{sec: complete error table}.
+
+\begin{table}[t]
+\caption{Change (percentage points) in the error decomposition after OPCD with the Qwen3-4B teacher, relative to the no-privilege Qwen3-1.7B student (Table~\ref{tab:errordecomp-1p7b}).}
+\label{tab:errordecomp-delta}
+\vspace{1ex}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1}
+\begin{tabular}{@{}l l@{\hspace{1.5em}}c@{\hspace{1.5em}}cccccc@{}}
+\toprule
+Data & Priv. & Acc\,$\uparrow$ & Unp.\,$\downarrow$ & XOR\,$\downarrow$ & $\forall$drop\,$\downarrow$ & $\forall$scp\,$\downarrow$ & Coref\,$\downarrow$ & Sem\,$\downarrow$ \\
+\midrule
+\multirow{3}{*}{ProverQA} & None & +9.0 & -4.5 & -4.9 & -5.8 & +4.0 & +1.0 & -0.5 \\
+ & +Gold & +12.7 & -7.0 & -20.6 & -11.4 & +2.5 & +12.6 & +3.7 \\
+ & +Coref & \textbf{+14.1} & -8.1 & -5.5 & -5.1 & +3.7 & +1.4 & -1.0 \\
+\midrule
+\multirow{3}{*}{ProofWriter} & None & +23.1 & -6.5 & 0.0 & -12.4 & -3.7 & -0.6 & -0.8 \\
+ & +Gold & +26.6 & -2.4 & 0.0 & -25.7 & -6.0 & -0.5 & +3.2 \\
+ & +$\forall$drop & \textbf{+32.1} & -6.6 & 0.0 & -21.9 & -2.9 & -0.6 & -0.8 \\
+\midrule
+\multirow{3}{*}{ProntoQA} & None & +26.9 & -3.5 & 0.0 & -9.8 & -0.4 & -7.8 & -8.0 \\
+ & +Gold & \textbf{+29.8} & -4.0 & 0.0 & -9.9 & -0.4 & -7.9 & -10.2 \\
+ & +Unp. & +27.8 & -3.3 & 0.0 & -10.7 & -0.4 & -7.7 & -8.3 \\
+\bottomrule
+\end{tabular}
+\par\vspace{-12pt}
+\end{table}
+
+
+
+
+To prove the generalizability of our instructions, we use the best performing instruction on ProverQA (coref-split) and ProofWriter ($\forall$-drop) and compare them against gold in Olmo3 models, using Olmo3-7B thinking as the student and Olmo3-32B thinking as the teacher. Table \ref{tab:olmo-crossfamily-grid} reports the Olmo3 results. For both ProverQA and ProofWriter, matching instruction obtains a slightly better performance compared to gold in-domain ($+4.7$ on ProverQA and $+18.0$ on ProofWriter compared to gold's $+0.7$ and $+17.3$). 
+
+\begin{table}[t]
+\caption{In-distribution and OOD pass$^4$ improvement over no privilege OPCD. Teacher is Olmo-32B-Thinking and student is Olmo-7B-Thinking.}
+\label{tab:olmo-crossfamily-grid}
+\vspace{1ex}
+\centering\small
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1}
+\begin{tabular}{l l c c c c c c}
+\toprule
+\multicolumn{2}{l}{} & \multicolumn{2}{c}{ProverQA} & \multicolumn{2}{c}{ProofWriter} & \multicolumn{2}{c}{ProntoQA} \\
+\cmidrule(lr){3-4} \cmidrule(lr){5-6} \cmidrule(lr){7-8}
+Trained on & Privilege & avg@8 & pass$^4$ & avg@8 & pass$^4$ & avg@8 & pass$^4$ \\
+\midrule
+\multirow{2}{*}{ProverQA}
+ & +Gold           & +2.3 & +0.7 & -3.2 & -8.7 & -12.6 & -12.5 \\
+ & +Coref          & \textbf{+4.2} & \textbf{+4.7} & \textbf{+2.8} & \textbf{+7.9} & \textbf{-0.9} & \textbf{-1.3} \\
+\midrule
+\multirow{2}{*}{ProofWriter}
+ & +Gold           & -4.6 & -10.0 & +6.6 & +17.3 & -0.6 & -1.0 \\
+ & +$\forall$-drop & \textbf{+3.4} & \textbf{+6.4} & \textbf{+7.2} & \textbf{+18.0} & \textbf{+3.7} & \textbf{+5.9} \\
+\bottomrule
+\end{tabular}
+\par\vspace{-12pt}
+\end{table}
+
+
+
+\subsection{Out-Of-Domain Formatting Instruction Transferring}
+
+
+Table \ref{tab:ood-p4-opcd} reports the out-of-domain performance of using formatting instructions as privilege during training. Gold does not achieve the best OOD performance in every single row, and there is always a formatting instruction that outperforms gold. In 5 out of 6 cases (except ProverQA$\rightarrow$ProofWriter), gold degrades model performance by a large margin; on the other hand, even the average instructions do not suffer from such degradation. 
+
+We have seen in Table \ref{tab:indomain-p4-opcd} that Coref-split instruction is the best for in-domain ProverQA. For ProofWriter$\rightarrow$ProverQA (ProntoQA$\rightarrow$ProverQA), coref-split instruction obtains $+4.4(+3.3)$ and $-0.9(+4.2)$ respectively and it is still the best instruction overall for OOD on ProverQA. For ProofWriter, $\forall$-drop instruction exhibits a clear win in Table \ref{tab:indomain-p4-opcd}, and it is also the clear winner here for ProverQA$\rightarrow$ProofWriter (ProntoQA$\rightarrow$ProofWriter) as it obtains $+14.5(+7.2)$ and $+8.1(+0.2)$ respectively. Finally, gold privilege performs the best on ProntoQA in-domain but it degrades the model performance OOD: for Qwen3-4B (Qwen3-8B) teacher, $-5.5(-7.6)$ for ProverQA$\rightarrow$ProntoQA and $-6.2(-8.9)$ for ProofWriter$\rightarrow$ProntoQA. Unparseable instruction performs the best overall on these two OOD evaluations. 
+
+Finally, Table \ref{tab:olmo-crossfamily-grid} reports OOD performance given the best in-domain performing instruction for ProverQA and ProofWriter. The best performing instruction (coref-split for ProverQA and $\forall$-drop for ProofWriter) outperforms gold in both OOD eval datasets and under both metrics. Similar to Qwen3 runs, instructions do not suffer from performance degradation when trained on one dataset and evaluated on another. 
+
+
+
+
+
+
+
+\section{Related Work}
+
+\textbf{Privilege Design in  Context Distillation.} Context Distillation \citep{2021arXiv211200861A, 2022arXiv220915189S, choi-etal-2023-fixed, caccia2025trainingplugnplayknowledgemodules} is an effective way to transfer knowledge from a teacher to a student without changing teacher's weights. There have been many studies that explore context (privilege) design such as experiential knowledge \citep{2026arXiv260212275Y}, query-specific demonstrations \citep{shenfeld2026selfdistillation}, few-shot examples \citep{yang-etal-2024-self} and split contexts \citep{padmanabhan2026updating}. This work uses autoformalization as a testbed to study privilege design, and we design specific formatting instruction privileges to understand whether they are more transferrable compared to instance-specific gold.
+
+\textbf{On-Policy (Self) Distillation.} On-Policy Distillation (OPD) was designed to mitigate the teacher-student distribution mismatch problem in training. Recent work has studied
+distillation in the context of policy \citep{2026arXiv260212275Y}, 
+sampling efficiency \citep{ge2026understandingonpolicydistillationlens} in OPD, self-distillation \citep{2026arXiv260118734Z, kim2026opsdcompressesrlvrteaches, hubotter2026reinforcement,penaloza2026privileged} and limitations in policy methods \citep{kaur2026rethinking, li2026demopsddisagreementmodulatedpolicyselfdistillation, jukić2026geometricselfdistillationreasoninggeneralization, wang2026tracedistillingmatterstokenrouted}. This work studies how to design privileges in On-Policy (Self) Distillation.
+
+\textbf{Autoformalization.} The autoformalization-solver pipeline has been well studied in the literature \citep{11229117}, and many prior studies have focus on fine-tuning language models to enable better autoformalization \citep{ICLR2025_3e592c57, thatikonda2026improvingsymbolictranslationlanguage,putra-etal-2026-nl2logic,bansal-etal-2025-robustness}, and most existing work uses off-policy methods. This work designs formatting instructions and use them to understand popular fine-tuning algorithms such as off-policy and on-policy distillation.
+
+\section{Discussions}
+We conducted an empirical study of privilege design in On-Policy Context Distillation, where we found that using instructions as privileges could improve student performance while avoiding OOD degradation caused by using gold privileges. The instructions we designed are generic and contain much less information than instance-specific gold privilege, suggesting that providing the teacher full answers might be less effective than providing the teacher a transferrable instruction that targets student's vulnerabilities. 
+
+\textbf{Future work.} This work focuses on autoformalization where the model translates natural language into first-order logic. We explain in Section \ref{sec: why autoformalization} why we believe autoformalization is an ideal testbed for understanding the use of privilege, but we believe this question could be studied in other domains as well. The privileges could look very different in other domains, and we hope our study can inform future work that generic instructions targeting student mistakes can boost training performance. One promising direction is to develop a framework to understand the effectiveness of different  privilege types in distillation, and their tradeoffs in terms of both in-domain and OOD performance.
+
+\begin{table}[t]
+\caption{Out-of-distribution transfer (OPCD): pass$^4$ improvement over no-privilege (base) distillation. Student is Qwen3-1.7B and teachers are Qwen3-4B and Qwen3-8B. PR, PW, PT represent ProverQA, ProofWriter and ProntoQA respectively.}
+\vspace{1ex}
+\label{tab:ood-p4-opcd}
+\centering\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1}
+\setlength{\aboverulesep}{0.4ex}\setlength{\belowrulesep}{0.5ex}
+\begin{tabular}{l l@{\hspace{10pt}}c@{\hspace{10pt}}cccccc@{\hspace{10pt}}c}
+\toprule
+Transfer & Teacher & +Gold & +Unpars & +XOR & +$\forall$-drop & +$\forall$-scope & +Coref & Avg & Best \\
+\midrule
+\multirow{2}{*}{PR$\to$PW}  & 4B & $+1.5$  & $+7.5$ & $+6.0$ & $\textbf{+14.5}$ & $+7.4$ & $+5.4$ & $+8.2$ & $\textbf{53.2}$ \\
+                                           & 8B & $+2.8$  & $+2.0$ & $+1.6$ & $\textbf{+7.2}$ & $-1.0$ & $-4.0$ & $+1.2$ & $\textbf{60.9}$ \\
+\midrule
+\multirow{2}{*}{PR$\to$PT}     & 4B & $-5.5$  & $+0.9$ & $+1.6$ & $\textbf{+5.2}$ & $+0.6$ & $+0.1$ & $+1.7$ & $\textbf{57.0}$ \\
+                                           & 8B & $-7.6$  & $\textbf{+2.9}$ & $-0.6$ & $-2.9$ & $-2.0$ & $-4.5$ & $-1.4$ & $\textbf{60.6}$ \\
+\midrule
+\multirow{2}{*}{PW$\to$PR}  & 4B & $-14.2$ & $+0.7$ & $-0.5$ & $+1.5$ & $+0.5$ & $\textbf{+4.4}$ & $+1.3$ & $\textbf{37.3}$ \\
+                                           & 8B & $-13.8$ & $+2.3$ & $-2.5$ & $+2.6$ & $-0.6$ & $\textbf{+3.3}$ & $+1.0$ & $\textbf{40.4}$ \\
+\midrule
+\multirow{2}{*}{PW$\to$PT}  & 4B & $-6.2$  & $+3.2$ & $+0.4$ & $\textbf{+3.7}$ & $+0.7$ & $-1.6$ & $+1.3$ & $\textbf{52.0}$ \\
+                                           & 8B & $-8.9$  & $\textbf{+3.6}$ & $-0.2$ & $-0.8$ & $+1.2$ & $-2.7$ & $+0.2$ & $\textbf{60.5}$ \\
+\midrule
+\multirow{2}{*}{PT$\to$PR}     & 4B & $-9.8$  & $\textbf{+1.5}$ & $-3.1$ & $-1.6$ & $-0.8$ & $-0.9$ & $-1.0$ & $\textbf{27.0}$ \\
+                                           & 8B & $-9.6$  & $-4.7$ & $-4.5$ & $-0.9$ & $-3.1$ & $\textbf{+4.2}$ & $-1.8$ & $\textbf{29.6}$ \\
+\midrule
+\multirow{2}{*}{PT$\to$PW}  & 4B & $-14.2$ & $+3.6$ & $-3.1$ & $\textbf{+8.1}$ & $+0.0$ & $-8.5$ & $+0.0$ & $\textbf{41.5}$ \\
+                                           & 8B & $-8.3$  & $\textbf{+1.9}$ & $-3.0$ & $+0.2$ & $-4.2$ & $-6.0$ & $-2.2$ & $\textbf{37.2}$ \\
+\bottomrule
+\end{tabular}
+\par\vspace{-12pt}
+\end{table}
+
+\newpage
+
+
+% \subsection*{AI use statement}
+
+
+% In this work, we used generative AI tools for generating the codebase for experiments (including converters that create labels for the datasets), implementing methods, supporting qualitative and thematic data analysis, interpreting results and generating images and tables in the paper. Additionally, we used generative AI tools for creating scientific images and figures. 
+% Helping develop theoretical models or conceptual frameworks, formulating mathematical claims, providing critical ingredients for proving mathematical claims, and assisting in the writing of proofs are not applicable to this work. We have reviewed all AI-assisted work. LLM-generated code has been tested for correctness by the authors, and LLM-generated texts have been checked manually by the authors to ensure they reflect the correct meanings. We take responsibility for the final content of this work,
+% including text, claims or artifacts produced with the aid of generative AI.
+
+% See the ICLR 2027 AI Policy for Authors for more details. This statement should
+% not be more than 1 page.
+
+% \subsection*{Ethics statement}
+
+% (This section is \textbf{recommended} and does not count toward the page limit.)
+
+% If authors feel that their paper submission raises questions regarding the Code
+% of Ethics, they are encouraged to include a paragraph of Ethics Statement (at
+% the end of the main text before references) to address potential concerns where
+% appropriate. Topics include, but are not limited to, studies that involve human
+% subjects, practices to data set releases, potentially harmful insights,
+% methodologies and applications, potential conflicts of interest and sponsorship,
+% discrimination/bias/fairness concerns, privacy and security issues, legal
+% compliance, and research integrity issues (e.g., IRB, documentation, research
+% ethics). This statement should not be more than 1 page.
+
+% \subsection*{Reproducibility statement}
+
+% Our experiments are reproducible: experiments are described in Section \ref{sec: experimental setup} and further details are described in Appendix \ref{sec: system prompts} and \ref{sec: experimental details}.
+
+% (This section is \textbf{recommended} and does not count toward the page limit.)
+
+% It is important that the work published in ICLR is reproducible. Authors are
+% strongly encouraged to include a paragraph-long Reproducibility Statement at the
+% end of the main text (before references) to discuss the efforts that have been
+% made to ensure reproducibility. This paragraph should not itself describe
+% details needed for reproducing the results, but rather reference the parts of
+% the main paper, appendix, and supplemental materials that will help with
+% reproducibility. For example, for novel models or algorithms, a link to an
+% anonymous downloadable source code can be submitted as supplementary materials;
+% for theoretical results, clear explanations of any assumptions and a complete
+% proof of the claims can be included in the appendix; for any datasets used in
+% the experiments, a complete description of the data processing steps can be
+% provided in the supplementary materials. Each of the above are examples of
+% things that can be referenced in the reproducibility statement.
+
+% \subsubsection*{Author Contributions}
+% If you'd like to, you may include  a section for author contributions as is done
+% in many journals. This is optional and at the discretion of the authors.
+
+% \subsubsection*{Acknowledgments}
+% Use unnumbered third level headings for the acknowledgments. All
+% acknowledgments, including those to funding agencies, go at the end of the paper.
+
+
+\bibliography{iclr2027_conference}
+\bibliographystyle{iclr2027_conference}
+
+\appendix
+\section{Appendix}
+
+\subsection{System Prompts}
+\label{sec: system prompts}
+\textbf{Prompts.} Students and the no-privilege teacher receive the prompt shown below: the
+ProverQA-style ``Is the following statement true, false, or uncertain?'' preamble is removed, so the model is asked to formalize a bare statement rather than to decide its truth (the solver decides truth). 
+
+\begin{tcolorbox}[colback=promptblue, colframe=blue!55!black, boxrule=0.5pt, arc=2pt,
+  left=6pt, right=6pt, top=4pt, bottom=4pt, fonttitle=\bfseries,
+  title={Prompt example in ProverQA}]
+\small
+\textbf{System.} You translate a natural-language logical-reasoning problem into a first-order
+logic (FOL) formalization. You are given PREMISES (context) and a STATEMENT (the question's claim).
+Produce FOL for each premise and for the statement. Think step by step about the predicates,
+entities, quantifiers, and connectives, then output one fenced \texttt{fol} code block: one FOL
+formula per premise (one per line), then a final line \texttt{$\vdash$ \textless conclusion-FOL\textgreater}
+giving the FOL of the STATEMENT. Use standard FOL syntax:
+$\forall\ \exists\ \land\ \lor\ \lnot\ \rightarrow\ \leftrightarrow\ \oplus$, predicates like
+\texttt{likes(Alice, Bob)}, constants capitalized. Do NOT decide whether the statement is
+true---a solver does that. Just translate faithfully.
+
+\medskip
+\textbf{User.} PREMISES: If Paloma is attentive to details, then she understands lighting and visualizes compositions.
+If someone understands lighting, then they may not necessarily compose framing well, and vice versa.
+Paloma either buys quality equipment or has a creative vision.
+If Paloma has a creative vision, then she either understands lighting or can edit images, but not both.
+If Paloma travels extensively and has a good camera, then she can become a professional photographer.
+Paloma is detail-oriented. [\emph{15 further premises omitted}]\\
+\textcolor{orange}{Privileges (e.g. The gold FOL is ...)}\\
+STATEMENT to formalize: Paloma travels extensively.\\
+Produce the FOL formalization (premise formulas, then \texttt{$\vdash$ conclusion}).
+\end{tcolorbox} 
+
+\subsection{Full Experimental Details}
+\label{sec: experimental details}
+
+  \begin{table}[H]
+
+    \caption{Hyperparameters.}
+    \vspace{2ex}
+  \label{app:tab:hp}
+  \centering \small
+  \setlength{\tabcolsep}{8pt}
+  \begin{tabular}{ll}
+  \toprule
+  \multicolumn{2}{l}{\textit{Optimization}} \\
+  Steps / checkpointing        & 400 steps, save every 50 (8 checkpoints) \\
+  Effective batch size         & 8 (per-device 1 $\times$ accum 1 $\times$ 8 GPUs) \\
+  Learning rate                & $5\times10^{-6}$ \\
+  Optimizer / parallelism      & DeepSpeed ZeRO, CPU optimizer offload (\texttt{cpu\_adam}), 8-way \\
+  Training data                & all 1200 rows, no correctness filtering (incorrect traces kept) \\
+  Seed                         & 1 (single training seed; 8 evaluation samples) \\
+  \midrule
+  \multicolumn{2}{l}{\textit{LoRA}} \\
+  Rank / $\alpha$              & 64 / 128 \\
+  Target modules              & all linear (\texttt{q,k,v,o,gate,up,down}) \\
+  \midrule
+  \multicolumn{2}{l}{\textit{Objective \& decoding}} \\
+  Divergence                  & forward KL, $\beta{=}0$, JSD-clipping off \\
+  Temperature                 & 0.7 (trace generation, on-policy rollout, and evaluation) \\
+  Token budget                & 8192 tokens, 16384 if more than $5\%$ are truncated \\
+  Prompt limits               & student $\leq$1536, teacher $\leq$12288 (fits the gold-privileged prompt) \\
+  \midrule
+  \multicolumn{2}{l}{\textit{Evaluation \& scoring}} \\
+  Samples per problem         & 8 (at $T{=}0.7$) \\
+  Checkpoint selection        & peak mean in-domain accuracy over the 8 samples; OOD on the peak only \\
+  Accuracy                    & avg@8 (mean correctness over the 8 samples) \\
+  pass$^4$                    & mean over problems of $\binom{c}{4}/\binom{8}{4}$, $c=\#$correct of 8 \\
+  \bottomrule
+  \end{tabular}
+  \end{table}
+
+\subsection{Complete Error Type Table}
+\label{sec: complete error table}
+
+\begin{table}[H]
+\caption{Change in the error decomposition after OPCD, relative to the no-privilege Qwen3-1.7B student on evaluation rollouts.}
+\label{tab:errordecomp-delta-complete}
+\vspace{1ex}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1}
+\setlength{\aboverulesep}{0.4ex}\setlength{\belowrulesep}{0.5ex}
+\begin{tabular}{@{}l l l@{\hspace{10pt}}c@{\hspace{10pt}}cccccc@{}}
+\toprule
+Data & Tch. & Priv. & Acc\,$\uparrow$ & Unp.\,$\downarrow$ & XOR\,$\downarrow$ & $\forall$drop\,$\downarrow$ & $\forall$scp\,$\downarrow$ & Coref\,$\downarrow$ & Sem\,$\downarrow$ \\
+\midrule
+\multirow{6}{*}{ProverQA} & \multirow{3}{*}{4B} & None & +9.0 & -4.5 & -4.9 & -5.8 & +4.0 & +1.0 & -0.5 \\
+ &  & +Gold & +12.7 & -7.0 & -20.6 & -11.4 & +2.5 & +12.6 & +3.7 \\
+ &  & +Coref & \textbf{+14.1} & -8.1 & -5.5 & -5.1 & +3.7 & +1.4 & -1.0 \\
+\cmidrule(l){2-10}
+ & \multirow{3}{*}{8B} & None & +12.9 & -8.7 & -6.4 & -7.2 & +2.5 & +2.0 & +0.2 \\
+ &  & +Gold & \textbf{+16.2} & -9.7 & -21.5 & -11.2 & -1.6 & +12.0 & +4.7 \\
+ &  & +Coref & +14.1 & -7.9 & -8.1 & -6.2 & +0.6 & +2.1 & -0.6 \\
+\midrule
+\multirow{6}{*}{ProofWriter} & \multirow{3}{*}{4B} & None & +23.1 & -6.5 & 0.0 & -12.4 & -3.7 & -0.6 & -0.8 \\
+ &  & +Gold & +26.6 & -2.4 & 0.0 & -25.7 & -6.0 & -0.5 & +3.2 \\
+ &  & +$\forall$drop & \textbf{+32.1} & -6.6 & 0.0 & -21.9 & -2.9 & -0.6 & -0.8 \\
+\cmidrule(l){2-10}
+ & \multirow{3}{*}{8B} & None & +34.4 & -8.0 & 0.0 & -21.3 & -5.0 & -0.7 & -0.9 \\
+ &  & +Gold & +32.3 & -5.1 & 0.0 & -25.6 & -9.5 & -0.6 & +2.7 \\
+ &  & +$\forall$drop & \textbf{+35.1} & -7.5 & 0.0 & -22.8 & -4.9 & -0.6 & -0.8 \\
+\midrule
+\multirow{6}{*}{ProntoQA} & \multirow{3}{*}{4B} & None & +26.9 & -3.5 & 0.0 & -9.8 & -0.4 & -7.8 & -8.0 \\
+ &  & +Gold & \textbf{+29.8} & -4.0 & 0.0 & -9.9 & -0.4 & -7.9 & -10.2 \\
+ &  & +Unp. & +27.8 & -3.3 & 0.0 & -10.7 & -0.4 & -7.7 & -8.3 \\
+\cmidrule(l){2-10}
+ & \multirow{3}{*}{8B} & None & +24.7 & -3.7 & 0.0 & -9.9 & -0.4 & -7.2 & -6.2 \\
+ &  & +Gold & \textbf{+29.3} & -3.4 & 0.0 & -10.7 & -0.4 & -8.0 & -9.5 \\
+ &  & +Unp. & +24.7 & -4.0 & 0.0 & -10.2 & -0.4 & -7.2 & -5.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+
+
+%   \begin{table}[H]
+
+%   \vspace{1ex}
+%   \centering
+%   \footnotesize
+%   \setlength{\tabcolsep}{4pt}
+%   \begin{tabular}{l cccccc}
+%   \toprule
+%   Method & Acc & Unparseable & XOR$\to \lor$ & $\forall$-drop & $\forall$-scope & Coref-split \\
+%   \midrule
+%   \multicolumn{7}{l}{\textit{no distillation}} \\
+%   Base           & 53.3 & 12.5 & 30.9 & 14.3 &  7.1 &  2.8 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-1.7B}} \\
+%   CD             & 54.8 & 12.9 & 29.6 & 13.5 &  7.0 &  3.3 \\
+%   CD with gold   & \textbf{64.2} &  6.9 & 21.1 &  4.7 &  5.8 &  7.7 \\
+%   OPCD           & 53.4 & 13.9 & 29.2 & 13.1 &  6.6 &  3.1 \\
+%   OPCD with gold & 60.6 &  6.4 & 25.3 &  4.4 &  7.2 & 17.0 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-4B}} \\
+%   CD             & 58.7 &  9.2 & 27.3 & 10.4 & 11.7 &  4.3 \\
+%   CD with gold   & \textbf{68.5} &  8.1 &  8.9 &  4.4 &  3.3 &  8.5 \\
+%   OPCD           & 62.3 &  8.0 & 26.0 &  8.5 & 11.1 &  3.8 \\
+%   OPCD with gold & 66.0 &  5.5 & 10.3 &  2.9 &  9.6 & 15.4 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-8B}} \\
+%   CD             & 65.5 &  4.5 & 23.8 &  8.3 &  9.4 &  5.4 \\
+%   CD with gold   & 68.0 &  7.0 & 10.6 &  4.1 &  1.5 &  9.8 \\
+%   OPCD           & 66.2 &  3.8 & 24.5 &  7.1 &  9.6 &  4.8 \\
+%   OPCD with gold & \textbf{69.5} &  2.8 &  9.4 &  3.1 &  5.5 & 14.8 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-14B}} \\
+%   CD             & 65.5 &  4.5 & 22.5 &  3.9 &  9.0 &  5.8 \\
+%   CD with gold   & \textbf{69.8} &  6.0 &  9.8 &  3.5 &  1.5 &  8.4 \\
+%   OPCD           & 66.6 &  3.4 & 21.7 &  3.2 & 11.0 &  5.9 \\
+%   OPCD with gold & 69.5 &  2.6 & 10.3 &  2.2 &  6.1 & 14.5 \\
+%   \bottomrule
+%   \end{tabular}
+
+%     \caption{Error decomposition on ProverQA: percentage of all 2400 rollouts producing a wrong
+%   verdict via each error type, across teacher sizes. Each entry is the number of wrong-verdict rollouts
+%   tripping that error divided by all 2400 rollouts; flags are independent (a rollout may trip several).
+%   Acc is average@8.}
+%   \label{tab:errordecomp-proverqa}
+%   \end{table}
+
+%   \begin{table}[t]
+%   \vspace{1ex}
+%   \centering
+%   \footnotesize
+%   \setlength{\tabcolsep}{4pt}
+%   \begin{tabular}{l cccccc}
+%   \toprule
+%   Method & Acc & Unparseable & XOR$\to \lor$ & $\forall$-drop & $\forall$-scope & Coref-split \\
+%   \midrule
+%   \multicolumn{7}{l}{\textit{no distillation}} \\
+%   Base           & 56.7 &  8.3 & 0.0 & 28.6 & 10.9 & 0.8 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-1.7B}} \\
+%   CD             & 56.5 &  9.4 & 0.0 & 27.3 & 10.8 & 0.6 \\
+%   CD with gold   & \textbf{85.6} &  3.5 & 0.0 &  2.1 &  2.6 & 0.1 \\
+%   OPCD           & 54.7 & 11.0 & 0.0 & 28.2 & 10.8 & 0.2 \\
+%   OPCD with gold & 85.2 &  2.3 & 0.0 &  2.1 &  3.8 & 0.1 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-4B}} \\
+%   CD             & 73.5 &  4.0 & 0.0 & 18.8 &  9.8 & 0.3 \\
+%   CD with gold   & 81.1 &  7.0 & 0.0 &  4.2 &  3.1 & 0.2 \\
+%   OPCD           & 79.8 &  1.8 & 0.0 & 16.2 &  7.2 & 0.2 \\
+%   OPCD with gold & \textbf{83.3} &  5.9 & 0.0 &  2.9 &  4.9 & 0.3 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-8B}} \\
+%   CD             & 87.8 &  0.3 & 0.0 & 10.5 &  6.4 & 0.5 \\
+%   CD with gold   & 87.6 &  2.8 & 0.0 &  4.1 &  1.7 & 0.4 \\
+%   OPCD           & \textbf{91.1} &  0.3 & 0.0 &  7.3 &  5.9 & 0.1 \\
+%   OPCD with gold & 89.0 &  3.2 & 0.0 &  3.0 &  1.4 & 0.2 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-14B}} \\
+%   CD             & 89.9 &  0.5 & 0.0 &  8.0 &  5.0 & 0.2 \\
+%   CD with gold   & 89.2 &  3.6 & 0.0 &  1.8 &  1.4 & 0.1 \\
+%   OPCD           & 90.6 &  0.5 & 0.0 &  7.2 &  5.0 & 0.2 \\
+%   OPCD with gold & \textbf{91.0} &  2.1 & 0.0 &  2.3 &  2.2 & 0.2 \\
+%   \bottomrule
+%   \end{tabular}
+
+%     \caption{Error decomposition on ProofWriter, across teacher sizes. Columns and metric as in
+%   Table~\ref{tab:errordecomp-proverqa} (percentage of all 2400 rollouts tripping each error; Acc is
+%   average@8).}
+%   \label{tab:errordecomp-pw}
+%   \end{table}
+
+% \begin{table}[t]
+%   \vspace{1ex}
+%   \centering
+%   \footnotesize
+%   \setlength{\tabcolsep}{4pt}
+%   \begin{tabular}{l cccccc}
+%   \toprule
+%   Method & Acc & Unparseable & XOR$\to \lor$ & $\forall$-drop & $\forall$-scope & Coref-split \\
+%   \midrule
+%   \multicolumn{7}{l}{\textit{no distillation}} \\
+%   Base           & 67.0 & 4.5 & 0.0 & 11.9 & 0.4 &  8.2 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-1.7B}} \\
+%   CD             & 67.2 & 3.6 & 0.0 & 13.2 & 0.7 &  9.6 \\
+%   CD with gold   & 82.9 & 5.0 & 0.0 &  5.3 & 0.7 &  0.8 \\
+%   OPCD           & 67.2 & 4.6 & 0.0 & 11.7 & 0.8 &  8.8 \\
+%   OPCD with gold & \textbf{84.5} & 2.5 & 0.0 &  5.4 & 0.4 &  1.5 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-4B}} \\
+%   CD             & 90.1 & 1.1 & 0.0 &  2.6 & 0.0 &  3.9 \\
+%   CD with gold   & 90.4 & 2.1 & 0.0 &  3.5 & 0.1 &  1.2 \\
+%   OPCD           & 93.9 & 1.0 & 0.0 &  2.1 & 0.0 &  0.4 \\
+%   OPCD with gold & \textbf{96.7} & 0.5 & 0.0 &  2.0 & 0.0 &  0.3 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-8B}} \\
+%   CD             & 90.9 & 0.5 & 0.0 &  2.0 & 0.0 &  2.0 \\
+%   CD with gold   & 95.1 & 1.2 & 0.0 &  2.0 & 0.0 &  0.8 \\
+%   OPCD           & 91.7 & 0.8 & 0.0 &  2.0 & 0.0 &  1.0 \\
+%   OPCD with gold & \textbf{96.3} & 1.1 & 0.0 &  1.2 & 0.0 &  0.2 \\
+%   \multicolumn{7}{l}{\textit{Teacher: Qwen3-14B}} \\
+%   CD             & 90.6 & 0.7 & 0.0 &  2.0 & 0.0 &  4.7 \\
+%   CD with gold   & 94.1 & 1.7 & 0.0 &  1.0 & 0.0 &  0.8 \\
+%   OPCD           & 94.1 & 0.0 & 0.0 &  2.6 & 0.0 &  2.4 \\
+%   OPCD with gold & \textbf{96.0} & 0.5 & 0.0 &  1.8 & 0.0 &  0.8 \\
+%   \bottomrule
+%   \end{tabular}
+%     \caption{Error decomposition on ProntoQA, across teacher sizes. Columns and metric as in
+%   Table~\ref{tab:errordecomp-proverqa} (percentage of all 2400 rollouts tripping each error; Acc is
+%   average@8). Scored under the closed-world assumption (consistent with the
+%   main table).}
+%   \label{tab:errordecomp-pronto}
+%   \end{table}
+
+
+% \subsection{Complete Instruction Table with Off-Policy Results}
+
+% \begin{table}[t]
+% \centering\small\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.3}
+% \begin{tabular}{l l | c | c c c c c c | c}
+% \hline
+% Teacher & Algorithm & +Gold & +Unpars & +XOR & +$\forall$-drop & +$\forall$-scope & +Coref & Avg & Best \\
+% \hline
+% \multicolumn{10}{l}{\textbf{ProverQA}} \\ \hline
+% \multirow{2}{*}{1.7B} & CD   & \textbf{+15.4} & +0.3 & -1.0 & -2.0 & -4.7 & +3.3 & -0.8 & \textbf{40.1} \\
+%                       & OPCD & \textbf{+16.3} & +1.7 & +3.0 & +2.1 & +3.0 & +5.7 & +3.1 & \textbf{38.7} \\ \hline
+% \multirow{2}{*}{4B}   & CD   & \textbf{+14.7} & +6.8 & +6.2 & -4.2 & +4.6 & +5.6 & +3.8 & \textbf{42.7} \\
+%                       & OPCD & +8.8 & +9.2 & +5.7 & +0.6 & +5.3 & \textbf{+13.0} & +6.8 & \textbf{46.2} \\ \hline
+% \multirow{2}{*}{8B}   & CD   & +1.9 & +0.2 & +4.2 & -5.4 & -1.0 & \textbf{+4.3} & +0.5 & \textbf{44.2} \\
+%                       & OPCD & +3.2 & +2.9 & \textbf{+3.9} & -3.1 & +0.3 & +3.3 & +1.5 & \textbf{47.7} \\ \hline
+% \multicolumn{10}{l}{\textbf{ProofWriter}} \\ \hline
+% \multirow{2}{*}{1.7B} & CD   & \textbf{+36.7} & +2.3 & +0.6 & +15.2 & +2.0 & -1.9 & +3.6 & \textbf{64.9} \\
+%                       & OPCD & \textbf{+38.7} & +6.7 & +4.1 & +14.8 & +2.3 & +1.2 & +5.8 & \textbf{64.6} \\ \hline
+% \multirow{2}{*}{4B}   & CD   & \textbf{+10.6} & +5.5 & +1.6 & +10.0 & +2.2 & -1.4 & +3.6 & \textbf{51.4} \\
+%                       & OPCD & +5.0 & +5.7 & +1.2 & \textbf{+17.1} & +0.9 & +0.5 & +5.1 & \textbf{70.3} \\ \hline
+% \multirow{2}{*}{8B}   & CD   & -2.1 & +0.5 & \textbf{+0.9} & +0.1 & -4.6 & -7.4 & -2.1 & \textbf{70.7} \\
+%                       & OPCD & -2.7 & +2.0 & +2.0 & \textbf{+3.0} & -0.7 & -4.8 & +0.3 & \textbf{79.3} \\ \hline
+% \multicolumn{10}{l}{\textbf{ProntoQA}} \\ \hline
+% \multirow{2}{*}{1.7B} & CD   & \textbf{+10.4} & +1.2 & -0.3 & +0.8 & +0.2 & +0.2 & +0.4 & \textbf{52.9} \\
+%                       & OPCD & \textbf{+13.8} & -0.6 & +0.5 & +1.7 & -1.1 & -0.7 & +0.0 & \textbf{57.1} \\ \hline
+% \multirow{2}{*}{4B}   & CD   & -1.7 & \textbf{+4.5} & +2.6 & +2.8 & -2.2 & -15.2 & -1.5 & \textbf{77.7} \\
+%                       & OPCD & \textbf{+6.6} & +1.1 & -0.5 & -1.1 & -3.0 & -15.9 & -3.9 & \textbf{89.1} \\ \hline
+% \multirow{2}{*}{8B}   & CD   & \textbf{+6.9} & +0.9 & -0.2 & -1.3 & -4.0 & -8.1 & -2.5 & \textbf{84.2} \\
+%                       & OPCD & \textbf{+9.6} & +0.2 & -1.5 & -1.8 & -3.6 & -4.1 & -2.2 & \textbf{89.0} \\ \hline
+% \end{tabular}
+% \caption{In-distribution pass$^4$ improvement over no-privilege (base) distillation.}
+% \end{table}
+
+
+
+
+\end{document}

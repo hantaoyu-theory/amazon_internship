@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gold FOL · Paired development review</title>
+<style>
+:root{--ink:#192e3f;--muted:#54677a;--line:#cfd9dd;--blue:#174f98;--teal:#00675d;--good:#076646;--warn:#884100;--bad:#a02a28}
+*{box-sizing:border-box}
+body{margin:0;background:#f5f7f7;color:var(--ink);font:16px/1.48 system-ui,sans-serif}
+main{width:min(1450px,95%);margin:32px auto 70px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(25px,2.5vw,36px);letter-spacing:-1px;line-height:1.15;margin:8px 0 12px}
+h2{font-size:22px}h3{font-size:17px}small,summary,.sub,label{font-size:13px;font-weight:550;color:var(--muted)}
+.eyebrow{font-size:12px;letter-spacing:1.7px;color:var(--teal);font-weight:750;text-transform:uppercase}
+header,.tools,.bar,.cards,.nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+header,.tools,.bar{justify-content:space-between}
+header{padding-bottom:24px;gap:16px}
+table{border-collapse:collapse;font-size:14px}
+td,th{text-align:right;padding:6px 12px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+th{color:var(--muted);font-size:12px}td:first-child,th:first-child{text-align:left;font-weight:650}
+tr:last-child td{border:0}
+thead tr th{border-bottom:1px solid var(--line)}
+.panel{background:white;border:1px solid var(--line);border-radius:12px;padding:18px}
+.tools{background:#e8eff0;padding:15px 17px;border-radius:9px}
+button,select,input{border:1px solid #bacad1;border-radius:6px;padding:8px;color:inherit;background:#fff;font:14px system-ui;max-width:100%}
+button,select,summary{cursor:pointer}button:hover{background:#eef5fc}button:disabled{opacity:.45;cursor:default}
+select,input{display:block;margin-top:4px}#query{width:200px}
+.bar{margin:22px 0 12px}.cards{align-items:stretch;margin-top:14px;gap:14px}
+.card{flex:1;min-width:min(415px,100%);border-top:4px solid var(--blue)}
+.card:last-child{border-top-color:var(--teal)}
+.sft{color:var(--blue)}.grpo{color:var(--teal)}.status{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;font-weight:650;margin:8px 0}
+.good{color:var(--good)}.warn{color:var(--warn)}.bad{color:var(--bad)}
+.reading{font-size:14px;color:#304456;padding:9px 0}
+mark{background:#fff1be;color:#573902;border-radius:3px}
+pre{font:14px/1.62 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 0;padding-top:10px;border-top:1px solid #e0e7e8}
+#question{padding-top:10px;font-weight:650}#english{margin-top:10px}
+details{margin-top:12px}
+footer{margin-top:22px;font-size:13px;line-height:1.65;color:var(--muted)}
+#count{font-size:14px;color:#385062;min-width:55px;text-align:center}
+#id{overflow-wrap:anywhere}
+@media(max-width:650px){td,th{padding:6px 4px;font-size:12px}.panel{padding:13px} .tools{align-items:flex-start} .nav{gap:6px} .cards{display:block}.card{margin-bottom:12px}}
+</style>
+<main>
+<header><div>
+<p class="eyebrow">Autoformalization &nbsp; / &nbsp; 192 training questions</p>
+<h1>Two uses of gold FOL</h1>
+<p class="sub">__EVALUATION__ · 96 development questions · 32 per dataset · Seed 73</p>
+</div><table><thead><tr><th>Method</th><th>Verdict</th><th>Faithful</th><th>Passed Z3</th></tr></thead><tbody id="totals"></tbody></table></header>
+<div class="tools">
+<label>Dataset<select id="ds"><option value="">All three datasets</option><option value="proverqa">ProverQA</option><option value="proofwriter">ProofWriter</option><option value="prontoqa">ProntoQA</option></select></label>
+<label>Show<select id="kind">
+<option value="all">All questions</option>
+<option value="change">Different raw translations</option>
+<option value="verdict">Different solver answers</option>
+<option value="accuracy">Verdict correctness changed</option>
+<option value="z3">Different Z3 decisions</option>
+<option value="gain">GRPO gained faithfulness</option>
+<option value="loss">GRPO lost faithfulness</option>
+<option value="hidden">Correct verdict with a translation error</option>
+<option value="miss">Faithful translation rejected by Z3</option>
+<option value="rename">Spelling normalized in output</option>
+</select></label>
+<label>Find a question or predicate<input id="query" type="search" placeholder="Search ID, text or FOL"></label>
+<label>Display<select id="mode"><option value="text">Raw model outputs</option><option value="cleaned_output">After normalization</option></select></label>
+<div class="nav"><button id="prev">Previous</button><span id="count"></span><button id="next">Next</button></div>
+</div>
+<div id="content">
+<div class="bar"><h2 id="id"></h2><strong id="verdict"></strong></div>
+<section class="panel"><p class="eyebrow">Source English</p><p id="english"></p><p id="question"></p>
+<details><summary>Show cleaned reference translation</summary><pre id="gold"></pre></details>
+</section>
+<div class="cards" id="cards"></div>
+</div>
+<footer>Each count in the table is out of 96. Verdict accuracy measures the answer obtained by executing the translation. Faithfulness comes from an AI reading against the English. Qualified cases are separate. Z3 checks every premise and the query independently after normalizing predicate names. Highlighted lines occur only on one side, including differences in spacing. Filters affect the reader below the table. Use ← and → to move between questions.</footer>
+</main>
+<script type="application/json" id="rows">__ROWS__</script>
+<script>
+const data=JSON.parse(document.getElementById("rows").textContent), el=s=>document.getElementById(s);
+function add(parent,tag,text,style){const x=document.createElement(tag);x.textContent=text;if(style)x.className=style;parent.appendChild(x);return x}
+for(let j=0;j<2;j++){
+ const line=add(el("totals"),"tr",""); add(line,"td",data[0][j].method,j?"grpo":"sft");
+ for (const key of ["correct","faithful","equivalent"])add(line,"td",data.filter(row=>row[j][key]).length+"/96");
+}
+const rule={
+ all:p=>true, change:p=>p[0].text!==p[1].text,
+ verdict:p=>p[0].prediction!==p[1].prediction, z3:p=>p[0].equivalent!==p[1].equivalent,
+ accuracy:p=>p[0].correct!==p[1].correct, gain:p=>!p[0].faithful&&p[1].faithful,
+ loss:p=>p[0].faithful&&!p[1].faithful,hidden:p=>p.some(x=>x.correct&&x.reading==="error"),
+ miss:p=>p.some(x=>x.faithful&&!x.equivalent),rename:p=>p.some(x=>x.text!==x.cleaned_output)
+};
+let rows=[], i=0;
+function formulas(parent,text,other){
+ const pre=add(parent,"pre",""), lines=text.split("\n"), remaining=other.split("\n");
+ lines.forEach((line,n)=>{
+  const at=remaining.indexOf(line);
+  add(pre,at<0?"mark":"span",line);
+  if(at>=0)remaining.splice(at,1);
+  if(n+1<lines.length)pre.append("\n")
+ })
+}
+function draw(){
+ el("count").textContent=(rows.length?i+1:0)+" / "+rows.length;
+ el("prev").disabled=i===0; el("next").disabled=i>=rows.length-1;
+ el("content").hidden=!rows.length;
+ if(!rows.length)return;
+ const pair=rows[i], x=pair[0];
+ el("id").textContent=x.id;el("verdict").textContent="Source verdict · "+x.verdict;
+ el("english").textContent=x.context;el("question").textContent=x.statement;
+ el("gold").textContent=x.cleaned_reference;el("cards").replaceChildren();
+ pair.forEach((r,j)=>{
+ const card=add(el("cards"),"section","","panel card");
+ add(card,"h3",r.method,j?"grpo":"sft");
+ const stat=add(card,"div","","status");
+ add(stat,"span","Verdict · "+r.prediction,r.correct?"good":"bad");
+ add(stat,"span",r.reading[0].toUpperCase()+r.reading.slice(1),r.faithful?"good":r.reading==="error"?"bad":"warn");
+ add(stat,"span","Z3 · "+(r.equivalent?"pass":"fail"),r.equivalent?"good":"warn");
+ add(card,"p",r.reading_note,"reading");
+ add(card,"small",r.review==="checked renaming"?"Reviewed after checking changes to predicate names. Note refers to the earlier wording.":r.review==="identical text"?"Same text as a previously reviewed output.":r.review==="verified"?"AI review linked by question and translation.":"Reviewed against the English.");
+ formulas(card,r[el("mode").value],pair[1-j][el("mode").value]);
+ });
+}
+function filter(){
+ const q=el("query").value.toLowerCase().trim(), ds=el("ds").value;
+ const pool=data.filter(pair=>(!ds||pair[0].dataset===ds)&&
+ (!q||[pair[0].id,pair[0].context,pair[0].statement,pair[0].cleaned_reference,...pair.flatMap(r=>[r.text,r.cleaned_output])].join(" ").toLowerCase().includes(q)));
+ for(const option of el("kind").options){
+  if(!option.dataset.label)option.dataset.label=option.textContent;
+  const n=pool.filter(rule[option.value]).length;
+  option.textContent=option.dataset.label+" ("+n+")";
+  option.disabled=!n&&option.value!=="all"
+ }
+ if(el("kind").selectedOptions[0].disabled)el("kind").value="all";
+ rows=pool.filter(rule[el("kind").value]);
+ i=0;draw()
+}
+for (const k of ["kind","ds","query"])el(k).addEventListener("input",filter);
+el("mode").onchange=draw;
+el("prev").onclick=()=>{if(i>0){i--;draw()}};
+el("next").onclick=()=>{if(i+1<rows.length){i++;draw()}};
+document.addEventListener("keydown",e=>{if(["INPUT","SELECT"].includes(e.target.tagName))return;if(e.key==="ArrowLeft")el("prev").click();if(e.key==="ArrowRight")el("next").click()});
+filter()
+</script>
+</html>

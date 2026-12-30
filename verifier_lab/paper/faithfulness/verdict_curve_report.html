@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProverQA · Gold translations and extra verdicts</title>
+<style>
+*{box-sizing:border-box}body{color:#142d43;background:#f4f7fa;margin:0 auto;padding:2.4rem 3.4%;max-width:1600px;font:16px/1.55 system-ui,sans-serif}h1,h2,p{margin:0 0 .65rem}h1{font-size:1.8rem;letter-spacing:-.025em}h2{font-size:1.1rem}
+.muted,small,summary,label{color:#465f75}nav,.pager,.pills,.columns{display:flex;gap:.75rem;flex-wrap:wrap;align-items:end}nav,.source,article{border:1px solid #d9e2eb;background:white;border-radius:12px;padding:1.1rem 1.3rem;margin-top:1rem}label{display:grid;font-size:.88rem;gap:.13rem;flex:auto}
+select,input,button{border:1px solid #bccfdf;color:#132f47;border-radius:6px;font:inherit;background:white;padding:.45rem .65rem}select,input{min-width:0}button{cursor:pointer}button:hover:enabled{background:#eaf4fb}button:disabled{opacity:.48;cursor:auto}
+.pager{font-size:.94rem;align-items:center;justify-content:space-between;margin:1.1rem 0 .2rem}.columns{align-items:stretch;gap:1rem}article{flex:1 1 510px;min-width:0;border-top:4px solid #1567ac}article+article{border-top-color:#08806c}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14.5px/1.65 'DejaVu Sans Mono',monospace;margin:.65rem 0}summary{cursor:pointer}.pills{margin:.6rem 0;gap:.4rem}.pills span{padding:.1rem .55rem;font-size:.86rem;border-radius:5px;background:#edf1f6}.pills .good{background:#dcf5ee;color:#00634e}.pills .bad{background:#ffebe4;color:#8d2c08}.pills .mid{background:#fcf0cd;color:#765208}
+mark{background:#fff2ce;color:inherit;box-decoration-break:clone}a{color:#135a9c}#pos{font-variant-numeric:tabular-nums}footer{font-size:.9rem;margin-top:1.25rem}
+</style>
+<header>
+<h1>ProverQA · Gold translations and extra verdicts</h1>
+<p class="muted">Compare two policies on the same development questions. Highlighted formulas changed at that line number. Select a filter to inspect gains, regressions and errors the verdict missed.</p>
+</header>
+<nav aria-label="Comparison">
+<label>First checkpoint<select id="a"></select></label>
+<label>Second checkpoint<select id="b"></select></label>
+<label>Show<select id="filter">
+<option value="all">All questions</option>
+<option value="changed">Text changed</option>
+<option value="vg">Verdict improved</option><option value="vl">Verdict regressed</option>
+<option value="fg">Became faithful</option><option value="fl">Lost faithfulness</option>
+<option value="hidden">Both correct, faithfulness changed</option>
+<option value="instance">Second model turns a rule into a claim about one individual</option>
+<option value="blind">New individual case, both verdicts correct</option>
+<option value="missed">Correct verdict with a translation error</option>
+<option value="disputed">Reviewed verdict differs from source</option>
+<option value="qualified">At least one qualified reading</option>
+</select></label>
+<label>Search<input type="search" id="search" placeholder="Question, ID or formula"></label>
+</nav>
+<div class="pager"><button id="prev">Previous</button><strong id="pos" aria-live="polite"></strong><button id="next">Next</button></div>
+<main id="detail">
+<div class="source"><h2 id="id"></h2><p id="context"></p><p><strong id="statement"></strong></p>
+<details><summary>Original normalized reference FOL</summary><pre id="reference"></pre></details><details><summary id="audit"></summary><pre id="revised"></pre></details></div>
+<div class="columns" id="panels"></div>
+</main>
+<footer class="muted">Seed 73 · 150 development questions · AI judgments compare the translation to English. Qualified cases fall outside the strict faithful count. Z3 checks each formula against the original normalized reference. <a href="curves.png">Label budgets</a> · <a href="summary.csv">Scores</a> · <a href="pairs.csv">Paired changes</a></footer>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id), {summary,questions}=JSON.parse($("data").textContent)
+const checkpoints=new Map(summary.map(row=>[row.train_n+'-'+row.verdicts,row]))
+const title=r=>r.train_n+' gold · '+r.verdicts+' extra verdicts'
+for(const name of ['a','b'])for(const [key,row] of checkpoints)$(name).add(new Option(title(row),key))
+$("a").value="128-0"
+$("b").value=Array.from(checkpoints.keys()).filter(k=>k.startsWith("32-")).at(-1)
+const preset=new URLSearchParams(location.hash.slice(1))
+for(const k of ["a","b"])if(checkpoints.has(preset.get(k)))$(k).value=preset.get(k)
+if(Array.from($("filter").options).some(opt=>opt.value===preset.get("filter")))$("filter").value=preset.get("filter")
+$("search").value=preset.get("search")||""
+const faithful=p=>p.reading==="faithful", miss=p=>p.correct&&p.reading==="error"
+const tests={all:()=>true,changed:(a,b)=>a.text!==b.text,vg:(a,b)=>b.correct>a.correct,vl:(a,b)=>b.correct<a.correct,
+ fg:(a,b)=>!faithful(a)&&faithful(b),fl:(a,b)=>faithful(a)&&!faithful(b),hidden:(a,b)=>a.correct&&b.correct&&faithful(a)!==faithful(b),
+ instance:(a,b)=>b.instances>0,blind:(a,b)=>!a.instances&&b.instances&&a.correct&&b.correct,
+ missed:(a,b)=>miss(a)||miss(b),qualified:(a,b)=>[a,b].some(p=>p.reading==="qualified")}
+let selected=[],position=0
+function add(root,tag,text,cls=''){
+ const e=document.createElement(tag)
+ e.textContent=text
+ e.className=cls
+ root.append(e)
+ return e
+}
+function paint(){
+ $("pos").textContent=(selected.length?position+1:0)+" / "+selected.length
+ $("prev").disabled=position===0
+ $("next").disabled=position+1>=selected.length
+ $("detail").hidden=!selected.length
+ if(!selected.length)return
+ const q=selected[position]
+ $("id").textContent=q.id+"   ·   Source verdict "+q.verdict
+ for(const k of ['context','statement','reference','revised'])$(k).textContent=q[k]
+ $("audit").textContent="Reviewed reference FOL · Solver verdict "+q.audit
+ $("panels").replaceChildren()
+ for(const [first,second] of [['a','b'],['b','a']]){
+  const key=$(first).value,row=checkpoints.get(key),p=q.outputs[key],other=q.outputs[$(second).value].text.split('\n')
+  const panel=add($("panels"),"article","")
+  add(panel,"h2",title(row))
+  add(panel,"small",row.correct+"/150 correct · "+row.faithful+"/150 faithful")
+  const pills=add(panel,"div","","pills")
+  add(pills,"span",p.prediction,p.correct?"good":"bad")
+  add(pills,"span",({faithful:"Faithful",error:"Error",qualified:"Qualified"})[p.reading],({faithful:"good",error:"bad",qualified:"mid"})[p.reading])
+  add(pills,"span",p.equivalent?"Z3 pass":"Z3 "+p.z3_reason)
+  if(p.instances)add(pills,"span","Universal rule limited to one individual","mid")
+  add(panel,"p",p.reading_note)
+  const code=add(panel,"pre","")
+  p.text.split('\n').forEach((line,i)=>{
+   add(code,line===other[i]?"span":"mark",line)
+   code.append("\n")
+  })
+ }
+}
+function filter(){
+ const term=$("search").value.toLowerCase().trim()
+ selected=questions.filter(q=>{
+  const [a,b]=['a','b'].map(k=>q.outputs[$(k).value])
+  return ($("filter").value==="disputed"?q.verdict!==q.audit:tests[$("filter").value](a,b))&&(!term||[q.id,q.context,q.statement,a.text,b.text].join(" ").toLowerCase().includes(term))
+ })
+ position=0
+ paint()
+}
+for(const id of ['a','b','search','filter'])$(id).addEventListener("input",filter)
+$("next").onclick=()=>{if(position+1<selected.length){position++;paint()}}
+$("prev").onclick=()=>{if(position>0){position--;paint()}}
+filter()
+</script></html>

@@ -1,0 +1,7 @@
+﻿train_n,metric,first_observed,missing_formalizations,verdicts_per_missing_example,largest_reviewed,complete
+32,correct,1024,96,10.666666666666666,1024,1
+32,faithful,1024,96,10.666666666666666,1024,1
+32,both,1024,96,10.666666666666666,1024,1
+64,correct,,64,,1024,1
+64,faithful,16,64,0.25,1024,1
+64,both,,64,,1024,1

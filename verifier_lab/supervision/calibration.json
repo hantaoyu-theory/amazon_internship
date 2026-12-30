@@ -1,0 +1,33 @@
+{
+  "seed": 73,
+  "calibration_questions": 48,
+  "original": {
+    "rewarded": 0,
+    "rewarded_with_placeholder_name": 0,
+    "rewarded_with_placeholder_query": 0,
+    "outputs": 192,
+    "valid": 0,
+    "covered": 0,
+    "mixed": 0
+  },
+  "copyable": {
+    "rewarded": 39,
+    "rewarded_with_placeholder_name": 32,
+    "rewarded_with_placeholder_query": 19,
+    "outputs": 192,
+    "valid": 118,
+    "covered": 15,
+    "mixed": 8
+  },
+  "separate_warm_pilot": {
+    "warm_fol": 48,
+    "new_verdicts": 48,
+    "grpo_successes_per_group": {
+      "0": 15,
+      "1": 5,
+      "2": 9,
+      "3": 6,
+      "4": 13
+    }
+  }
+}

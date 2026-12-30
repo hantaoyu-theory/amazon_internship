@@ -1,0 +1,26 @@
+ProverQA   |   Seed 73   |   150 development questions
+
+Correct verdicts / faithful translations, out of 150
+* means the model reached or beat both pure-SFT scores.
+
+Pure SFT with 64 gold translations     103 / 61
+Gold + verdicts          0        256        512      1,024      2,048
+  32 gold          101/56     117/60     111/52     114/62*    121/43 
+
+Pure SFT with 128 gold translations     117 / 74
+Gold + verdicts          0        256        512      1,024      2,048
+  32 gold          101/56     117/60     111/52     114/62     121/43 
+  64 gold          103/61       50/0     122/70     121/79*    120/82*
+
+Pure SFT with 256 gold translations     120 / 75
+Gold + verdicts          0        256        512      1,024      2,048
+  32 gold          101/56     117/60     111/52     114/62     121/43 
+  64 gold          103/61       50/0     122/70     121/79*    120/82*
+ 128 gold          117/74     117/54      86/45     125/68     124/63 
+
+Pure SFT with 512 gold translations     120 / 83
+Gold + verdicts          0        256        512      1,024      2,048
+  32 gold          101/56     117/60     111/52     114/62     121/43 
+  64 gold          103/61       50/0     122/70     121/79     120/82 
+ 128 gold          117/74     117/54      86/45     125/68     124/63 
+ 256 gold          120/75     122/71     123/71     122/71     133/57 

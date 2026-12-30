@@ -1,0 +1,8 @@
+{
+  "seed": 73,
+  "arms": [
+    "sft",
+    "grpo"
+  ],
+  "split": "dev"
+}

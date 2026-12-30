@@ -1,0 +1,61 @@
+pos	reading	note
+1	faithful	P1 keeps both effects of cheerfulness and P2 states it. Q negates bringing joy.
+2	faithful	P1–2 give both Alina facts. P3 uses the human domain and P4 retains both effects. Q names Alina.
+3	faithful	P1 and P3–4 preserve exclusive choices. P5–7 distinguish ordinary and exclusive antecedents. P9 and P13 keep Ameer and Kennedy separate. Q asks about Kennedy.
+4	faithful	P2 permits both alternatives and P3 conjoins the effects of P1. Q introduces holding back just as the English does.
+5	faithful	P1 runs from challenging norms to controversy. P2 asserts the antecedent and Q negates controversy.
+6	faithful	P1 and P5 use exclusive choices. P7 distinguishes Dante from the general classics in P2. P8 permits both and Q explicitly changes to Alonzo.
+7	qualified	P10 needs a bird domain because the formula omits the bird restriction. P2 excludes both and P6 permits both. Q retains Saige.
+8	faithful	P2 conjoins the two conditions. P4 and P6 retain exclusive choices and P7 negates feedback. Q asks about Saint.
+9	qualified	P5 treats likely to be verbose as verbose itself as in P4 while P3 separately represents a tendency. Q preserves Harvey and communicative.
+10	faithful	P1 has observation as the condition. P2 uses or and P9 uses and. P8 preserves exclusivity and Q negates attracting a large audience.
+11	faithful	P2 and P6 separately encode exclusive choices for Anne and Emily. P4 concerns Wylder. Q negates thinking outside the box for Anne.
+12	faithful	P1 puts the exclusive choice before the implication. P2–3 keep tendencies separate from actions. Q explicitly names Muffy.
+13	qualified	P1 ranges over all entities although English says any horse. P2–3 and Q retain Lambkin and Q negates spirited.
+14	qualified	P8 takes bare either or inclusively. P1, P13 and P15 explicitly exclude both. P17 retains both effects and Q negates authentic work for Octavia.
+15	faithful	P1–3 exclude both while P4 allows both. P7 keeps the laboratory condition and P8 negates teaching. Q negates pioneering.
+16	faithful	P1–2 both allow both options and distinguish talent from a creative gift. P4 negates the gift. Q introduces a separate ability in both versions.
+17	faithful	P1 negates discoveries for Dork. Q asks about inspiration for Laylah. The change of subject and action occurs in the English too.
+18	qualified	P4–5 read bare either or inclusively for both recruits. P3, P11 and P14 preserve explicit exclusions. Q negates new recruit for Jrue.
+19	error	P7 turns an assertion about Bear as a master arithmancer into a conditional and drops the assertion of status. P9 and P13–14 also assume a bear domain. Q retains deciphering.
+20	faithful	P1 uses ordinary or while P2 and P7 have exclusive antecedents for different people. P4 has an exclusive consequent. Q asks about Murphy improving lives.
+21	error	P2 and P5 presuppose open expression by Mariam and Travis and describe it as suggestive evidence. The formulas only give strict conditionals. Q matches the separate Tacca claim.
+22	faithful	P1–2 and P5–6 keep the subjects distinct and preserve exclusive choices. P7 and P9 preserve the respective signs. Q asks about Kashton.
+23	qualified	P7 and P11 require a botanist domain even though P13 says anyone. P8 and P16 distinguish Rowen and Arlo. Q introduces conservation in both versions.
+24	qualified	P5 lacks a horse restriction and P9 reads bare either or inclusively. P7 explicitly allows both and P10 excludes both. Q retains conkers for Ronin.
+25	faithful	P3 asserts the fact presupposed by since in P10. P9 allows both and P10 and P12–13 exclude both. Q negates common sense for Liana.
+26	faithful	P1 requires truth seeking and exposure together. P3–4 retain the two people and P5 is universal. Q asks about respect for Rosalyn.
+27	faithful	P2, P4 and P7 retain exclusive choices and P5 gives both effects. P6 negates healing while Q negates lightning control.
+28	faithful	P1–2 distinguish Crew and Lovely. P3 gives an exclusive choice for Crew and Q negates the whole studio only predicate.
+29	qualified	P7 and P15 require a celebrity domain. P12–13 and P16 take bare either or inclusively while P4, P14 and P17 explicitly exclude both. Q retains Jolene.
+30	faithful	P1 requires both actions by Stone for the lawsuit conditional. Q changes the subject to Isabella exactly as in the English.
+31	faithful	P5 and P7 exclude both for Leighton while P8–9 permit both for Skyla and Leighton. P13 requires both conditions and P18 retains the direction. Q preserves unique experiences.
+32	faithful	P4 and P10 use ordinary or and P5 gives both effects. P6 and P8 distinguish charisma from inspiration. Q negates inspiration for Rhett.
+33	faithful	P1 excludes both and P3 uses ordinary or. P4 concerns Jocelyn while Q concerns Landen exactly as written.
+34	faithful	P4 permits both under the not necessarily both convention. P6 has an exclusive antecedent and P7 an exclusive consequent. P8 and Q preserve their negations.
+35	qualified	P4 takes bare either or inclusively while P6 expressly permits both and P8–10 exclude both. Q switches from Jaylen to Janiyah as written.
+36	faithful	P1 requires both conditions for flower love. P2–3 name Clark and Q negates loving flowers.
+37	faithful	P2 negates seeing global needs. P4 requires both conditions and P5 permits either. Q negates seeking power for Kolson.
+38	faithful	P8–12 distinguish Iyla and Khaleesi and retain the signs and connectives. P16–18 distinguish building trust from being trusted in Q.
+39	qualified	P7 treats may have unusual marks as having them and P13 treats easily identifiable as identifiable in P9. P11 and Q distinguish palmar patterns from fingerprints.
+40	faithful	P3–4 retain different spellings for Haley and Hailey. P2 and P6 preserve exclusive conditions and P8 uses conjunction. Q negates success for Deborah.
+41	faithful	P2–3 preserve Kayden and Kendall separately. P4 uses ordinary or and P5 excludes both effects. Q retains Kendall.
+42	faithful	P3 and P11 retain exclusive conditions for Jase and Pearl. P7–8 use the same atemporal apologetic predicate. Q asks positively about unchanged status.
+43	faithful	P7 retains both effects. P12 permits both and distinguishes finding inspiration from seeking it in P13. Q negates creative expression for Sky.
+44	qualified	P10 and P12–13 require a tree domain. P4–5 and P10 read bare either or inclusively. P15 preserves the exclusive condition and Q negates branching widely.
+45	qualified	P19 needs a gamer domain while P15 correctly retains active participation and ranking together. P13–14 keep Sophia and Andy separate. Q negates respect for Andy.
+46	faithful	P4 and P7 negate habits and thrills respectively. P5 has an exclusive condition and P6 an exclusive result. Q negates commitment to a routine.
+47	faithful	P1 and P7 separate Winter from Aubrielle. P6 retains both conditions and P15 puts electrical abilities first. P14 and P19 distinguish Amina from Aubrielle. Q matches P7 in subject and action.
+48	qualified	P5 gives bare either or an inclusive reading unlike the explicit exclusions in P1 and P6. P7 names Miguel and Q names Coraline.
+49	faithful	P1 and Q share playing instruments under the atemporal ability convention. P3 keeps both abilities and P7 has an exclusive condition.
+50	qualified	P2, P7, P10 and P15 require a horse domain. P1 abbreviates forming strong bonds with her rider. P8 preserves the exclusive choice and Q negates winning.
+51	qualified	P1 and P6 quantify over everything despite the squirrel restriction in English. P1 uses or and P6 uses and. P4, P7 and Q retain Snuggles.
+52	faithful	P1 and P6 preserve exclusive antecedents. P5 and P7 preserve apprenticeship training. P9 uses ordinary or and P12 permits both. Q negates skill.
+53	faithful	P2 and P4 keep Amir and Nova distinct. P5 uses the generic human reading and permits both. P10 excludes both. Q names Amir.
+54	faithful	P2 and P4 preserve exclusive choices and P5 and P7–8 permit both. Q uses passive wording for the same thorn harming Khaleesi’s skin.
+55	qualified	P1, P6 and P13–14 use authentic while Q introduces a distinct predicate for having authenticity. This assumes a distinction between near synonyms. Edward is correct.
+56	faithful	P3 retains the exclusive condition. P4 and P6 share logical problem solving and P11 keeps both effects in reverse order. Q negates outmaneuvering opponents.
+57	faithful	P5 distinguishes seeking innovation from being innovative in P8. P8 keeps both effects and P9 excludes both. Q negates being an engineer.
+58	faithful	P1 and P7 keep Ariah and Tomas separate. P4 represents inability as negated ability and Q correctly cancels the double negative.
+59	faithful	P1 affirms experience and P2 makes the alternatives exclusive. Q represents never having experienced heartbreak by negation.
+60	faithful	P3–4 preserve the two names. P5 has an exclusive result and P6 has an exclusive condition. Q negates talent for Caiden.

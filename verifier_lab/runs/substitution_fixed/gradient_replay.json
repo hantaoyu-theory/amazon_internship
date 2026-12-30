@@ -1,0 +1,61 @@
+{
+  "start": "a9f11dbcc2e65fdacce4af485c78ad5e5a0675799d1ba8b330e816408800d1f0",
+  "num_sequences": 4,
+  "tokens": "2efad507e9fc915b1e0642bfa5165576f3367861053133d576b121d790ced4a8",
+  "tests": [
+    {
+      "deterministic": false,
+      "trial": 1,
+      "log_probs_equal": true,
+      "gradient_equal": false,
+      "gradient_total": 17432576,
+      "gradient_diff": 15312786,
+      "gradient_relative_l2": 0.0073111397214233875
+    },
+    {
+      "deterministic": false,
+      "trial": 2,
+      "log_probs_equal": true,
+      "gradient_equal": false,
+      "gradient_total": 17432576,
+      "gradient_diff": 15672978,
+      "gradient_relative_l2": 0.008152973838150501
+    },
+    {
+      "deterministic": false,
+      "trial": 3,
+      "log_probs_equal": true,
+      "gradient_equal": false,
+      "gradient_total": 17432576,
+      "gradient_diff": 15314441,
+      "gradient_relative_l2": 0.008373739197850227
+    },
+    {
+      "deterministic": true,
+      "trial": 1,
+      "log_probs_equal": true,
+      "gradient_equal": true,
+      "gradient_total": 17432576,
+      "gradient_diff": 0,
+      "gradient_relative_l2": 0.0
+    },
+    {
+      "deterministic": true,
+      "trial": 2,
+      "log_probs_equal": true,
+      "gradient_equal": true,
+      "gradient_total": 17432576,
+      "gradient_diff": 0,
+      "gradient_relative_l2": 0.0
+    },
+    {
+      "deterministic": true,
+      "trial": 3,
+      "log_probs_equal": true,
+      "gradient_equal": true,
+      "gradient_total": 17432576,
+      "gradient_diff": 0,
+      "gradient_relative_l2": 0.0
+    }
+  ]
+}

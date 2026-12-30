@@ -1,0 +1,8 @@
+﻿sft_epochs,sft_target_pct,grpo_target_pct,dev_questions,sft_correct,sft_faithful,sft_equivalent,grpo_1e-4_status,grpo_1e-4_correct,grpo_1e-4_faithful,grpo_1e-4_equivalent,grpo_5e-6_correct,grpo_5e-6_faithful,grpo_5e-6_equivalent,total_flops_1e-4_or_control,sft_actual_pct,grpo_updates,grpo_visits,mixed_groups
+1,14.7,85.3,96,74,47,44,measured,82,64,61,73,47,43,4823007384043520,14.648,20,216,73
+2,29.4,70.6,96,88,70,64,measured,84,69,68,88,70,64,4840975756951552,29.187,24,282,37
+3,44.2,55.8,96,89,72,66,measured,88,74,70,88,72,66,4829873841635328,43.881,20,228,27
+4,58.9,41.1,96,88,71,67,measured,86,69,66,88,73,68,4808085606236160,58.773,16,180,19
+5,73.6,26.4,96,88,73,69,measured,88,72,70,88,73,69,4785113431277568,73.819,10,117,11
+6,88.3,11.7,96,88,72,66,measured,89,73,70,88,73,68,4823880356855808,87.87,6,51,6
+6.796875,100,0,96,88,72,67,SFT only,,,,,,,4802253871906816,100,0,0,0

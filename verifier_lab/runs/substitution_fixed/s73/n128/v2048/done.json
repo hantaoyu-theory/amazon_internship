@@ -1,0 +1,8 @@
+{
+  "adapter": "c7936f2a5f64525e3d9c59cf15d69f678780a2a399416d205fa05fc84cffb23b",
+  "train": "b8e3555291ddd0f0852fbc6caa8cdc28992b0a64a216ebca113ac00b9961a562",
+  "rollouts": "f76ed68d25bbfc36e2fde01dbd096b721b418f4a142550e7d9bc739af0603923",
+  "updates": 272,
+  "stage_flops": 36018180181983232,
+  "ratio": 1.0005050050550899
+}

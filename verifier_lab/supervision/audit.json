@@ -1,0 +1,9 @@
+{
+  "z3": "5.5.0",
+  "verified": {
+    "prontoqa": 10000,
+    "proofwriter": 67122,
+    "proverqa": 1500
+  },
+  "total": 78622
+}

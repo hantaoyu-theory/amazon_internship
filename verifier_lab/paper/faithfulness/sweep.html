@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SFT and GRPO • Compute allocation</title>
+<style>
+:root{--ink:#172e3e;--sub:#4c6476;--line:#d6e0e4;--teal:#087468;--sea:#e6f4f1;--blue:#19579e;--bg:#f4f7f8;--red:#a22f33;--warm:#8a4a0b}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.46 system-ui,sans-serif;background:var(--bg)}
+main{width:min(1360px,95%);margin:32px auto 52px}h1,h2,h3,p{margin:0}
+h1{font-size:clamp(25px,2.7vw,37px);line-height:1.15;letter-spacing:-1px;margin:5px 0 10px}h2{font-size:21px;line-height:1.22}h3{font-size:17px}
+header,.top,.bar,.tools,.nav,.status{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header,.top,.bar,.tools{justify-content:space-between}
+header{margin-bottom:17px}.tag{color:var(--teal);font-size:12px;font-weight:730;letter-spacing:1.65px;text-transform:uppercase}
+.sub,footer,small,summary,label{color:var(--sub);font-size:13px}small,label,summary{font-weight:590}summary,button,select{cursor:pointer}
+section{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+input,button,select{border:1px solid #bacad1;border-radius:6px;background:white;padding:8px;color:var(--ink);font:14px system-ui,sans-serif;max-width:100%}
+button:disabled{opacity:.45;cursor:default}button:enabled:hover{background:#eef5fc}
+select,input{display:block;margin-top:4px}.legend{display:inline-flex;gap:7px;align-items:center}
+.swatch{display:inline-block;height:9px;width:14px;background:var(--blue);border-radius:2px}
+.swatch.gr{background:var(--teal);margin-left:7px}.table{overflow:auto;margin:6px 0 13px}table{border-collapse:collapse;min-width:864px;width:100%;font-variant-numeric:tabular-nums}
+td,th{padding:8px 13px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}
+th{color:var(--sub);font-size:12px}th:first-child{width:144px}
+td:first-child{font-weight:650}td:nth-child(2){width:23%}
+tbody tr{cursor:pointer}tbody tr:hover{background:#f5f8fc}tr.picked{background:var(--sea)}tr.picked td:first-child{box-shadow:inset 3px 0 var(--teal)}
+tr.picked button{color:var(--teal)}td button{font-weight:650;text-align:left;padding:1px 0;border:none;background:none}
+.meter{display:flex;gap:9px;align-items:center;font-size:14px}.meter strong{width:56px;text-align:right;color:var(--blue)}
+.track{background:var(--teal);height:8px;border-radius:3px;overflow:hidden;flex:1;min-width:60px}.track i{display:block;background:var(--blue);height:100%}
+.tools{background:#e7eff2;border-radius:10px;padding:13px 15px;margin:12px 0}
+.bar{margin:24px 0 8px}.nav{gap:9px}#count{min-width:48px;text-align:center;font-size:14px}#id{overflow-wrap:anywhere;font-size:17px;font-weight:650}
+#query{width:182px}#english{margin:10px 0 6px}details{margin-top:10px}#pair{margin-top:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#pair section{border-top:4px solid var(--blue)}#pair section:last-child{border-top-color:var(--teal)}
+#pair h3{color:var(--blue)}#pair section:last-child h3{color:var(--teal)}
+.status{font-size:14px;font-weight:620;margin:10px 0}.good{color:#086342}.bad{color:var(--red)}.warn{color:var(--warm)}
+.note{color:#2f4559;font-size:14px}mark{background:#fff0b6;color:#49330b;border-radius:3px}
+pre{font:14px/1.65 ui-monospace,monospace;white-space:pre-wrap;overflow-wrap:anywhere;border-top:1px solid var(--line);padding-top:12px;margin:13px 0 0}
+footer{margin-top:20px}#result{color:var(--sub);font-size:14px;margin-top:5px}
+@media(max-width:850px){#pair{grid-template-columns:1fr}section{padding:13px}.tools{align-items:flex-start}td,th{padding:8px}}
+</style>
+<main>
+<header><div><p class="tag">Gold FOL &nbsp; / &nbsp; 192 training questions</p>
+<h1>When should SFT give way to GRPO?</h1>
+<p class="sub">Qwen3-1.7B · Seed 73 · 4.8 × 10¹⁵ target model FLOPs · 96 development questions · Final LoRA adapters active</p></div>
+<label>Dataset<select id="ds"><option value="all">All three datasets</option><option value="proverqa">ProverQA</option><option value="proofwriter">ProofWriter</option><option value="prontoqa">ProntoQA</option></select></label></header>
+<section>
+<div class="top"><h2>Final scores at matched compute</h2>
+<div class="legend"><span class="swatch"></span><small>SFT</small><span class="swatch gr"></span><small>GRPO</small></div></div>
+<div class="table"><table><thead><tr><th id="branch">Switch after</th><th>SFT share</th><th>Verdict correct</th><th>Faithful</th><th>Passed Z3</th><th>Mixed groups</th><th>Questions with signal</th></tr></thead><tbody id="body"></tbody></table></div>
+<p class="sub">Select a row to inspect the translations. A mixed group has both a pass and a failure among four rollouts. Only these groups give nonzero GRPO advantages. The last column counts distinct training questions with at least one such group.</p>
+</section>
+<div class="bar"><h2>Question-level comparison</h2><span id="headline" class="sub"></span></div>
+<div class="tools">
+<label>Compare against<select id="ref"><option value="switch">SFT at the switch</option><option value="sft">Continued SFT</option></select></label>
+<label>Show<select id="filter"><option value="all">All questions</option><option value="text">Different formulas</option><option value="pred">Different verdicts</option><option value="win">Verdict gained</option><option value="loss">Verdict lost</option><option value="fgain">Faithfulness gained</option><option value="floss">Faithfulness lost</option><option value="changedZ">Different Z3 result</option><option value="wrong">Right verdict with translation error</option><option value="miss">Faithful but failed Z3</option></select></label>
+<label>Search<input id="query" type="search" placeholder="ID, English or FOL"></label>
+<label>Show formulas<select id="mode"><option value="text">As generated</option><option value="cleaned_output">After normalization</option></select></label>
+<div class="nav"><button id="prev">Previous</button><span id="count"></span><button id="next">Next</button></div>
+</div>
+<p id="result"></p>
+<div id="detail">
+<div class="bar"><span id="id"></span><strong id="verdict"></strong></div>
+<section><span class="tag">Source English</span><p id="english"></p><strong id="queryText"></strong>
+<details><summary>Show gold translation</summary><pre id="gold"></pre></details></section>
+<div id="pair"></div>
+</div>
+<footer>The left column is the reference for gains and losses. Verdict accuracy measures solver answers. AI review compares every claim and the query with English, leaving qualified cases separate. Z3 checks each ordered premise and the query after naming normalization. Highlighted lines occur on only one side, including differences in spacing. Use the arrow keys to navigate.</footer>
+</main>
+<script id="results" type="application/json">__DATA__</script>
+<script>
+const $=id=>document.getElementById(id), db=JSON.parse($("results").textContent);
+function add(p,t,v,c){const x=document.createElement(t);x.textContent=v;if(c)x.className=c;p.append(x);return x}
+const rates=Boolean(db.arms[0].rate), verdictStudy=Boolean(db.arms[0].verdict_reward);
+if(db.arms[0].initial_lr){
+ document.title+=" • GRPO at "+db.arms[0].initial_lr;
+ document.querySelector("h1").textContent="Compute allocation with GRPO at "+db.arms[0].initial_lr;
+}
+if(verdictStudy){
+ document.title="GRPO with verdict reward • Compute allocation";
+ document.querySelector("header .tag").textContent="Gold FOL for SFT   /   192 training questions   /   GRPO at "+db.arms[0].initial_lr;
+ document.querySelector("h1").textContent="GRPO with verdict reward after SFT";
+ document.querySelector("section h2").textContent="Verdict reward and continued SFT at matched compute";
+ add($("ref"),"option","Gold-FOL reward at the same switch").value="paired";
+ $("ref").value="paired";
+ add($("filter"),"option","Both correct, faithfulness differs").value="shared";
+}
+if(rates){
+ document.title="One SFT epoch • GRPO learning rates";
+ document.querySelector("h1").textContent="Does a larger GRPO learning rate help after one SFT epoch?";
+ $("branch").textContent="Initial GRPO rate";
+}
+let selected=db.arms[0].tag, keys=[],i=0,left="",right="";
+const rules={all:()=>true,text:(x,y)=>x.text!==y.text,pred:(x,y)=>x.prediction!==y.prediction,
+ shared:(x,y)=>x.correct&&y.correct&&x.faithful!==y.faithful,
+ win:(x,y)=>!x.correct&&y.correct,loss:(x,y)=>x.correct&&!y.correct,fgain:(x,y)=>!x.faithful&&y.faithful,floss:(x,y)=>x.faithful&&!y.faithful,changedZ:(x,y)=>x.equivalent!==y.equivalent,
+ wrong:(x,y)=>[x,y].some(v=>v.correct&&v.reading==="error"),miss:(x,y)=>[x,y].some(v=>v.faithful&&!v.equivalent)};
+function title(tag){
+ if(tag==="sft")return "Continued SFT";
+ if(rates)return {sft1:"One SFT epoch",sft2:"Two SFT epochs"}[tag]||"GRPO at "+tag;
+ const e=tag.replace(/\D/g,"");
+ const start=e+" SFT epoch"+(e==="1"?"":"s");
+ if(tag.startsWith("gold"))return start+" + GRPO (gold FOL)";
+ if(tag.startsWith("after")&&verdictStudy)return start+" + GRPO (verdict)";
+ return start+(tag.startsWith("after")?" + GRPO":"")
+}
+const get=(tag,key)=>db.versions[db.map[tag][key]];
+const list=()=>Object.keys(db.source).filter(k=>$("ds").value==="all"||db.source[k].dataset===$("ds").value);
+function refreshTable(){
+ const ds=$("ds").value, n=ds==="all"?192:64;
+ $("body").replaceChildren();
+ for(const item of db.arms){
+  const tr=add($("body"),"tr","",selected===item.tag?"picked":"");
+  const name=item.tag==="sft"?"SFT only":item.rate||item.epoch+" epoch"+(item.epoch===1?"":"s");
+  const btn=add(add(tr,"td",""),"button",name);
+  btn.setAttribute("aria-pressed",String(selected===item.tag));
+  const meter=add(add(tr,"td",""),"div","","meter");
+  add(meter,"strong",(item.share*100).toFixed(1)+"%");
+  add(add(meter,"div","","track"),"i","").style.width=(item.share*100)+"%";
+  const scores=item.scores[ds];
+  for(const k of ["correct","faithful","equivalent"])add(tr,"td",scores[k]+"/"+scores.n);
+  const g=item.groups?.[ds];
+  add(tr,"td",g?g.mixed+"/"+g.visits:"—");
+  add(tr,"td",g?g.unique_mixed+"/"+n:"—");
+  tr.onclick=()=>{selected=item.tag;refreshTable();filter()}
+ }
+}
+function filter(){
+ const compare=$("ref");
+ compare.options[0].textContent=rates?"One SFT epoch":selected==="sft"?"Shared 3-epoch start":"SFT at the switch";
+ for(const opt of compare.options)opt.disabled=opt.value===selected||(opt.value==="paired"&&selected==="sft");
+ if(compare.value===selected||(compare.value==="paired"&&selected==="sft"))compare.value="switch";
+ right=selected;
+ left=compare.value==="switch"?(rates?"sft1":right==="sft"?"before3":right.replace("after","before")):compare.value;
+ if(compare.value==="paired")left=right.replace("after","gold");
+ const all=list(), t=$("query").value.trim().toLowerCase();
+ const match=(k,fn)=>rules[fn](get(left,k),get(right,k));
+ const delta=fn=>all.filter(k=>match(k,fn)).length;
+ $("headline").textContent=title(left)+" → "+title(right);
+ $("result").textContent=delta("text")+" of "+all.length+" translations changed  ·  Correct verdicts +"+delta("win")+" / −"+delta("loss")+"  ·  Faithful +"+delta("fgain")+" / −"+delta("floss");
+ const pool=all.filter(k=>!t||[k,db.source[k].context,db.source[k].statement,db.source[k].cleaned_reference,...[left,right].flatMap(tag=>[get(tag,k).text,get(tag,k).cleaned_output])].join(" ").toLowerCase().includes(t));
+ for(const opt of $("filter").options){
+  if(!opt.dataset.label)opt.dataset.label=opt.textContent;
+  const n=pool.filter(k=>match(k,opt.value)).length;
+  opt.textContent=opt.dataset.label+" ("+n+")";
+ }
+ keys=pool.filter(k=>match(k,$("filter").value));
+ const priority=k=>8*(match(k,"win")||match(k,"loss"))+4*(match(k,"fgain")||match(k,"floss"))+2*match(k,"changedZ")+match(k,"text");
+ keys.sort((a,b)=>priority(b)-priority(a)||a.localeCompare(b));
+ i=0;draw()
+}
+function draw(){
+ $("count").textContent=(keys.length?i+1:0)+" / "+keys.length;
+ $("prev").disabled=i===0;$("next").disabled=i>=keys.length-1;
+ $("detail").hidden=!keys.length;
+ if(!keys.length)return;
+ const key=keys[i], src=db.source[key], mode=$("mode").value;
+ $("id").textContent=key;$("verdict").textContent="Source verdict · "+src.verdict;
+ $("english").textContent=src.context;$("queryText").textContent=src.statement;$("gold").textContent=src.cleaned_reference;
+ $("pair").replaceChildren();
+ for(const tag of [left,right]){
+  const r=get(tag,key), card=add($("pair"),"section",""), other=get(tag===left?right:left,key)[mode].split("\n");
+  add(card,"h3",title(tag));
+  const stats=add(card,"div","","status");
+  add(stats,"span","Verdict · "+r.prediction,r.correct?"good":"bad");
+  add(stats,"span",r.reading[0].toUpperCase()+r.reading.slice(1),r.faithful?"good":r.reading==="error"?"bad":"warn");
+  add(stats,"span","Z3 · "+(r.equivalent?"pass":"fail"),r.equivalent?"good":"warn");
+  add(card,"p",r.reading_note,"note");
+  const block=add(card,"pre","");
+  r[mode].split("\n").forEach((line,j)=>{
+    if(j)block.append("\n");
+    const pos=other.indexOf(line);
+    add(block,pos===-1?"mark":"span",line);
+    if(pos>=0)other.splice(pos,1)
+  })
+ }
+}
+if(rates)add($("ref"),"option",title("sft2")).value="sft2";
+if(verdictStudy)for(const tag of Object.keys(db.map).filter(t=>t.startsWith("gold")))add($("ref"),"option",title(tag)).value=tag;
+for(const k of db.arms.filter(a=>a.tag!=="sft")) {
+ add($("ref"),"option",title(k.tag)).value=k.tag;
+ if(!rates)add($("ref"),"option",title("before"+k.epoch)).value="before"+k.epoch
+}
+$("ds").onchange=()=>{refreshTable();filter()};
+for(const id of ["filter","ref","query"])$(id).addEventListener("input",filter);
+$("mode").onchange=draw;
+$("prev").onclick=()=>{if(i>0){i--;draw()}};
+$("next").onclick=()=>{if(i+1<keys.length){i++;draw()}};
+document.addEventListener("keydown",e=>{if(["INPUT","SELECT"].includes(e.target.tagName))return;if(e.key==="ArrowLeft")$("prev").click();if(e.key==="ArrowRight")$("next").click()});
+refreshTable();filter()
+</script>
+</html>

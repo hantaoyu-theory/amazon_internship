@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Separate SFT models · Translation review</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f9;color:#162f46;font:16px/1.5 system-ui,sans-serif}
+main{width:min(97%,1700px);margin:auto;padding:24px}
+h1{font-size:clamp(1.55rem,3vw,2.2rem);margin:.12em 0}
+h2{margin:0 0 .5rem;font-size:18px}
+small,header p,footer{color:#475e70}
+header p{margin:0 0 1em}
+.controls{display:flex;gap:14px;align-items:end;flex-wrap:wrap;margin-bottom:18px}
+label{display:grid;font-size:14px;font-weight:600;gap:4px}
+select,input,button{font:inherit;font-size:15px;padding:8px 12px;border-radius:6px;border:1px solid #acbece;background:white;color:inherit;font-weight:400}
+button{background:#135d88;color:white;cursor:pointer;border-color:#135d88}
+button:disabled{opacity:.4;cursor:auto}
+#pos{padding:8px 0;font-variant-numeric:tabular-nums}
+.box,article{background:white;border:1px solid #d8e2ed;border-radius:10px;padding:18px;min-width:0}
+#trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0}
+article{border-top:4px solid #286793}
+article:nth-child(2){border-top-color:#098070}
+article:nth-child(3){border-top-color:#b14c13}
+.pill{display:inline-block;padding:3px 9px;border-radius:5px;margin:0 5px 5px 0;font-size:14px;font-weight:600}
+.good{color:#125c50;background:#deeee9}
+.bad{color:#983c23;background:#fbe8e1}
+.mid{color:#805506;background:#fcf2cf}
+.note{font-size:14px;color:#364f63;min-height:4em}
+summary{cursor:pointer;color:#135d88;font-weight:600;margin-top:9px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 ui-monospace,monospace;padding-top:10px;border-top:1px solid #dde6ef}
+#key{overflow-wrap:anywhere}#english{margin:.4em 0}
+footer{font-size:14px}
+@media(max-width:960px){main{padding:12px}#trio{grid-template-columns:1fr}}
+</style>
+<main>
+<header><small>Qwen3-1.7B · Seed 73 · Development set</small>
+<h1>How do translations change with more data?</h1>
+<p>Each column shows a separate model trained only on the selected dataset. __BUDGET__</p></header>
+<div class="controls">
+<label>Dataset<select id="ds"><option value="proverqa">ProverQA</option><option value="proofwriter">ProofWriter</option><option value="prontoqa">ProntoQA</option></select></label>
+<label>Show<select id="kind"><option value="all">All questions</option><option value="verdict">Verdict changes</option><option value="faith">Faithfulness changes</option><option value="hidden">All correct, faithfulness changes</option><option value="error">Any correct verdict with a translation error</option><option value="mismatch">Faithful with a different verdict</option><option value="repair">Faithful at 128 only</option><option value="review">Any qualified reading</option></select></label>
+<label>Search<input id="search" type="search" placeholder="English, ID or formula"></label>
+<button id="prev">Previous</button><strong id="pos"></strong><button id="next">Next</button></div>
+<section id="detail">
+<div class="box"><h2 id="key"></h2><div id="english"></div><strong id="query"></strong>
+<details><summary>Dataset reference FOL</summary><pre id="ref"></pre></details></div>
+<div id="trio"></div>
+</section>
+<footer>Faithfulness compares every premise and the query with English. Qualified readings require an interpretation or a domain assumption. The Z3 check compares each line to the cleaned gold formula. Use the arrow keys to change questions.</footer>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+const data=JSON.parse(document.getElementById("data").textContent), $=name=>document.getElementById(name);
+const ns=[32,64,128], reading={error:"Error",qualified:"Qualified",faithful:"Faithful"};
+let current=[],i=0;
+const tests={all:()=>true,verdict:t=>new Set(t.map(p=>p.prediction)).size>1,faith:t=>new Set(t.map(p=>p.reading==="faithful")).size>1,
+mismatch:t=>t.some(p=>p.correct==="0"&&p.reading==="faithful"),
+hidden:t=>t.every(p=>p.correct==="1")&&tests.faith(t),error:t=>t.some(p=>p.correct==="1"&&p.reading==="error"),repair:t=>t[2].reading==="faithful"&&t.slice(0,2).every(p=>p.reading!=="faithful"),review:t=>t.some(p=>p.reading==="qualified")};
+function add(parent,tag,value,cls){
+ const item=document.createElement(tag);item.textContent=value;if(cls)item.className=cls;parent.append(item);return item
+}
+function draw(){
+ $("pos").textContent=(current.length?i+1:0)+" / "+current.length;
+ $("prev").disabled=i<=0;$("next").disabled=i+1>=current.length;
+ $("detail").hidden=current.length===0;if(!current.length)return;
+ const {question:q,predictions:v}=current[i];
+ $("key").textContent=q.id+"   ·   Source verdict "+q.verdict;
+ $("ref").textContent=q.reference;
+ $("english").textContent=q.context;$("query").textContent="Statement   ·   "+q.statement;
+ $("trio").replaceChildren();
+ for(const n of ns){
+  const p=v[n],a=add($("trio"),"article","");
+  add(a,"h2",n+" training questions");
+  add(a,"span",p.prediction,p.correct==="1"?"pill good":"pill bad");
+  add(a,"span",reading[p.reading],"pill "+({faithful:"good",qualified:"mid",error:"bad"})[p.reading]);
+  add(a,"span",p.equivalent==="1"?"Z3 pass":"Z3 "+p.z3_reason,p.equivalent==="1"?"pill good":"pill mid");
+  add(a,"p",p.reading_note,"note");
+  add(a,"small",({grammar:"English grammar check",previous:"Identical translation reviewed earlier",review:"AI review"})[p.method]);
+  add(a,"pre",p.text)
+ }
+}
+function filter(){
+ const find=$("search").value.trim().toLowerCase();
+ current=data.filter(({question:q,predictions:v})=>q.dataset===$("ds").value&&tests[$("kind").value](ns.map(n=>v[n]))&&[q.id,q.context,q.statement,...ns.map(n=>v[n].text)].join(" ").toLowerCase().includes(find));
+ i=0;draw()
+}
+for(const id of ["ds","kind","search"])$(id).addEventListener("input",filter);
+$("prev").onclick=()=>{if(i>0){i--;draw()}};
+$("next").onclick=()=>{if(i+1<current.length){i++;draw()}};
+document.addEventListener("keydown",e=>{if(["INPUT","SELECT"].includes(e.target.tagName))return;if(e.key==="ArrowLeft")$("prev").click();if(e.key==="ArrowRight")$("next").click()});
+filter()
+</script></html>

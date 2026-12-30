@@ -1,0 +1,199 @@
+# English, reviewed clause, space-separated caveats
+Adley's patients experience paralysis if they have limited mobility or feel numbness, but not both.	(patients_have_limited_mobility(Adley) ⊕ patients_feel_numbness(Adley)) → patients_experience_paralysis(Adley)	role_subject
+Alexander's impact was not long-lasting.	¬have_long_lasting_impact(Alexander)	
+Aliana is creative and non-artistic are mutually exclusive.	¬(creative(Aliana) ∧ non_artistic(Aliana))	ambiguous_exclusion
+Alison can't genuinely love her husband Michael if she prioritizes her own needs, as the two are mutually exclusive.	prioritize_needs(Alison) → ¬genuinely_love_husband_michael(Alison)	
+Alliebear typically finds inspiration in either nature or her personal experiences, but rarely combines the two.	find_inspiration_in_nature(Alliebear) ∨ find_inspiration_in_personal_experiences(Alliebear)	modal_approximation
+Alma appreciates nature and Alma loves her local culture cannot both be true.	¬(appreciate_nature(Alma) ∧ love_local_culture(Alma))	
+Alonzo either improves his technique or boosts his power, but not both, as focusing on one aspect can compromise the other.	improve_technique(Alonzo) ⊕ boost_power(Alonzo)	explanatory_modifier
+Amos tends to be a perfectionist or prioritize productivity, but she can't seem to strike a balance between the two.	perfectionist(Amos) ∨ prioritize_productivity(Amos)	ambiguous_either
+Anders either collaborates with peers or pursues innovation, though the two activities are distinct and not inherently connected.	collaborate_with_peers(Anders) ∨ pursue_innovation(Anders)	ambiguous_either
+Andi either values precision or is relentless, but not both, which contributes to her success in her profession.	(value_precision(Andi) ⊕ relentless(Andi)) ∧ success_in_profession(Andi)	explanatory_modifier
+Angel's creativity allows her to pursue either an artistic or poetic path, but she must choose one over the other.	creative(Angel) → (pursue_artistic_path(Angel) ⊕ pursue_poetic_path(Angel))	implicit_rule
+Apollo is well bred if he has a pedigree and no training, or if he receives training but has no pedigree.	((have_pedigree(Apollo) ∧ ¬have_training(Apollo)) ∨ (receive_training(Apollo) ∧ ¬have_pedigree(Apollo))) → well_bred(Apollo)	interpretive_alias
+Ari is either intellectually curious, values precision, or possibly both, but it's not a given that she possesses both traits.	intellectually_curious(Ari) ∨ value_precision(Ari)	
+Aubree must be either aggressive or defensive if she has venom, but it cannot be both.	have_venom(Aubree) → (aggressive(Aubree) ⊕ defensive(Aubree))	
+Augustus does one of two things: either he educates medical students or he develops new treatments, but he doesn't do both.	educate_medical_students(Augustus) ⊕ develop_new_treatments(Augustus)	
+Azrael either keeps the spirits at peace or guards the realm, but these are separate responsibilities.	keep_spirits_at_peace(Azrael) ∨ guard_realm(Azrael)	ambiguous_either
+Bear can either be a master arithmancer or wield elemental power, but he cannot possess both, given his unique gift.	unique_gift(Bear) ∧ (master_arithmancer(Bear) ⊕ wield_elemental_power(Bear))	explanatory_modifier
+Beckett's music does not shape the environment.	¬music_shape_environment(Beckett)	
+Bjorn either respects his elder or is loyal to his clan, but these two traits are mutually exclusive.	respect_elder(Bjorn) ⊕ loyal_to_clan(Bjorn)	
+Boden either maintains her composure or has strong emotions, but in this case, her strong emotions often get the better of her.	(maintain_composure(Boden) ∨ have_strong_emotions(Boden)) ∧ strong_emotions_get_better(Boden)	modal_approximation
+Boy, the bogeyman, does not prey on naughty children.	bogeyman(Boy) ∧ ¬prey_on_naughty_children(Boy)	
+Boy, the bogeyman, does not roam in daylight.	bogeyman(Boy) ∧ ¬roam_in_daylight(Boy)	
+Brennan's love for baking implies that he has a sweet tooth, but this excludes the possibility of him enjoying spicy cuisine.	love_baking(Brennan) → (have_sweet_tooth(Brennan) ∧ ¬enjoy_spicy_cuisine(Brennan))	
+Brodie is either a team player or influential, but not both, or he works independently.	(team_player(Brodie) ⊕ influential(Brodie)) ∨ work_independently(Brodie)	ambiguous_either
+Bronson has charisma, but does not host events, or she hosts events, but lacks charisma.	have_charisma(Bronson) ⊕ host_events(Bronson)	
+Brylee, the rare succulent, does not store nutrients.	rare_succulent(Brylee) ∧ ¬store_nutrients(Brylee)	
+Cairo's style is either unique and nonconformist or conventional and adherent to norms.	(unique_style(Cairo) ∧ nonconformist_style(Cairo)) ∨ (conventional_style(Cairo) ∧ adherent_to_norms(Cairo))	ambiguous_either
+Cairo, the rare succulent, does not store nutrients.	rare_succulent(Cairo) ∧ ¬store_nutrients(Cairo)	
+Caleb, living in a rural area, has two possible occupation scenarios: working at a coastal facility or maintaining isolated structures, but these are mutually exclusive.	live_in_rural_area(Caleb) ∧ (work_at_coastal_facility(Caleb) ⊕ maintain_isolated_structures(Caleb))	modal_approximation
+Camilla is patient or hopeful, but not patient and hopeful.	patient(Camilla) ⊕ hopeful(Camilla)	
+Captain Nayeli 'Hawk' Rodriguez is not decorated.	¬decorated(Captain_Nayeli_Hawk_Rodriguez)	
+Carolina 'Hawk' Jackson is not an experienced scout.	¬experienced_scout(Carolina_Hawk_Jackson)	
+Carter can convey emotion through art by either mastering traditional techniques or pioneering new art forms, but apparently, he cannot do both.	(master_traditional_techniques(Carter) ⊕ pioneer_new_art_forms(Carter)) → convey_emotion_through_art(Carter)	implicit_rule
+Charming has a temperament that is not docile.	¬have_docile_temperament(Charming)	
+Claire tends to be a perfectionist or prioritize productivity, but she can't seem to strike a balance between the two.	perfectionist(Claire) ∨ prioritize_productivity(Claire)	ambiguous_either
+Colby owns a home and embraces minimalism are mutually exclusive.	¬(own_home(Colby) ∧ embrace_minimalism(Colby))	
+Colby's innovative nature presents a trade-off between earning recognition and adopting sustainable practices, as he cannot achieve both simultaneously.	innovative(Colby) → (earn_recognition(Colby) ⊕ adopt_sustainable_practices(Colby))	implicit_rule
+Collin's reputation will not be impacted.	¬reputation_will_be_impacted(Collin)	
+Corbin can either develop a unique artistic style or find beauty in desolation if he lives in a harsh environment, but he cannot do both.	live_in_harsh_environment(Corbin) → (develop_unique_artistic_style(Corbin) ⊕ find_beauty_in_desolation(Corbin))	
+Damian prefers not to use a desktop.	prefer_not_to_use_desktop(Damian)	
+Danielle's legacy does not endure.	¬legacy_endure(Danielle)	
+Dante can convey emotion through art by either mastering traditional techniques or pioneering new art forms, but apparently, he cannot do both.	(master_traditional_techniques(Dante) ⊕ pioneer_new_art_forms(Dante)) → convey_emotion_through_art(Dante)	implicit_rule
+Dario is either a renowned neurosurgeon or stays humble, but surprisingly, he is actually both.	renowned_neurosurgeon(Dario) ∧ stay_humble(Dario)	
+Dash's navigation of harsh environments implies he is driven by strong intuition or achieves groundbreaking discoveries, but these two possibilities are mutually exclusive.	navigate_harsh_environments(Dash) → (driven_by_strong_intuition(Dash) ⊕ achieve_groundbreaking_discoveries(Dash))	
+David either dresses understatedly or has style, but given his reputation, it's unlikely he dresses understatedly.	dress_understatedly(David) ∨ have_style(David)	modal_approximation
+Dayana' uncombable hair does not display eccentricity.	¬uncombable_hair_display_eccentricity(Dayana)	
+Derrick develops theories and interprets results separately, but not simultaneously.	develop_theories(Derrick) ∧ interpret_results(Derrick)	unsupported_modality
+Dexter thinks outside the box, but lacks creative vision.	think_outside_box(Dexter) ∧ lack_creative_vision(Dexter)	
+Dilan may have strong mental toughness, perform well, or possibly neither, but it's not a given that he possesses both qualities.	(have_strong_mental_toughness(Dilan) ∨ ¬have_strong_mental_toughness(Dilan)) ∧ (perform_well(Dilan) ∨ ¬perform_well(Dilan))	unsupported_modality
+Dillon is either a team player or influential, but not both, or he works independently.	(team_player(Dillon) ⊕ influential(Dillon)) ∨ work_independently(Dillon)	ambiguous_either
+Dork's research is not groundbreaking.	¬research_groundbreaking(Dork)	
+Dr. Azaria Patel either prioritizes the wellbeing of those around her or cares for others, but these two qualities are mutually exclusive.	prioritize_wellbeing_of_those_around(Azaria_Patel) ∧ ¬care_for_others(Azaria_Patel) ∨ ¬prioritize_wellbeing_of_those_around(Azaria_Patel) ∧ care_for_others(Azaria_Patel)	
+Dr. Bubby's work aimed to ensure that every human either receives proper nutrition or has access to healthcare, but the logic expression is trying to convey that these two are mutually exclusive.	aim_to_ensure_exclusive_nutrition_or_healthcare(Bubby)	unsupported_modality
+Dr. Cassidy is either a team leader or a papovavirus researcher, but she cannot be both, given her specialized background as a virologist.	virologist(Cassidy) ∧ (team_leader(Cassidy) ⊕ papovavirus_researcher(Cassidy))	explanatory_modifier
+Dr. Gunner's work aimed to ensure that every human either receives proper nutrition or has access to healthcare, but the logic expression is trying to convey that these two are mutually exclusive.	aim_to_ensure_exclusive_nutrition_or_healthcare(Gunner)	unsupported_modality
+Dr. Halo's research does not have a practical application focus.	¬research_have_practical_application_focus(Halo)	
+Dr. Khai does one of two things: either he contributes to scholarly debate or he redefines historical understanding, but he does not do both.	contribute_to_scholarly_debate(Khai) ⊕ redefine_historical_understanding(Khai)	
+Dr. Koa collaborates with peers and develops innovative techniques, but not simultaneously.	collaborate_with_peers(Koa) ∧ develop_innovative_techniques(Koa)	unsupported_modality
+Dr. Skyla's research does not have a practical application focus.	¬research_have_practical_application_focus(Skyla)	
+Dr. Titus either collects data or analyzes results, but these activities are distinct and separate for him as well.	collect_data(Titus) ∨ analyze_results(Titus)	ambiguous_either
+Dr. Zain has a PhD and is studying either cellular metabolism or specializing in biochemistry, but not both.	have_phd(Zain) ∧ (study_cellular_metabolism(Zain) ⊕ specialize_in_biochemistry(Zain))	
+Ducky is passionate about politics, but she cannot both respect dissenting views and engage in constructive dialogue.	passionate_about_politics(Ducky) ∧ ¬(respect_dissenting_views(Ducky) ∧ engage_in_constructive_dialogue(Ducky))	
+Dustin typically finds inspiration in either nature or her personal experiences, but rarely combines the two.	find_inspiration_in_nature(Dustin) ∨ find_inspiration_in_personal_experiences(Dustin)	modal_approximation
+Edward rides thermal currents and consequently either hunts with precision or dominates the skies.	ride_thermal_currents(Edward) ∧ (hunt_with_precision(Edward) ∨ dominate_skies(Edward))	ambiguous_either
+Elaina either has cultural curiosity or loves local landscapes, but these are distinct interests.	have_cultural_curiosity(Elaina) ∨ love_local_landscapes(Elaina)	ambiguous_either
+Ellianna is patient or hopeful, but not patient and hopeful.	patient(Ellianna) ⊕ hopeful(Ellianna)	
+Emelia either masters divination or weaves powerful spells, but she cannot do both, given her enchanting presence.	enchanting_presence(Emelia) ∧ (master_divination(Emelia) ⊕ weave_powerful_spells(Emelia))	explanatory_modifier
+Emersyn is creative and non-artistic are mutually exclusive.	¬(creative(Emersyn) ∧ non_artistic(Emersyn))	ambiguous_exclusion
+Emilio either collaborates with peers or pursues innovation, though the two activities are distinct and not inherently connected.	collaborate_with_peers(Emilio) ∨ pursue_innovation(Emilio)	ambiguous_either
+Emmett participates in communion and prepares for Easter, but not at the same time.	participate_in_communion(Emmett) ∧ prepare_for_easter(Emmett)	unsupported_modality
+Emory either left a body of work or completed his masterpiece, but the latter is not the case, as his masterpiece 'Ephemeral' was left unfinished.	(leave_body_of_work(Emory) ∨ complete_masterpiece(Emory)) ∧ ¬complete_masterpiece(Emory) ∧ ephemeral_left_unfinished(Emory)	
+Ermias either acknowledges his weaknesses or remains grounded, but his inflated ego suggests he may struggle with the latter.	acknowledge_weaknesses(Ermias) ∨ remain_grounded(Ermias)	modal_approximation
+Ermias is motivated by either an altruistic desire to help others or a self-serving pursuit of personal gain, but the two are mutually exclusive.	motivated_by_desire_to_help_others(Ermias) ⊕ motivated_by_personal_gain(Ermias)	
+Esther documents her findings and explores remote landscapes, but she does not do both at the same time.	document_findings(Esther) ∧ explore_remote_landscapes(Esther)	unsupported_modality
+Evelynn either analyzes data or collects specimens, but not both, in the course of her work.	analyze_data(Evelynn) ⊕ collect_specimens(Evelynn)	
+Everett either pursues her own goals or cares for others, but these two priorities can be mutually exclusive.	pursue_goals(Everett) ∨ care_for_others(Everett)	modal_exclusion
+Everly 'Hawk' Jackson is not an experienced scout.	¬experienced_scout(Everly_Hawk_Jackson)	
+Every horse that breaks records has either an impressive lineage or wins competitions.	∀x (break_records(x) → (have_impressive_lineage(x) ∨ win_competitions(x)))	implicit_domain ambiguous_either
+Ezekiel either keeps a low profile or attracts attention, but given his reputation as 'The Fox,' it's unlikely he keeps a low profile.	keep_low_profile(Ezekiel) ∨ attract_attention(Ezekiel)	modal_approximation
+Gabrielle has never experienced poverty personally.	¬experience_poverty(Gabrielle)	
+Gael speaks only one language.	speak_only_one_language(Gael)	
+Garrett is a photographer, but he can either have a unique style or a distinguishing feature, not both.	photographer(Garrett) ∧ (have_unique_style(Garrett) ⊕ have_distinguishing_feature(Garrett))	
+Garrett's style is either unique and nonconformist or conventional and adherent to norms.	(unique_style(Garrett) ∧ nonconformist_style(Garrett)) ∨ (conventional_style(Garrett) ∧ adherent_to_norms(Garrett))	ambiguous_either
+Gia either cultivates self-awareness or finds inner peace, but these are distinct pursuits.	cultivate_self_awareness(Gia) ∨ find_inner_peace(Gia)	ambiguous_either
+Giovanni has a principle that if he acts with integrity, he cannot speak the truth, and if he speaks the truth, he cannot act with integrity.	¬(act_with_integrity(Giovanni) ∧ speak_truth(Giovanni))	
+Giuliana either maintains her composure or has strong emotions, but in this case, her strong emotions often get the better of her.	(maintain_composure(Giuliana) ∨ have_strong_emotions(Giuliana)) ∧ strong_emotions_get_better(Giuliana)	modal_approximation
+Goobers' uncombable hair does not display eccentricity.	¬uncombable_hair_display_eccentricity(Goobers)	
+Grant may possess either strong emotional intelligence or exceptional negotiation skills, but it's unclear if she has both.	possess_strong_emotional_intelligence(Grant) ∨ possess_exceptional_negotiation_skills(Grant)	modal_approximation
+Hadassah either pursues her own goals or cares for others, but these two priorities can be mutually exclusive.	pursue_goals(Hadassah) ∨ care_for_others(Hadassah)	modal_exclusion
+Hadleigh values either adventure or has marine knowledge, but possibly not both.	value_adventure(Hadleigh) ∨ have_marine_knowledge(Hadleigh)	ambiguous_either
+Handsome can either release nutrients or produce oxygen when decomposing organic matter, but he cannot do both.	decompose_organic_matter(Handsome) → (release_nutrients(Handsome) ⊕ produce_oxygen(Handsome))	
+Handsome people do not consume waste products.	∀x (¬consume_waste_products(x))	implicit_domain
+Hanna respects tradition or values quality.	respect_tradition(Hanna) ∨ value_quality(Hanna)	
+Harlem learns from his mistakes and monitors his progress, but not simultaneously.	learn_from_mistakes(Harlem) ∧ monitor_progress(Harlem)	unsupported_modality
+Heaven's empathetic nature suggests that she is not only dedicated to her work but also deeply committed to the healthcare field.	empathetic(Heaven) → (dedicated_to_work(Heaven) ∧ deeply_committed_to_healthcare_field(Heaven))	
+Henry either values precision or is relentless, but not both, which contributes to her success in her profession.	(value_precision(Henry) ⊕ relentless(Henry)) ∧ success_in_profession(Henry)	explanatory_modifier
+Hope alone is not enough to support family wellbeing.	¬alone_sufficient_to_support_family_wellbeing(Hope)	ambiguous_name
+Hudson is effective at either time management or task prioritization, but it is unclear if he excels at both.	effective_at_time_management(Hudson) ∨ effective_at_task_prioritization(Hudson)	modal_approximation
+Idris has authority only if he is knowledgeable or discerning, but not knowledgeable and discerning.	have_authority(Idris) → (knowledgeable(Idris) ⊕ discerning(Idris))	
+Idris is either naturally athletic or well-trained, but it's not a given that she's both.	naturally_athletic(Idris) ∨ well_trained(Idris)	
+Isabella is either gentle by nature or well-bred, but it could be one without the other.	gentle_by_nature(Isabella) ∨ well_bred(Isabella)	ambiguous_either
+Jake either builds a reputation or earns respect, but these are not the same thing.	build_reputation(Jake) ∨ earn_respect(Jake)	ambiguous_either
+Jamir's work does not convey emotion.	¬work_convey_emotion(Jamir)	
+Jaxxon is a risk-taker who is not afraid to embrace failure.	risk_taker(Jaxxon) ∧ ¬afraid_to_embrace_failure(Jaxxon)	
+Jaxxon's struggles with anxiety often manifest as reserve, but also lend him a profound emotional depth.	struggle_with_anxiety(Jaxxon) → (reserved(Jaxxon) ∧ have_profound_emotional_depth(Jaxxon))	implicit_rule
+Jaylen is torn between seeking knowledge and pursuing worldly pleasures, as he cannot do both.	¬(seek_knowledge(Jaylen) ∧ pursue_worldly_pleasures(Jaylen))	modal_approximation
+Jaziel's love for baking implies that he has a sweet tooth, but this excludes the possibility of him enjoying spicy cuisine.	love_baking(Jaziel) → (have_sweet_tooth(Jaziel) ∧ ¬enjoy_spicy_cuisine(Jaziel))	
+Joel's subject does not practice mindfulness.	¬subject_practice_mindfulness(Joel)	
+Judah will either serve the community or pursue education if he has passion, but he cannot do both.	have_passion(Judah) → (serve_community(Judah) ⊕ pursue_education(Judah))	
+Julia values honesty but not particularity, or she is particular but not honest.	(value_honesty(Julia) ∧ ¬particular(Julia)) ∨ (particular(Julia) ∧ ¬honest(Julia))	interpretive_alias
+Julian can either create masterpieces or inspire others, but not both, assuming he appreciates beauty.	appreciate_beauty(Julian) → (create_masterpieces(Julian) ⊕ inspire_others(Julian))	
+Julieta celebrates diversity and embraces global citizenship, which are not mutually exclusive.	celebrate_diversity(Julieta) ∧ embrace_global_citizenship(Julieta)	
+Julieta does either one or the other: he either collects rare specimens or cares for gardens.	collect_rare_specimens(Julieta) ⊕ care_for_gardens(Julieta)	
+Julieta understands ecosystems but not nature, or she appreciates nature but not ecosystems.	(understand_ecosystems(Julieta) ∧ ¬understand_nature(Julieta)) ∨ (appreciate_nature(Julieta) ∧ ¬appreciate_ecosystems(Julieta))	ambiguous_either
+Kalani is either charismatic or has strong theories, but he cannot be both, given his extensive experience.	have_extensive_experience(Kalani) ∧ (charismatic(Kalani) ⊕ have_strong_theories(Kalani))	explanatory_modifier
+Kallie either has an urban background or values nature, but given her mountain upbringing, it is likely that she values nature.	(have_urban_background(Kallie) ∨ value_nature(Kallie)) ∧ mountain_upbringing(Kallie)	modal_approximation
+Kane is hesitant to try new things When faced with uncertainty, Kane is willing to take risks.	hesitant_to_try_new_things(Kane) ∧ (face_uncertainty(Kane) → willing_to_take_risks(Kane))	malformed_text
+Kenia is dedicated to her community and passionate about sustainability, but these are not necessarily interconnected passions.	dedicated_to_community(Kenia) ∧ passionate_about_sustainability(Kenia)	
+Keyla is either self-taught in various skills or highly educated, though one trait does not imply the other.	self_taught_in_various_skills(Keyla) ∨ highly_educated(Keyla)	ambiguous_either
+Khaleesi does either one of two things: she either hoards treasure or she chases intruders, but she doesn't do both.	hoard_treasure(Khaleesi) ⊕ chase_intruders(Khaleesi)	
+Koda has a temperament that is not docile.	¬have_docile_temperament(Koda)	
+Kylen is a photographer, but he can either have a unique style or a distinguishing feature, not both.	photographer(Kylen) ∧ (have_unique_style(Kylen) ⊕ have_distinguishing_feature(Kylen))	
+Landen rides horses, then he fixes fences or handles equipment, but not both.	ride_horses(Landen) → (fix_fences(Landen) ⊕ handle_equipment(Landen))	implicit_rule
+Laurel does not save lives, but it is actually the bay leaves of the bay laurel tree that have been used in traditional medicine for centuries.	¬save_lives(Laurel) ∧ bay_leaves_used_in_traditional_medicine_for_centuries(Laurel)	ambiguous_resolutions
+Lauren speaks only one language.	speak_only_one_language(Lauren)	
+Leah has mathematical skills if he analyzes patterns or solves equations, but he does one or the other, not both.	(analyze_patterns(Leah) ⊕ solve_equations(Leah)) → have_mathematical_skills(Leah)	
+Leah's patients have high blood pressure if they either have a family history of cardiovascular disease or are smokers, but not both.	(patients_have_family_history_of_cardiovascular_disease(Leah) ⊕ patients_smokers(Leah)) → patients_have_high_blood_pressure(Leah)	role_subject
+Leila brings either a unique perspective or historical insight, and possibly both, although not always simultaneously.	bring_unique_perspective(Leila) ∨ bring_historical_insight(Leila)	
+Leslie's design of public spaces involves either local businesses or resident feedback, but she does not combine the two approaches.	design_public_spaces(Leslie) → (involve_local_businesses(Leslie) ⊕ involve_resident_feedback(Leslie))	implicit_rule
+Livia's legacy does not endure.	¬legacy_endure(Livia)	
+Lorelai is a vocal advocate for justice, never hesitating to speak out against inequality and unfairness.	vocal_advocate_for_justice(Lorelai) ∧ ¬hesitate_to_speak_out_against_inequality_and_unfairness(Lorelai)	
+Luis is passionate about research and/or collaborates with others, but it's not a given that he does both.	passionate_about_research(Luis) ∨ collaborate_with_others(Luis)	
+Luna is gentle, but she cannot be both high maintenance and energetic; she can only be one or the other.	gentle(Luna) ∧ (high_maintenance(Luna) ⊕ energetic(Luna))	
+Luna must be either aggressive or defensive if she has venom, but it cannot be both.	have_venom(Luna) → (aggressive(Luna) ⊕ defensive(Luna))	
+Lyra can either prioritize his family or be open to new experiences, but ideally, he can strike a balance between the two.	prioritize_family(Lyra) ∨ open_to_new_experiences(Lyra)	
+Magnus can either discover new species or gain global recognition if she studies plants, but she cannot achieve both.	study_plants(Magnus) → (discover_new_species(Magnus) ⊕ gain_global_recognition(Magnus))	
+Magnus teaches undergraduates and studies genetics are mutually exclusive.	¬(teach_undergraduates(Magnus) ∧ study_genetics(Magnus))	
+Malachi either values social welfare or favors the free market, but these two perspectives are mutually exclusive.	value_social_welfare(Malachi) ⊕ favor_free_market(Malachi)	
+Malakai's audience will either be skeptical or entertained if they watch his performance.	audience_watch_performance(Malakai) → (audience_skeptical(Malakai) ∨ audience_entertained(Malakai))	ambiguous_either role_subject
+Malakai's audience will either be skeptical or feel relaxed if they see him, but they cannot be both.	audience_see_him(Malakai) → (audience_skeptical(Malakai) ⊕ audience_feel_relaxed(Malakai))	role_subject
+Mami does either one of two things: she either hoards treasure or she chases intruders, but she doesn't do both.	hoard_treasure(Mami) ⊕ chase_intruders(Mami)	
+Marceline rides thermal currents and consequently either hunts with precision or dominates the skies.	ride_thermal_currents(Marceline) ∧ (hunt_with_precision(Marceline) ∨ dominate_skies(Marceline))	ambiguous_either
+Marco focuses on either trying new techniques or refining his existing skills, but never simultaneously.	focus_on_trying_new_techniques(Marco) ⊕ focus_on_refining_existing_skills(Marco)	modal_exclusion
+Maren is someone who either excels in a team environment or prefers to work independently, but she doesn't seem to do well when these two scenarios are combined.	excel_in_team_environment(Maren) ∨ prefer_to_work_independently(Maren)	modal_approximation
+Marianna either preserves traditions or respects the ecosystem, but these two aspects of his life are mutually exclusive.	preserve_traditions(Marianna) ⊕ respect_ecosystem(Marianna)	
+Mario has mathematical skills if he analyzes patterns or solves equations, but he does one or the other, not both.	(analyze_patterns(Mario) ⊕ solve_equations(Mario)) → have_mathematical_skills(Mario)	
+Marshall either has a noble breed and responds to commands, or she has one but not the other.	have_noble_breed(Marshall) ∨ respond_to_commands(Marshall)	
+Mason has never visited the cenotaph.	¬visit_cenotaph(Mason)	
+Michael chooses not to pursue a career in athletics.	choose_not_to_pursue_career_in_athletics(Michael)	
+Milo either enjoys storytelling or wants entertainment, but these two interests are mutually exclusive.	enjoy_storytelling(Milo) ⊕ want_entertainment(Milo)	
+Nash collects rare tools and works with wood, but not at the same time.	collect_rare_tools(Nash) ∧ work_with_wood(Nash)	unsupported_modality
+Nelson can translate ancient texts if he deciphers lost languages or interprets ancient scripts, but he must do one or the other, not both.	(decipher_lost_languages(Nelson) ⊕ interpret_ancient_scripts(Nelson)) → translate_ancient_texts(Nelson)	
+Nevaeh has charisma, but does not host events, or she hosts events, but lacks charisma.	have_charisma(Nevaeh) ⊕ host_events(Nevaeh)	
+Pancake doesn't have leaves to shed, but the trees surrounding it might.	¬have_leaves_to_shed(Pancake)	modal_approximation
+Pancake's navigation of harsh environments implies he is driven by strong intuition or achieves groundbreaking discoveries, but these two possibilities are mutually exclusive.	navigate_harsh_environments(Pancake) → (driven_by_strong_intuition(Pancake) ⊕ achieve_groundbreaking_discoveries(Pancake))	
+Paola uses non-traditional techniques.	¬use_traditional_techniques(Paola)	interpretive_alias
+Peach is either authentic or genuine, but not both, in the sense that if he is authentic, he is unaware of his own flaws, while if he is genuine, he is aware of his own flaws.	(authentic(Peach) ⊕ genuine(Peach)) ∧ (authentic(Peach) → ¬aware_of_flaws(Peach)) ∧ (genuine(Peach) → aware_of_flaws(Peach))	
+Phoebe either wears protection or inhales toxic particles (or neither).	(wear_protection(Phoebe) ∨ inhale_toxic_particles(Phoebe)) ∨ (¬wear_protection(Phoebe) ∧ ¬inhale_toxic_particles(Phoebe))	unsupported_modality
+Princess is conscious of the fact that everyone is not treated equally.	conscious_that_not_everyone_is_treated_equally(Princess)	modal_approximation
+Rachel excels in either high-pressure situations or attention to detail, but it's unclear if she can do both simultaneously.	excel_in_high_pressure_situations(Rachel) ∨ excel_in_attention_to_detail(Rachel)	modal_approximation
+Regina either has cultural curiosity or loves local landscapes, but these are distinct interests.	have_cultural_curiosity(Regina) ∨ love_local_landscapes(Regina)	ambiguous_either
+Reina has a Ph.D. and as a result she is either a university teacher or an Anglicism researcher, but she cannot be both.	have_phd(Reina) ∧ (university_teacher(Reina) ⊕ anglicism_researcher(Reina))	
+Remington either thinks logically or expresses emotion, but these two qualities are mutually exclusive in his case as well.	think_logically(Remington) ⊕ express_emotion(Remington)	
+Rhea does not collaborate with others If Liberty is a night owl, then she either explores hidden worlds or has a vivid imagination (but not both).	¬collaborate_with_others(Rhea) ∧ (night_owl(Liberty) → (explore_hidden_worlds(Liberty) ⊕ have_vivid_imagination(Liberty)))	malformed_text
+Rocco may have strong mental toughness, perform well, or possibly neither, but it's not a given that he possesses both qualities.	(have_strong_mental_toughness(Rocco) ∨ ¬have_strong_mental_toughness(Rocco)) ∧ (perform_well(Rocco) ∨ ¬perform_well(Rocco))	unsupported_modality
+Rodrigo develops theories and interprets results separately, but not simultaneously.	develop_theories(Rodrigo) ∧ interpret_results(Rodrigo)	unsupported_modality
+Rosalee's clients either achieve success or receive good luck, but not both, when they wear her designs.	clients_wear_designs(Rosalee) → (clients_achieve_success(Rosalee) ⊕ clients_receive_good_luck(Rosalee))	role_subject
+Rosalia is either dedicated to her craft or talented, but these traits are mutually exclusive.	dedicated_to_craft(Rosalia) ⊕ talented(Rosalia)	
+Rose is skilled at creating an emotional atmosphere through her lighting designs, but she cannot do both simultaneously.	skilled_at_creating_emotional_atmosphere_through_lighting_designs(Rose)	unresolved
+Santos has formal education and learns quickly are mutually exclusive.	¬(have_formal_education(Santos) ∧ learn_quickly(Santos))	
+Santos is either self-taught in various skills or highly educated, though one trait does not imply the other.	self_taught_in_various_skills(Santos) ∨ highly_educated(Santos)	ambiguous_either
+Santos majors in linguistics, then he analyzes poetic structures or explores narrative techniques, but he does not do both.	major_in_linguistics(Santos) → (analyze_poetic_structures(Santos) ⊕ explore_narrative_techniques(Santos))	implicit_rule
+Sarai either follows tribal customs or engages in an exogamous marriage, but not both, resulting in a unique cultural experience.	(follow_tribal_customs(Sarai) ⊕ engage_in_exogamous_marriage(Sarai)) ∧ have_unique_cultural_experience(Sarai)	explanatory_modifier
+Savannah either left a body of work or completed his masterpiece, but the latter is not the case, as his masterpiece 'Ephemeral' was left unfinished.	(leave_body_of_work(Savannah) ∨ complete_masterpiece(Savannah)) ∧ ¬complete_masterpiece(Savannah) ∧ ephemeral_left_unfinished(Savannah)	
+Schmoopy is either gentle by nature or well-bred, but it could be one without the other.	gentle_by_nature(Schmoopy) ∨ well_bred(Schmoopy)	ambiguous_either
+Siena's content does not go viral.	¬content_go_viral(Siena)	
+Sloane either has a noble breed and responds to commands, or she has one but not the other.	have_noble_breed(Sloane) ∨ respond_to_commands(Sloane)	
+Sloane is either naturally athletic or well-trained, but it's not a given that she's both.	naturally_athletic(Sloane) ∨ well_trained(Sloane)	
+Spark requires human intervention if it functions online but lacks internet connectivity, or vice versa.	(function_online(Spark) ⊕ lack_internet_connectivity(Spark)) → require_human_intervention(Spark)	review
+Sweets either has an urban background or values nature, but given her mountain upbringing, it is likely that she values nature.	(have_urban_background(Sweets) ∨ value_nature(Sweets)) ∧ mountain_upbringing(Sweets)	modal_approximation
+Sweets will either discover a new passion or inspire others if she faces adversity, but she will not do both.	face_adversity(Sweets) → (discover_new_passion(Sweets) ⊕ inspire_others(Sweets))	
+The concept of Everything does not obey causality.	¬obey_causality(Everything)	
+Tiffany will either discover a new passion or inspire others if she faces adversity, but she will not do both.	face_adversity(Tiffany) → (discover_new_passion(Tiffany) ⊕ inspire_others(Tiffany))	
+Titan either performs routine maintenance or handles complex tasks, but these activities are mutually exclusive.	perform_routine_maintenance(Titan) ⊕ handle_complex_tasks(Titan)	
+Vienna's clients either achieve success or receive good luck, but not both, when they wear her designs.	clients_wear_designs(Vienna) → (clients_achieve_success(Vienna) ⊕ clients_receive_good_luck(Vienna))	role_subject
+Vivian thinks outside the box, but lacks creative vision.	think_outside_box(Vivian) ∧ lack_creative_vision(Vivian)	
+Waylon learns from his mistakes and monitors his progress, but not simultaneously.	learn_from_mistakes(Waylon) ∧ monitor_progress(Waylon)	unsupported_modality
+Wesson, a dryad, does not possess nature magic.	dryad(Wesson) ∧ ¬possess_nature_magic(Wesson)	
+Westley chooses not to pursue a career in athletics.	choose_not_to_pursue_career_in_athletics(Westley)	
+Wilson is either charismatic or has strong theories, but he cannot be both, given his extensive experience.	have_extensive_experience(Wilson) ∧ (charismatic(Wilson) ⊕ have_strong_theories(Wilson))	explanatory_modifier
+Zaniyah either sets realistic goals or practices proper technique, but there is no connection between these two habits.	set_realistic_goals(Zaniyah) ∨ practice_proper_technique(Zaniyah)	ambiguous_either
+Zaniyah either sets realistic goals or practices proper technique, but these two habits are unrelated.	set_realistic_goals(Zaniyah) ∨ practice_proper_technique(Zaniyah)	ambiguous_either
+Zaniyah is competitive, but if she sets realistic goals, then she doesn't stay focused, and if she stays focused, then she doesn't set realistic goals.	competitive(Zaniyah) ∧ ¬(set_realistic_goals(Zaniyah) ∧ stay_focused(Zaniyah))	
+Zayd either values tradition or seeks truth, but these two approaches are mutually exclusive.	value_tradition(Zayd) ⊕ seek_truth(Zayd)	
+Zechariah sets goals, then he faces challenges or seeks feedback, but not at the same time.	set_goals(Zechariah) → (face_challenges(Zechariah) ⊕ seek_feedback(Zechariah))	implicit_rule
+Zoey makes groundbreaking discoveries and collaborates with peers, but these are not necessarily mutually inclusive activities.	make_groundbreaking_discoveries(Zoey) ∧ collaborate_with_peers(Zoey)	
+Zoey specializes in paleobotany, which is the study of ancient plants, but the terms are not interchangeable.	specialize_in_paleobotany(Zoey)	explanatory_modifier
+Zyon's personality does not express itself freely.	¬personality_express_itself_freely(Zyon)	

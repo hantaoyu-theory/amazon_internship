@@ -1,0 +1,19 @@
+{
+  "version": "fixed-c-r-v1",
+  "mode": "grpo",
+  "reward": "verdict",
+  "n": 32,
+  "seed": 137,
+  "start": "2c741c3ad05fef8843c29ea2cba77fa2d2eea42a121c04e15a8c28444b9f230d",
+  "design": "400eca0136144766e247e0de7f89ae0336a7a28e1cbbc072deb3eed1f28d750b",
+  "unique": 1024,
+  "pool": "6ea1cc8f50d229709b62eb06cb4f3ce016e09d5990c37e96cf42807c52ed6e57",
+  "lr": 0.0001,
+  "group": 4,
+  "temperature": 0.8,
+  "limit": 768,
+  "target_flops": 36000000000000000,
+  "tolerance": 0.01,
+  "batch": 24,
+  "stop_fraction": 0.999
+}

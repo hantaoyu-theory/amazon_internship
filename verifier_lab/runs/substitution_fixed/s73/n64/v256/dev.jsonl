@@ -1,0 +1,150 @@
+{"id": "proverqa:easy:157:q", "tokens": 22, "text": "appreciate_tradition(Maximiliano)\n⊢ appreciate_tradition(Maximiliano)", "prediction": "True"}
+{"id": "proverqa:easy:437:q", "tokens": 20, "text": "pursue_personal_interests(beckham)\n⊢ pursue_personal_interests(beckham)", "prediction": "True"}
+{"id": "proverqa:medium:303:q", "tokens": 46, "text": "create_blueprints(Rio) ⊕ design_prototypes(Rio) → become_visionary(Rio)\n⊢ create_blueprints(Rio) ⊕ design_prototypes(Rio) → become_visionary(Rio)", "prediction": "True"}
+{"id": "proverqa:medium:288:q", "tokens": 16, "text": "have_hair(Clay)\n⊢ have_hair(Clay)", "prediction": "True"}
+{"id": "proverqa:easy:69:q", "tokens": 32, "text": "ignored_warning_signs(Raul) ⊕ listened_to_body(Raul)\n⊢ ignored_warning_signs(Raul) ⊕ listened_to_body(Raul)", "prediction": "True"}
+{"id": "proverqa:medium:127:q", "tokens": 16, "text": "live_in_city(Brittany)\n⊢ live_in_city(Brittany)", "prediction": "True"}
+{"id": "proverqa:easy:297:q", "tokens": 23, "text": "preserve_cultural_traditions(Samuel)\n⊢ preserve_cultural_traditions(Samuel)", "prediction": "True"}
+{"id": "proverqa:medium:270:q", "tokens": 16, "text": "analyze_rocks(Alyssa)\n⊢ analyze_rocks(Alyssa)", "prediction": "True"}
+{"id": "proverqa:hard:94:q", "tokens": 35, "text": "passionate(Rio) → (successful(Rio) ⊕ inspirational(Rio))\n⊢ passionate(Rio) → (successful(Rio) ⊕ inspirational(Rio))", "prediction": "True"}
+{"id": "proverqa:medium:225:q", "tokens": 19, "text": "passionate_about_science(beckham)\n⊢ passionate_about_science(beckham)", "prediction": "True"}
+{"id": "proverqa:medium:430:q", "tokens": 18, "text": "find_inner_peace(Natalie)\n⊢ find_inner_peace(Natalie)", "prediction": "True"}
+{"id": "proverqa:hard:129:q", "tokens": 38, "text": "have_experience(Gavin) → (strategic(Gavin) ∧ value_accuracy(Gavin))\n⊢ have_experience(Gavin) → (strategic(Gavin) ∧ value_accuracy(Gavin))", "prediction": "True"}
+{"id": "proverqa:medium:486:q", "tokens": 15, "text": "achieve_success(Julio)\n⊢ achieve_success(Julio)", "prediction": "True"}
+{"id": "proverqa:hard:481:q", "tokens": 14, "text": "develop_horns(Dash)\n⊢ develop_horns(Dash)", "prediction": "True"}
+{"id": "proverqa:hard:291:q", "tokens": 12, "text": "have_experience(Hope)\n⊢ have_experience(Hope)", "prediction": "True"}
+{"id": "proverqa:hard:455:q", "tokens": 16, "text": "value_knowledge(Amelie)\n⊢ value_knowledge(Amelie)", "prediction": "True"}
+{"id": "proverqa:easy:131:q", "tokens": 12, "text": "alive(Kayleigh)\n⊢ alive(Kayleigh)", "prediction": "True"}
+{"id": "proverqa:hard:478:q", "tokens": 54, "text": "have_good_listening_skills(Dayana) → (analyze_behavior(Dayana) ⊕ read_body_language(Dayana))\n⊢ have_good_listening_skills(Dayana) → (analyze_behavior(Dayana) ⊕ read_body_language(Dayana))", "prediction": "True"}
+{"id": "proverqa:easy:450:q", "tokens": 57, "text": "donate_to_charity(Niklaus) → (receive_community_support(Niklaus) ⊕ get_public_recognition(Niklaus))\n⊢ donate_to_charity(Niklaus) → (receive_community_support(Niklaus) ⊕ get_public_recognition(Niklaus))", "prediction": "True"}
+{"id": "proverqa:hard:86:q", "tokens": 16, "text": "have_stealthy(Forest)\n⊢ have_stealthy(Forest)", "prediction": "True"}
+{"id": "proverqa:medium:354:q", "tokens": 20, "text": "have_extensive_knowledge(Norah)\n⊢ have_extensive_knowledge(Norah)", "prediction": "True"}
+{"id": "proverqa:medium:480:q", "tokens": 40, "text": "lecture_globally(Devin) → become_internationally_recognized(Devin)\n⊢ lecture_globally(Devin) → become_internationally_recognized(Devin)", "prediction": "True"}
+{"id": "proverqa:medium:64:q", "tokens": 20, "text": "analyze_biological_systems(Cyrus)\n⊢ analyze_biological_systems(Cyrus)", "prediction": "True"}
+{"id": "proverqa:easy:497:q", "tokens": 14, "text": "daredevil(Huxley)\n⊢ cautious(Huxley)", "prediction": "Unknown"}
+{"id": "proverqa:easy:10:q", "tokens": 52, "text": "successful_entrepreneur(Bodhi) → (social_advocate(Bodhi) ⊕ industrialist(Bodhi))\n⊢ successful_entrepreneur(Bodhi) → (social_advocate(Bodhi) ⊕ industrialist(Bodhi))", "prediction": "True"}
+{"id": "proverqa:hard:147:q", "tokens": 14, "text": "resourceful(Ashton)\n⊢ resourceful(Ashton)", "prediction": "True"}
+{"id": "proverqa:easy:265:q", "tokens": 19, "text": "achieving_planned_goals(Edgar)\n⊢ achieving_planned_goals(Edgar)", "prediction": "True"}
+{"id": "proverqa:hard:194:q", "tokens": 18, "text": "think_creatively(Payton)\n⊢ think_creatively(Payton)", "prediction": "True"}
+{"id": "proverqa:hard:287:q", "tokens": 34, "text": "read_avidly(Noel) ⊕ analyze_data(Noel)\n⊢ read_avidly(Noel) ⊕ analyze_data(Noel)", "prediction": "True"}
+{"id": "proverqa:medium:59:q", "tokens": 72, "text": "study_mosquitoes(Andrew_Singh) → (develop_control_methods(Andrew_Singh) ⊕ inspire_future_researchers(Andrew_Singh))\n⊢ study_mosquitoes(Andrew_Singh) → (develop_control_methods(Andrew_Singh) ⊕ inspire_future_researchers(Andrew_Singh))", "prediction": "True"}
+{"id": "proverqa:medium:230:q", "tokens": 14, "text": "collect_samples(Cyrus)\n⊢ collect_samples(Cyrus)", "prediction": "True"}
+{"id": "proverqa:hard:207:q", "tokens": 14, "text": "value_teamwork(Jase)\n⊢ value_teamwork(Jase)", "prediction": "True"}
+{"id": "proverqa:medium:487:q", "tokens": 18, "text": "focus_on_moths(Davis)\n⊢ focus_on_moths(Davis)", "prediction": "True"}
+{"id": "proverqa:easy:380:q", "tokens": 12, "text": "value_accuracy(Colin)\n⊢ value_accuracy(Colin)", "prediction": "True"}
+{"id": "proverqa:easy:321:q", "tokens": 16, "text": "well_traveled(Evelyn)\n⊢ well_traveled(Evelyn)", "prediction": "True"}
+{"id": "proverqa:hard:223:q", "tokens": 14, "text": "work_hard(Shay)\n⊢ work_hard(Shay)", "prediction": "True"}
+{"id": "proverqa:easy:39:q", "tokens": 22, "text": "lay_many_eggs(Snoogypuss)\n⊢ lay_many_eggs(Snoogypuss)", "prediction": "True"}
+{"id": "proverqa:medium:410:q", "tokens": 16, "text": "value_stability(Robert)\n⊢ value_stability(Robert)", "prediction": "True"}
+{"id": "proverqa:medium:420:q", "tokens": 22, "text": "follow_humans_passion(Paxton)\n⊢ follow_humans_passion(Paxton)", "prediction": "True"}
+{"id": "proverqa:medium:452:q", "tokens": 20, "text": "value_family_tradition(Caroline)\n⊢ value_family_tradition(Caroline)", "prediction": "True"}
+{"id": "proverqa:medium:484:q", "tokens": 12, "text": "write_articles(Mathias)\n⊢ write_articles(Mathias)", "prediction": "True"}
+{"id": "proverqa:easy:125:q", "tokens": 22, "text": "have_thick_fleece(Tommy)\n⊢ have_thick_fleece(Tommy)", "prediction": "True"}
+{"id": "proverqa:hard:181:q", "tokens": 16, "text": "value_durability(Noel)\n⊢ value_durability(Noel)", "prediction": "True"}
+{"id": "proverqa:hard:101:q", "tokens": 32, "text": "focus_on_novel_approaches(Lilian) → advance_field(Lilian)\n⊢ focus_on_novel_approaches(Lilian) → advance_field(Lilian)", "prediction": "True"}
+{"id": "proverqa:hard:487:q", "tokens": 18, "text": "have_real_world_impact(Kenna)\n⊢ have_real_world_impact(Kenna)", "prediction": "True"}
+{"id": "proverqa:hard:73:q", "tokens": 17, "text": "defend_minorities(Lovie)\n⊢ defend_minorities(Lovie)", "prediction": "True"}
+{"id": "proverqa:medium:360:q", "tokens": 18, "text": "have_playful_nature(Rio)\n⊢ have_playful_nature(Rio)", "prediction": "True"}
+{"id": "proverqa:easy:292:q", "tokens": 18, "text": "have_poor_health(Luca)\n⊢ have_poor_health(Luca)", "prediction": "True"}
+{"id": "proverqa:hard:351:q", "tokens": 12, "text": "fearful(Isabela)\n⊢ fearful(Isabela)", "prediction": "True"}
+{"id": "proverqa:medium:202:q", "tokens": 53, "text": "passionate_cook(Winona) → (talented_baker(Winona) ∧ create_masterpieces(Winona))\n⊢ passionate_cook(Winona) → (talented_baker(Winona) ∧ create_masterpieces(Winona))", "prediction": "True"}
+{"id": "proverqa:hard:204:q", "tokens": 14, "text": "see_details(Noel)\n⊢ see_details(Noel)", "prediction": "True"}
+{"id": "proverqa:medium:366:q", "tokens": 24, "text": "participate_in_academic_conferences(Noel)\n⊢ participate_in_academic_conferences(Noel)", "prediction": "True"}
+{"id": "proverqa:easy:477:q", "tokens": 16, "text": "help_others(Rosalina)\n⊢ help_others(Rosalina)", "prediction": "True"}
+{"id": "proverqa:hard:100:q", "tokens": 16, "text": "know_phrases(Josue)\n⊢ know_phrases(Josue)", "prediction": "True"}
+{"id": "proverqa:medium:325:q", "tokens": 45, "text": "optimistic(Mckenna) → (adventurous(Mckenna) ∧ value_experience(Mckenna))\n⊢ optimistic(Mckenna) → (adventurous(Mckenna) ∧ value_experience(Mckenna))", "prediction": "True"}
+{"id": "proverqa:medium:69:q", "tokens": 20, "text": "have_a_strong_will(Justin)\n⊢ have_a_strong_will(Justin)", "prediction": "True"}
+{"id": "proverqa:easy:211:q", "tokens": 16, "text": "provide_good_care(Adam)\n⊢ provide_good_care(Adam)", "prediction": "True"}
+{"id": "proverqa:easy:176:q", "tokens": 68, "text": "make_groundbreaking_discovery(Ernesto) → challenge_conventional_wisdom(Ernesto) ∧ earn_lasting_recognition(Ernesto)\n⊢ make_groundbreaking_discovery(Ernesto) → challenge_conventional_wisdom(Ernesto) ∧ earn_lasting_recognition(Ernesto)", "prediction": "True"}
+{"id": "proverqa:medium:71:q", "tokens": 14, "text": "set_goals(Arlette)\n⊢ set_goals(Arlette)", "prediction": "True"}
+{"id": "proverqa:hard:241:q", "tokens": 17, "text": "value_diversity(Michelle)\n⊢ value_diversity(Michelle)", "prediction": "True"}
+{"id": "proverqa:medium:68:q", "tokens": 21, "text": "possess_leadership_skills(Joel)\n⊢ possess_leadership_skills(Joel)", "prediction": "True"}
+{"id": "proverqa:medium:407:q", "tokens": 44, "text": "project_manager(Wilson) → (communicative(Wilson) ⊕ transparent(Wilson))\n⊢ project_manager(Wilson) → (communicative(Wilson) ⊕ transparent(Wilson))", "prediction": "True"}
+{"id": "proverqa:easy:167:q", "tokens": 32, "text": "create_street_art(Reign) → inspire_others(Reign)\n⊢ create_street_art(Reign) → inspire_others(Reign)", "prediction": "True"}
+{"id": "proverqa:medium:101:q", "tokens": 20, "text": "have_good_dance_skills(Sawyer)\n⊢ have_good_dance_skills(Sawyer)", "prediction": "True"}
+{"id": "proverqa:hard:200:q", "tokens": 18, "text": "study_ecology(Anastasia)\n⊢ study_ecology(Anastasia)", "prediction": "True"}
+{"id": "proverqa:medium:384:q", "tokens": 16, "text": "field_researcher(Lara)\n⊢ field_researcher(Lara)", "prediction": "True"}
+{"id": "proverqa:medium:103:q", "tokens": 18, "text": "appreciate_beauty(Natalie)\n⊢ appreciate_beauty(Natalie)", "prediction": "True"}
+{"id": "proverqa:easy:219:q", "tokens": 16, "text": "have_agromania(Hudson)\n⊢ have_agromania(Hudson)", "prediction": "True"}
+{"id": "proverqa:easy:203:q", "tokens": 58, "text": "study_electricity(Zayden) → (cure_diseases(Zayden) ⊕ advance_knowledge(Zayden))\n⊢ study_electricity(Zayden) → (cure_diseases(Zayden) ⊕ advance_knowledge(Zayden))", "prediction": "True"}
+{"id": "proverqa:medium:387:q", "tokens": 18, "text": "value_diversity(Analia)\n⊢ value_diversity(Analia)", "prediction": "True"}
+{"id": "proverqa:easy:146:q", "tokens": 28, "text": "physically_fit(Jakai) → succeed_in_climbing(Jakai)\n⊢ succeed_in_climbing(Jakai)", "prediction": "Unknown"}
+{"id": "proverqa:easy:38:q", "tokens": 49, "text": "socialist(Adalynn) ⊕ libertarian(Adalynn) → independent_thinker(Adalynn)\n⊢ socialist(Adalynn) ⊕ libertarian(Adalynn) → independent_thinker(Adalynn)", "prediction": "True"}
+{"id": "proverqa:hard:382:q", "tokens": 19, "text": "struggle_financially(Gustavo)\n⊢ struggle_financially(Gustavo)", "prediction": "True"}
+{"id": "proverqa:medium:414:q", "tokens": 20, "text": "study_gut_health(Brinley)\n⊢ study_gut_health(Brinley)", "prediction": "True"}
+{"id": "proverqa:hard:393:q", "tokens": 16, "text": "develop_creative_skills(Andrew)\n⊢ develop_creative_skills(Andrew)", "prediction": "True"}
+{"id": "proverqa:hard:465:q", "tokens": 16, "text": "find_honey(Pooh)\n⊢ find_honey(Pooh)", "prediction": "True"}
+{"id": "proverqa:medium:334:q", "tokens": 18, "text": "appreciate_aesthetics(Jenna)\n⊢ appreciate_aesthetics(Jenna)", "prediction": "True"}
+{"id": "proverqa:hard:135:q", "tokens": 29, "text": "passionate(Johanna) → push_boundaries(Johanna)\n⊢ passionate(Johanna) → push_boundaries(Johanna)", "prediction": "True"}
+{"id": "proverqa:easy:53:q", "tokens": 18, "text": "fearless_warrior(Lilith)\n⊢ fearless_warrior(Lilith)", "prediction": "True"}
+{"id": "proverqa:easy:52:q", "tokens": 22, "text": "produce_innovative_wines(Ryland)\n⊢ produce_innovative_wines(Ryland)", "prediction": "True"}
+{"id": "proverqa:hard:441:q", "tokens": 14, "text": "have_large_build(Kohen)\n⊢ have_large_build(Kohen)", "prediction": "True"}
+{"id": "proverqa:easy:383:q", "tokens": 16, "text": "study_marine_life(Jenna)\n⊢ study_marine_life(Jenna)", "prediction": "True"}
+{"id": "proverqa:hard:72:q", "tokens": 16, "text": "study_multiprocessing(Bennett)\n⊢ study_multiprocessing(Bennett)", "prediction": "True"}
+{"id": "proverqa:medium:304:q", "tokens": 20, "text": "research_wildlife(Madilynn)\n⊢ research_wildlife(Madilynn)", "prediction": "True"}
+{"id": "proverqa:easy:288:q", "tokens": 16, "text": "have_curiosity(landen)\n⊢ have_curiosity(landen)", "prediction": "True"}
+{"id": "proverqa:hard:126:q", "tokens": 16, "text": "have_practical_skills(Andy)\n⊢ have_practical_skills(Andy)", "prediction": "True"}
+{"id": "proverqa:hard:454:q", "tokens": 14, "text": "value_privacy(Mira)\n⊢ value_privacy(Mira)", "prediction": "True"}
+{"id": "proverqa:medium:8:q", "tokens": 38, "text": "study_plant_adaptations(Zain) → make_new_discoveries(Zain)\n⊢ study_plant_adaptations(Zain) → make_new_discoveries(Zain)", "prediction": "True"}
+{"id": "proverqa:hard:209:q", "tokens": 16, "text": "act_quickly(Timothy)\n⊢ act_quickly(Timothy)", "prediction": "True"}
+{"id": "proverqa:hard:116:q", "tokens": 14, "text": "face_challenges(Stone)\n⊢ face_challenges(Stone)", "prediction": "True"}
+{"id": "proverqa:easy:375:q", "tokens": 18, "text": "focus_on_art(Allyson)\n⊢ focus_on_art(Allyson)", "prediction": "True"}
+{"id": "proverqa:easy:444:q", "tokens": 21, "text": "experienced_sailor(Marigold)\n⊢ experienced_sailor(Marigold)", "prediction": "True"}
+{"id": "proverqa:hard:278:q", "tokens": 16, "text": "support_others(Faith)\n⊢ support_others(Faith)", "prediction": "True"}
+{"id": "proverqa:hard:193:q", "tokens": 18, "text": "have_special_powers(Ashley)\n⊢ have_special_powers(Ashley)", "prediction": "True"}
+{"id": "proverqa:easy:351:q", "tokens": 26, "text": "seek_truth(Maxton) → gather_evidence(Maxton)\n⊢ seek_truth(Maxton) → gather_evidence(Maxton)", "prediction": "True"}
+{"id": "proverqa:easy:117:q", "tokens": 19, "text": "struggle_with_adulthood(Austin)\n⊢ struggle_with_adulthood(Austin)", "prediction": "True"}
+{"id": "proverqa:medium:433:q", "tokens": 29, "text": "∀x (cause_disease(x) → live_inside_host(x))\n⊢ cause_disease(Everything) → live_inside_host(Everything)", "prediction": "True"}
+{"id": "proverqa:easy:14:q", "tokens": 12, "text": "creative(beckham)\n⊢ creative(beckham)", "prediction": "True"}
+{"id": "proverqa:medium:437:q", "tokens": 20, "text": "value_hospitality(Gabrielle)\n⊢ value_hospitality(Gabrielle)", "prediction": "True"}
+{"id": "proverqa:easy:202:q", "tokens": 18, "text": "appreciate_local_customs(Mae)\n⊢ appreciate_local_customs(Mae)", "prediction": "True"}
+{"id": "proverqa:easy:369:q", "tokens": 17, "text": "inspire_others(Heath)\n⊢ inspire_others(Heath)", "prediction": "True"}
+{"id": "proverqa:medium:138:q", "tokens": 18, "text": "value_inner_peace(Alisson)\n⊢ value_inner_peace(Alisson)", "prediction": "True"}
+{"id": "proverqa:medium:168:q", "tokens": 16, "text": "set_realistic_goals(Mason)\n⊢ set_realistic_goals(Mason)", "prediction": "True"}
+{"id": "proverqa:medium:160:q", "tokens": 12, "text": "value_history(Hunky)\n⊢ value_history(Hunky)", "prediction": "True"}
+{"id": "proverqa:medium:206:q", "tokens": 33, "text": "examine_predators(Edwin)\nexamine_predators(Ronan)\n⊢ examine_predators(Edwin)\n⊢ examine_predators(Ronan)", "prediction": "Invalid"}
+{"id": "proverqa:easy:499:q", "tokens": 16, "text": "face_backlash(Kartier)\n⊢ face_backlash(Kartier)", "prediction": "True"}
+{"id": "proverqa:medium:427:q", "tokens": 50, "text": "have_imaginative_mind(Jenna) → (outgoing(Jenna) ⊕ extroverted(Jenna))\n⊢ have_imaginative_mind(Jenna) → (outgoing(Jenna) ⊕ extroverted(Jenna))", "prediction": "True"}
+{"id": "proverqa:medium:370:q", "tokens": 32, "text": "long_snout(Huxley)\nsniff_frequently(Huxley)\n⊢ long_snout(Huxley) ∧ sniff_frequently(Huxley)", "prediction": "True"}
+{"id": "proverqa:hard:178:q", "tokens": 19, "text": "passionate_about_plants(Brendan)\n⊢ passionate_about_plants(Brendan)", "prediction": "True"}
+{"id": "proverqa:medium:445:q", "tokens": 49, "text": "playful(Kiddo) → (have_energy(Kiddo) ⊕ enjoy_long_walks(Kiddo))\n⊢ playful(Kiddo) → (have_energy(Kiddo) ⊕ enjoy_long_walks(Kiddo))", "prediction": "True"}
+{"id": "proverqa:easy:235:q", "tokens": 15, "text": "domesticated(Anakin)\n⊢ domesticated(Anakin)", "prediction": "True"}
+{"id": "proverqa:hard:430:q", "tokens": 16, "text": "produce_high_quality_work(Dennis)\n⊢ produce_high_quality_work(Dennis)", "prediction": "True"}
+{"id": "proverqa:medium:263:q", "tokens": 22, "text": "study_damselflies(Anastasia)\n⊢ study_damselflies(Anastasia)", "prediction": "True"}
+{"id": "proverqa:hard:150:q", "tokens": 16, "text": "listen_actively(Monroe)\n⊢ listen_actively(Monroe)", "prediction": "True"}
+{"id": "proverqa:easy:205:q", "tokens": 15, "text": "rare(Adriana)\n⊢ rare(Adriana)", "prediction": "True"}
+{"id": "proverqa:easy:449:q", "tokens": 20, "text": "care_about_nature(Allyson)\n⊢ care_about_nature(Allyson)", "prediction": "True"}
+{"id": "proverqa:easy:43:q", "tokens": 35, "text": "skilled_in_lithography(Jasiah) → successful_artist(Jasiah)\n⊢ skilled_in_lithography(Jasiah) → successful_artist(Jasiah)", "prediction": "True"}
+{"id": "proverqa:hard:498:q", "tokens": 14, "text": "lose_motivation(Saul)\n⊢ lose_motivation(Saul)", "prediction": "True"}
+{"id": "proverqa:medium:280:q", "tokens": 50, "text": "have_free_will(Rio) → (pursue_knowledge(Rio) ⊕ seek_power(Rio))\n⊢ have_free_will(Rio) → (pursue_knowledge(Rio) ⊕ seek_power(Rio))", "prediction": "True"}
+{"id": "proverqa:hard:372:q", "tokens": 13, "text": "humorous(Chanel)\n⊢ humorous(Chanel)", "prediction": "True"}
+{"id": "proverqa:hard:464:q", "tokens": 18, "text": "preserve_heritage(Abraham)\n⊢ preserve_heritage(Abraham)", "prediction": "True"}
+{"id": "proverqa:hard:293:q", "tokens": 12, "text": "trained(Saeedi)\n⊢ trained(Saeedi)", "prediction": "True"}
+{"id": "proverqa:hard:89:q", "tokens": 52, "text": "have_noble_character(Wesson) → (perform_selfless_act(Wesson) ⊕ work_tirelessly(Wesson))\n⊢ have_noble_character(Wesson) → (perform_selfless_act(Wesson) ⊕ work_tirelessly(Wesson))", "prediction": "True"}
+{"id": "proverqa:hard:51:q", "tokens": 36, "text": "map_landforms(Makenzie) ⊕ explore_wilderness(Makenzie)\n⊢ map_landforms(Makenzie) ⊕ explore_wilderness(Makenzie)", "prediction": "True"}
+{"id": "proverqa:hard:182:q", "tokens": 19, "text": "dedicate_to_research(Joshua)\n⊢ dedicate_to_research(Joshua)", "prediction": "True"}
+{"id": "proverqa:easy:331:q", "tokens": 16, "text": "value_connection(Gabrielle)\n⊢ value_connection(Gabrielle)", "prediction": "True"}
+{"id": "proverqa:medium:175:q", "tokens": 15, "text": "embrace_change(Amari)\n⊢ embrace_change(Amari)", "prediction": "True"}
+{"id": "proverqa:easy:165:q", "tokens": 20, "text": "pay_attention_to_details(Emmett)\n⊢ pay_attention_to_details(Emmett)", "prediction": "True"}
+{"id": "proverqa:medium:499:q", "tokens": 12, "text": "expert(Scarlette)\n⊢ expert(Scarlette)", "prediction": "True"}
+{"id": "proverqa:easy:221:q", "tokens": 50, "text": "reject_modern_technology(Addilynn) → find_solace_in_traditions(Addilynn)\n⊢ reject_modern_technology(Addilynn) → find_solace_in_traditions(Addilynn)", "prediction": "True"}
+{"id": "proverqa:medium:352:q", "tokens": 42, "text": "concerned_about_environmental_issues(Estrella) ⊕ study_wildlife(Estrella)\n⊢ concerned_about_environmental_issues(Estrella) ⊕ study_wildlife(Estrella)", "prediction": "True"}
+{"id": "proverqa:easy:2:q", "tokens": 22, "text": "fascinated_by_fire_resistance(shepherd)\n⊢ fascinated_by_fire_resistance(shepherd)", "prediction": "True"}
+{"id": "proverqa:hard:74:q", "tokens": 33, "text": "agile(Twinkle) ⊕ achieve_high_jumps(Twinkle)\n⊢ agile(Twinkle) ⊕ achieve_high_jumps(Twinkle)", "prediction": "True"}
+{"id": "proverqa:hard:215:q", "tokens": 38, "text": "read_widely(Samantha) ⊕ work_under_mentor(Samantha)\n⊢ read_widely(Samantha) ⊕ work_under_mentor(Samantha)", "prediction": "True"}
+{"id": "proverqa:easy:237:q", "tokens": 30, "text": "study_unique_species(Hank) ⊕ explore_remote_areas(Hank)\n⊢ study_unique_species(Hank) ⊕ explore_remote_areas(Hank)", "prediction": "True"}
+{"id": "proverqa:easy:136:q", "tokens": 24, "text": "have_efficient_work_habits(Huxley)\n⊢ have_efficient_work_habits(Huxley)", "prediction": "True"}
+{"id": "proverqa:hard:259:q", "tokens": 15, "text": "enjoy_tango(Aileen)\n⊢ enjoy_tango(Aileen)", "prediction": "True"}
+{"id": "proverqa:easy:480:q", "tokens": 14, "text": "study_plants(Mina)\n⊢ study_plants(Mina)", "prediction": "True"}
+{"id": "proverqa:easy:184:q", "tokens": 42, "text": "require_surgery(Tiffany) → face_challenges(Tiffany) ∧ have_disability(Tiffany)\n⊢ require_surgery(Tiffany) → face_challenges(Tiffany) ∧ have_disability(Tiffany)", "prediction": "True"}
+{"id": "proverqa:easy:206:q", "tokens": 16, "text": "move_to_tokyo(Felix)\n⊢ move_to_tokyo(Felix)", "prediction": "True"}
+{"id": "proverqa:easy:93:q", "tokens": 16, "text": "eco_conscious(Reign)\n⊢ eco_conscious(Reign)", "prediction": "True"}
+{"id": "proverqa:easy:259:q", "tokens": 50, "text": "love_nature(Elisha) ∧ know_forest_paths(Elisha) → explore_underbrush(Elisha)\n⊢ love_nature(Elisha) ∧ know_forest_paths(Elisha) → explore_underbrush(Elisha)", "prediction": "True"}
+{"id": "proverqa:hard:192:q", "tokens": 16, "text": "have_distinct_features(Puppy)\n⊢ have_distinct_features(Puppy)", "prediction": "True"}
+{"id": "proverqa:medium:9:q", "tokens": 18, "text": "good_intentioned(Colten)\n⊢ good_intentioned(Colten)", "prediction": "True"}
+{"id": "proverqa:medium:356:q", "tokens": 20, "text": "have_good_eyesight(Alana)\n⊢ have_good_eyesight(Alana)", "prediction": "True"}
+{"id": "proverqa:medium:324:q", "tokens": 16, "text": "have_empathy(Marie)\n⊢ have_empathy(Marie)", "prediction": "True"}
+{"id": "proverqa:easy:4:q", "tokens": 74, "text": "have_recovered_from_illness(Buttercup) → (perform_heavy_work(Buttercup) ⊕ serve_as_therapy_horse(Buttercup))\n⊢ have_recovered_from_illness(Buttercup) → (perform_heavy_work(Buttercup) ⊕ serve_as_therapy_horse(Buttercup))", "prediction": "True"}
+{"id": "proverqa:hard:49:q", "tokens": 20, "text": "read_daily_affirmations(Juliet)\n⊢ read_daily_affirmations(Juliet)", "prediction": "True"}
+{"id": "proverqa:hard:423:q", "tokens": 14, "text": "have_curiosity(Aileen)\n⊢ have_curiosity(Aileen)", "prediction": "True"}
+{"id": "proverqa:hard:237:q", "tokens": 12, "text": "follow_orders(Eren)\n⊢ follow_orders(Eren)", "prediction": "True"}

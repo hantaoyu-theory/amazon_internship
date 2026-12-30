@@ -1,0 +1,93 @@
+\documentclass[10pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{times,amsmath,amssymb,booktabs,multirow,graphicx,xcolor,microtype}
+\usepackage[hidelinks]{hyperref}
+\definecolor{posgreen}{HTML}{2F9E44}
+\definecolor{negred}{HTML}{BE3535}
+\newcommand{\avgnum}[2]{\makebox[2.6em][r]{#1}\makebox[3.3em][l]{#2}}
+\title{Does Post-Training Teach Reusable Rules?\\Testing Autoformalizations Beyond the Original Question}
+\author{Working revision of \href{https://arxiv.org/abs/2609.32201v2}{arXiv:2609.32201v2}}
+\date{}
+\makeatletter\let\rawinput\@@input\makeatother
+\begin{document}
+\maketitle
+\begin{abstract}
+A model can repeatedly produce correct solver verdicts while translating a rule incorrectly. We separate two properties of post-trained translators. Reliability asks whether independent generations solve the same problem. Reuse asks whether a single generated theory continues to work when we change the question or add facts. In an analysis of eight archived transfer comparisons, all seven gains from instruction privileges over gold demonstrations in four-draw reliability coincide with a larger share of problems solved on every draw. In a separate development study with Qwen3-1.7B, 31 of 49 translations with a correct initial answer fail at least one other question about the same world. We use disagreements between candidate translations to select additional checks before fine-tuning. Balanced disagreement improved rule F1 by 8.9 points during training candidate selection in the first seed. The difference after fine-tuning averaged only 0.71 points on held-out worlds across three seeds, with a paired 95\% interval spanning zero. Full supervision led on in-domain performance but produced a sharp drop on relational problems outside the training distribution.
+\end{abstract}
+\section{When a correct answer hides a missing rule}
+Consider a real development example. The reference rule says that a person who is nice, blue, and green is round. The model drops green. The question asks whether Alan is round. The reference proves that Alan is green via a second rule about people who are big and red. The model can skip this step. Both programs return the same answer, yet they disagree about a new person known only to be nice and blue. The same translation omits a fact about Bob being young. A second question about Bob reveals this omission even without adding any facts. Both failures can be exposed with one language-model sample (ProofWriter NatLang development example \texttt{AttNonegNatLang-OWA-18}).
+
+This example suggests two different ways to spend a verification budget. One can test more samples on the same question, or test a fixed sample in more situations. The former measures the consistency of the pipeline. The latter can reveal a program that repeatedly gets a particular answer right for the wrong reason. Our first study revisits the consistency of context distillation across datasets. Our second examines what can be learned by changing the checks that select post-training examples.
+
+\section{What did the original transfer experiments improve?}
+In on-policy context distillation a student generates its own continuation. A frozen teacher has access to additional context and supplies a token distribution on the same prefixes. The student minimizes the average forward KL divergence from the teacher. The original experiments compared a reference formalization for each problem with a reusable instruction, such as keeping a predicate name consistent across premises. Vampire evaluated the resulting first-order formulas. Appendix~\ref{archive} retains the original tables, including the cases where gold supervision won.
+
+For 300 problems per run the public archive records $c_i$, the number of correct solver answers among eight generations. Write $A_k=\mathbb{E}_i[\binom{c_i}{k}/\binom{8}{k}]$ for the probability that all $k$ sampled generations are correct. In particular, $A_8$ is the fraction of problems with eight successes. The exact decomposition
+\[
+ A_4 = A_8 + \mathbb{E}_i\left[\mathbf{1}\{4\leq c_i<8\}\binom{c_i}{4}/70\right]
+\]
+separates perfect observed consistency from partial success. We also measure coverage $C_8=\mathbb{E}_i[\mathbf{1}\{c_i>0\}]$.
+
+\begin{table}[!ht]\centering\small
+\begin{tabular}{llrrrrr}
+\toprule
+Teacher & Train $\to$ evaluation & $A_1$ & $C_8$ & $A_4$ & $A_8$ & Partial\\
+\midrule
+\rawinput old.tex 
+\bottomrule
+\end{tabular}
+\caption{Instruction minus gold, in percentage points, for the eight transfer settings in the original headline comparison. Q4 and Q8 denote Qwen3 teachers with a 1.7B student. O32 denotes Olmo3-32B with a 7B student. The last two columns sum to $A_4$ up to rounding. Values use archived rescoring runs, which differ slightly from the published runs.}
+\end{table}
+
+For Olmo3 trained on ProverQA, the fraction of ProofWriter problems solved at least once fell by 0.7 points, while the fraction solved eight times rose by 23 points. The opposite ranking on these two metrics rules out a simple account in which an advantage necessarily comes from solving a wider set of questions. Qwen3-8B on the same transfer pair shows the reverse pattern. Marginal counts alone cannot tell us which individual translations are faithful. They also cannot establish how a model would respond if a single premise changed.
+
+\section{Testing a translation without generating it again}
+\paragraph{Task.} We use the NatLang split of ProofWriter~\cite{pw}. A world consists of a paraphrased description, a set of signed facts and rules, and multiple questions with reference answers. We present one question per world with the description. Qwen3-1.7B generates a rule program and a query, with thinking disabled. The solver applies safe rules by forward chaining. A positive derivation, explicit derivation of the opposite literal, and absence of either give three distinct verdicts. Contradictions and parsing failures score zero. These semantics follow the benchmark's signed rules and differ from the original unrestricted first-order experiments.
+
+\paragraph{Reuse.} Freeze the generated program. For each remaining benchmark question, supply the solver with the benchmark's formal query. Remove the visible query and its complement. Average accuracy within each world before averaging over worlds. This tests whether the theory supports a different use, independently of the model's ability to translate a second question. Shared predicate names are part of the interface.
+
+\paragraph{Interventions.} Introduce a fresh individual $u$. For any subset $S$ of the ten attributes in the training vocabulary, add the facts $p(u)$ for $p\in S$. Ask about one attribute $q\notin S$. Each program $T$ induces a set
+\[
+ B(T)=\{(S,q):q\notin S,\ T\cup\{p(u):p\in S\}\vdash q(u)\}.
+\]
+There are $10\cdot2^9=5{,}120$ possible checks, excluding direct copies. We compare $B(T)$ and $B(T^*)$ using set F1, macro-averaged over worlds. Mark any program producing a contradiction under an intervention as invalid for this metric. Each bit of a 1,024-bit integer represents a different input set. Bitwise intersection implements a conjunctive antecedent and union accumulates consequences through the fixed point. We checked 39,960 individual predictions against independent scalar executions of the same rules.
+
+This test can detect a missing condition in a rule that never fires on the original facts. It can miss an error about a named individual, which motivates the separate reuse endpoint. It measures positive consequences for a finite vocabulary. Agreement is insufficient to certify equivalence to arbitrary natural language.
+
+\paragraph{Development diagnosis.} An initial 48-example warm-up on templated ProofWriter gave 95 correct answers on 96 development worlds. We therefore used NatLang for the controlled study, adding 32 training examples to teach the shared model to split paraphrases into clauses. On 96 NatLang development worlds, the resulting model answered 49 visible questions correctly. Among these 49 programs, 31 missed at least one other labeled question and only 13 passed every fresh-individual check. Since the worlds contain different numbers of questions, we also report the average reuse rate among these 49 programs, 82.1\%. On questions with a definite answer it was 66.3\%. These conditional results motivate testing what happens when post-training uses the additional information.
+
+\section{Choosing which question to verify}
+For each training world sample eight candidate programs. Keep complete, executable candidates that agree with the original verdict and remain consistent under interventions. All methods use the same retained worlds. Given surviving candidates $C$, let $n_y(t)$ count how many predict outcome $y$ on check $t$. The balanced disagreement selector asks for a reference label at
+\[
+ t^*\in\arg\max_t \left[|C|^2-\sum_y n_y(t)^2\right].
+\]
+This selects a check that separates the largest number of ordered pairs. We discard candidates inconsistent with the answer, break ties using a shared random candidate ordering, and repeat until there is no disagreement or the four-label budget is exhausted. If no candidate predicts a queried label, retain the previous set. The selected candidate supplies the entire supervised training target. All reference information stays outside the generation prompt.
+
+\paragraph{Controls.} Verdict selection takes the first survivor without additional labels. Uniform selection samples the same probe universe without replacement. Random disagreement samples uniformly from currently disputed probes, isolating the value of a balanced split. Consensus selects the candidate minimizing mean pairwise behavioral distance without reference labels. Two further conditions query randomly selected or disputed secondary benchmark questions. Full supervision trains on the complete reference program on the same worlds. We report oracle labels and execution costs separately. In this simulation we have the gold rules and can precompute their answers. We make no claim that labels are free or that the adaptive method is faster than exhaustive verification on this small domain.
+
+\paragraph{Optimization and endpoints.} We sample at temperature 0.85 with nucleus threshold 0.95 and top-$k$ disabled, up to 352 new tokens. The shared pool covers 1,536 training worlds. We fine-tune rank-16 LoRA adapters for one epoch at peak learning rate $6\times10^{-5}$, batch size eight, with per-sequence mean token loss. Evaluation uses one greedy generation of at most 512 new tokens. Each of three seeds varies candidate tie-breaking, adapter initialization, and training order. All runs share the initial model and generation pool. Rule F1 on 482 held-out NatLang worlds is the primary endpoint. Secondary outcomes include visible accuracy, reuse, validity and exact normalized clause-set and query match. We also evaluate 300 templated ProofWriter worlds and 300 ProntoQA cases. Uncertainty intervals resample worlds in pairs after averaging across matched seeds and therefore condition on the sampled pool and fitted models.
+
+\input{results}
+
+\paragraph{Selection and learning.} The selector improved the quality of demonstrations more than the performance of the trained model. The answer accuracy difference on NatLang was $-0.2$ points and the reuse difference was $+0.2$ points compared with verdict selection. In particular, these data do not establish an advantage for balanced over random disagreement. The three seeds share the same candidate pool.
+
+\paragraph{Transfer.} Full supervision gave 88.1\% NatLang accuracy compared with 62.0\% for verdict selection. The ranking reversed on 300 templated ProofWriter examples, with 46.4\% and 94.2\%, respectively. On the 135 relational worlds, accuracy was 14.8\% versus 92.8\%, and validity was 37.3\% versus 95.3\%. The remaining 165 attribute worlds yielded 72.3\% versus 95.4\% accuracy. This post hoc breakdown suggests a loss of previously acquired capabilities. Our NatLang training references contain only unary predicates. On ProntoQA, even the shared initialization achieved only 10.3\% and no condition exceeded 10.8\%, limiting inference about relative transfer there.
+
+\IfFileExists{replay.tex}{\input{replay}}{}
+\section{Relation to previous work and limits}
+Pasupat and Liang~\cite{worlds} used fictitious worlds to separate logical forms with identical denotations. Zhong et al.~\cite{suites} tested SQL queries across databases. Singh et al.~\cite{genv} trained a verifier to recognize verdict-preserving errors against a designated reference. We study which additional labels to acquire from candidate disagreements and whether selecting different targets changes subsequent single-sample model behavior. The key comparison is between selectors applied to identical language-model samples.
+
+The archive contains a single training seed per configuration. Its instruction choices are retrospective. The original error categories use surface heuristics on wrong answers and leave correct answers unexamined. In particular, their residual category cannot support a direct claim about semantic error rates. The second study changes the language, solver, decoding mode and learning algorithm, so it cannot establish the cause of the earlier transfer gains. A direct test of that mechanism would need new rollouts from matched distillation conditions.
+
+\begin{thebibliography}{9}
+\bibitem{pw} O. Tafjord, B. Dalvi Mishra and P. Clark. \href{https://aclanthology.org/2021.findings-acl.317/}{ProofWriter: Generating Implications, Proofs, and Abductive Statements over Natural Language}. Findings of ACL, 2021.
+\bibitem{worlds} P. Pasupat and P. Liang. \href{https://arxiv.org/abs/1606.06900}{Inferring Logical Forms From Denotations}. 2016.
+\bibitem{suites} R. Zhong, T. Yu and D. Klein. \href{https://aclanthology.org/2020.emnlp-main.29/}{Semantic Evaluation for Text-to-SQL with Distilled Test Suites}. EMNLP, 2020.
+\bibitem{genv} V. Singh et al. \href{https://arxiv.org/abs/2609.11085}{Beyond Solver Verdicts: Generative Reward Models for Autoformalization}. 2026.
+\end{thebibliography}
+\clearpage
+\appendix
+\section{Original context distillation experiments}\label{archive}
+We retain the tables from \href{https://arxiv.org/abs/2609.32201v2}{Yu et al. (2026), version 2}. Here pass$^4$ denotes $A_4$. The archive analysis uses the source-specific naming, explicit quantification and syntax instructions for ProverQA, ProofWriter and ProntoQA respectively. The original ProntoQA closed-world scoring maps even invalid generations to False. In contrast the new evaluation separates failures from negative answers.
+\input{supplement}
+\end{document}

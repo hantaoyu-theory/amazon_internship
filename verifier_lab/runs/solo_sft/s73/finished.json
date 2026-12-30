@@ -1,0 +1,41 @@
+{
+  "jobs": [
+    [
+      "proverqa",
+      32
+    ],
+    [
+      "proofwriter",
+      32
+    ],
+    [
+      "prontoqa",
+      32
+    ],
+    [
+      "proverqa",
+      64
+    ],
+    [
+      "proofwriter",
+      64
+    ],
+    [
+      "prontoqa",
+      64
+    ],
+    [
+      "proverqa",
+      128
+    ],
+    [
+      "proofwriter",
+      128
+    ],
+    [
+      "prontoqa",
+      128
+    ]
+  ],
+  "split": "dev"
+}

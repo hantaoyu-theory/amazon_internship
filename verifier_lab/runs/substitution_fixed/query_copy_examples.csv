@@ -1,0 +1,486 @@
+﻿seed,m,arm,id,position,verdict,prediction,without_copy,reading,text
+73,32,v512,proverqa:hard:49:q,148,False,True,Unknown,error,"speak_directly(Juliet) ⊕ have_empathy(Juliet)
+¬speak_directly(Juliet)
+∀x (connect_with_nature(x) → feel_centered(x))
+connect_with_nature(Juliet)
+feel_optimistic(Juliet) → inspire_others(Juliet)
+offer_guidance(Juliet)
+¬build_strong_relationships(Juliet)
+prioritize_self_care(Juliet)
+spread_positivity(Juliet) → (inspire_others(Juliet) ⊕ help_heal_others(Juliet))
+listen_actively(Juliet) ⊕ offer_guidance(Juliet) → help_heal_others(Juliet)
+∀x (feel_confident(x) ∨ practice_mindfulness(x) → feel_optimistic(x))
+have_empathy(Juliet) ∧ listen_actively(Juliet) → build_strong_relationships(Juliet)
+read_daily_affirmations(Juliet) → feel_confident(Juliet)
+read_daily_affirmations(Juliet)
+⊢ read_daily_affirmations(Juliet)"
+73,32,v2048,proverqa:hard:73:q,46,False,Inconsistent,Inconsistent,error,"preach_understanding(Lovie) ∨ foster_peace(Lovie)
+defend_minorities(Lovie) ⊕ support_humane_rights(Lovie) → advocate_freedom(Lovie)
+¬earn_respect(Lovie)
+∀x ((oppose_extremism(x) ∨ value_tolerance(x) → promote_social_justice(x)))
+reject_prejudice(Lovie) ∨ embrace_diversity(Lovie) → value_tolerance(Lovie)
+heal_community(Lovie) → earn_respect(Lovie)
+support_humane_rights(Lilly) ∨ promote_social_justice(Lilly)
+¬(support_humane_rights(Lovie) ∨ promote_social_justice(Lovie))
+support_humane_rights(Lovie) ∨ promote_social_justice(Lovie)
+defend_minorities(Lilly) ⊕ support_humane_rights(Lilly) → advocate_freedom(Lilly)
+¬earn_respect(Shiloh)
+value_tolerance(Lilly) → foster_peace(Lilly)
+defend_minorities(Lovie)
+¬advocate_freedom(Lovie)
+foster_peace(Lilly) → heal_community(Lilly)
+believe_in_equality(Lovie) ∨ support_humane_rights(Lovie)
+foster_peace(Lovie) → heal_community(Lovie)
+oppose_extremism(Lovie)
+⊢ oppose_extremism(Lovie)"
+73,32,v2048,proverqa:hard:135:q,78,False,Inconsistent,False,error,"passionate(Johanna) → (push_boundaries(Johanna) ∧ experimental_approach(Johanna))
+¬creative(Johanna)
+diligent_worker(Johanna) → (high_standards(Johanna) ∧ passionate(Johanna))
+¬widespread_recognition(Johanna)
+experimental_approach(Johanna) ⊕ value_tradition(Johanna)
+put_in_extra_effort(Johanna) → diligent_worker(Johanna)
+talented(Johanna) → (push_boundaries(Johanna) ⊕ take_risks(Johanna))
+put_in_extra_effort(Johanna)
+¬influence_others(Johanna)
+follow_trends(Johanna) ⊕ create_unique_pieces(Johanna)
+set_style_standards(Johanna) ⊕ follow_trends(Johanna) → creative(Johanna)
+high_standards(Johanna)
+∀x (renowned_designer(x) → (create_unique_pieces(x) ∧ widespread_recognition(x)))
+¬value_tradition(Johanna)
+influence_others(Johanna) ⊕ push_boundaries(Johanna) → set_style_standards(Johanna)
+develop_skills(Johanna) ∨ create_unique_pieces(Johanna)
+renowned_designer(Johanna)
+⊢ renowned_designer(Johanna)"
+73,32,v2048,proverqa:hard:441:q,81,False,True,Unknown,error,"eat_nutritious_food(Kohen)
+run_frequently(Kohen) ⊕ exercise_regularly(Kohen) → muscular_body(Kohen)
+¬perform_well(Kohen)
+gentle_nature(Snookums) ⊕ become_symbol_of_elegance(Snookums)
+∀x ((agile(x) ∨ speed(x) → athletic(x)))
+eat_nutritious_food(Kohen) ∧ exercise_regularly(Kohen) → large_build(Kohen)
+athletic(Kohen) ∨ endurance(Kohen) → perform_well(Kohen)
+prized_by_Jenkins(Kohen) → become_symbol_of_elegance(Kohen)
+intimidating_appearance(Kohen) ⊕ gentle_nature(Kohen)
+practise_obedience(Kohen) ⊕ engage_in_play(Kohen) → exercise_regularly(Kohen)
+eat_nutritious_food(Snookums) ∧ exercise_regularly(Snookums) → large_build(Snookums)
+run_frequently(Kohen)
+gentle_nature(Kohen) ⊕ become_symbol_of_elegance(Kohen)
+intimidating_appearance(Madisyn) ⊕ gentle_nature(Madisyn)
+well_cared_for(Kohen) → (strong(Kohen) ∨ good_posture(Kohen))
+¬perform_well(Kannon)
+tall_height(Kannon) ∧ well_proportioned_body(Kannon) → large_build(Kannon)
+¬have_endurance(Madisyn)
+intimidating_appearance(Kohen) → large_build(Kohen)
+strong(Kohen) → (serve_as_carriage_horse(Kohen) ⊕ become_symbol_of_elegance(Kohen))
+agile(Snookums) ⊕ strong(Snookums)
+¬have_endurance(Kohen)
+¬speed(Kohen)
+strong(Kannon) → (serve_as_carriage_horse(Kannon) ⊕ become_symbol_of_elegance(Kannon))
+agile(Kohen) ⊕ strong(Kohen)
+run_frequently(Kannon) ⊕ exercise_regularly(Kannon) → muscular_body(Kannon)
+¬muscular_body(Kohen)
+serve_as_carriage_horse(Kohen)
+strong(Kohen) → (serve_as_carriage_horse(Kohen) ⊕ become_symbol_of_elegance(Kohen))
+agile(Snookums) ⊕ strong(Snookums)
+¬have_endurance(Kohen)
+¬speed(Kohen)
+strong(Kannon) → (serve_as_carriage_horse(Kannon) ⊕ become_symbol_of_elegance(Kannon))
+agile(Kohen) ⊕ strong(Kohen)
+run_frequently(Kannon) ⊕ exercise_regularly(Kannon) → muscular_body(Kannon)
+¬muscular_body(Kohen)
+⊢ serve_as_carriage_horse(Kohen)"
+73,32,v2048,proverqa:hard:49:q,148,False,Inconsistent,False,error,"speak_directly(Juliet) ⊕ have_empathy(Juliet)
+¬speak_directly(Juliet)
+connect_with_nature(Juliet) ∧ prioritize_self_care(Juliet) → feel_more_centered(Juliet)
+connect_with_nature(Juliet)
+feel_more_optimistic(Juliet) → inspire_others(Juliet)
+offer_guidance(Juliet)
+¬build_strong_relationships(Juliet)
+prioritize_self_care(Juliet)
+spread_positivity(Juliet) → (inspire_others(Juliet) ⊕ help_others_heal(Juliet))
+listen_actively(Juliet) ⊕ offer_guidance(Juliet) → help_others_heal(Juliet)
+feel_more_confident(Juliet) ∨ practice_mindfulness(Juliet) → feel_more_optimistic(Juliet)
+have_empathy(Juliet) ∧ listen_actively(Juliet) → build_strong_relationships(Juliet)
+read_daily_affirmations(Juliet) → feel_more_confident(Juliet)
+spread_positivity(Juliet)
+read_daily_affirmations(Juliet)
+⊢ read_daily_affirmations(Juliet)"
+73,64,v256,proverqa:easy:157:q,1,Unknown,True,Invalid,error,"appreciate_tradition(Maximiliano)
+⊢ appreciate_tradition(Maximiliano)"
+73,64,v256,proverqa:easy:437:q,2,Unknown,True,Invalid,error,"pursue_personal_interests(beckham)
+⊢ pursue_personal_interests(beckham)"
+73,64,v256,proverqa:medium:303:q,3,Unknown,True,Invalid,error,"create_blueprints(Rio) ⊕ design_prototypes(Rio) → become_visionary(Rio)
+⊢ create_blueprints(Rio) ⊕ design_prototypes(Rio) → become_visionary(Rio)"
+73,64,v256,proverqa:medium:288:q,4,Unknown,True,Invalid,error,"have_hair(Clay)
+⊢ have_hair(Clay)"
+73,64,v256,proverqa:easy:69:q,5,Unknown,True,Invalid,error,"ignored_warning_signs(Raul) ⊕ listened_to_body(Raul)
+⊢ ignored_warning_signs(Raul) ⊕ listened_to_body(Raul)"
+73,64,v256,proverqa:medium:127:q,6,False,True,Invalid,error,"live_in_city(Brittany)
+⊢ live_in_city(Brittany)"
+73,64,v256,proverqa:easy:297:q,7,True,True,Invalid,error,"preserve_cultural_traditions(Samuel)
+⊢ preserve_cultural_traditions(Samuel)"
+73,64,v256,proverqa:medium:270:q,8,False,True,Invalid,error,"analyze_rocks(Alyssa)
+⊢ analyze_rocks(Alyssa)"
+73,64,v256,proverqa:hard:94:q,9,True,True,Invalid,error,"passionate(Rio) → (successful(Rio) ⊕ inspirational(Rio))
+⊢ passionate(Rio) → (successful(Rio) ⊕ inspirational(Rio))"
+73,64,v256,proverqa:medium:225:q,10,Unknown,True,Invalid,error,"passionate_about_science(beckham)
+⊢ passionate_about_science(beckham)"
+73,64,v256,proverqa:medium:430:q,11,True,True,Invalid,error,"find_inner_peace(Natalie)
+⊢ find_inner_peace(Natalie)"
+73,64,v256,proverqa:hard:129:q,12,False,True,Invalid,error,"have_experience(Gavin) → (strategic(Gavin) ∧ value_accuracy(Gavin))
+⊢ have_experience(Gavin) → (strategic(Gavin) ∧ value_accuracy(Gavin))"
+73,64,v256,proverqa:medium:486:q,13,False,True,Invalid,error,"achieve_success(Julio)
+⊢ achieve_success(Julio)"
+73,64,v256,proverqa:hard:481:q,14,False,True,Invalid,error,"develop_horns(Dash)
+⊢ develop_horns(Dash)"
+73,64,v256,proverqa:hard:291:q,15,True,True,Invalid,error,"have_experience(Hope)
+⊢ have_experience(Hope)"
+73,64,v256,proverqa:hard:455:q,16,Unknown,True,Invalid,error,"value_knowledge(Amelie)
+⊢ value_knowledge(Amelie)"
+73,64,v256,proverqa:easy:131:q,17,Unknown,True,Invalid,error,"alive(Kayleigh)
+⊢ alive(Kayleigh)"
+73,64,v256,proverqa:hard:478:q,18,True,True,Invalid,error,"have_good_listening_skills(Dayana) → (analyze_behavior(Dayana) ⊕ read_body_language(Dayana))
+⊢ have_good_listening_skills(Dayana) → (analyze_behavior(Dayana) ⊕ read_body_language(Dayana))"
+73,64,v256,proverqa:easy:450:q,19,Unknown,True,Invalid,error,"donate_to_charity(Niklaus) → (receive_community_support(Niklaus) ⊕ get_public_recognition(Niklaus))
+⊢ donate_to_charity(Niklaus) → (receive_community_support(Niklaus) ⊕ get_public_recognition(Niklaus))"
+73,64,v256,proverqa:hard:86:q,20,True,True,Invalid,error,"have_stealthy(Forest)
+⊢ have_stealthy(Forest)"
+73,64,v256,proverqa:medium:354:q,21,False,True,Invalid,error,"have_extensive_knowledge(Norah)
+⊢ have_extensive_knowledge(Norah)"
+73,64,v256,proverqa:medium:480:q,22,True,True,Invalid,error,"lecture_globally(Devin) → become_internationally_recognized(Devin)
+⊢ lecture_globally(Devin) → become_internationally_recognized(Devin)"
+73,64,v256,proverqa:medium:64:q,23,False,True,Invalid,error,"analyze_biological_systems(Cyrus)
+⊢ analyze_biological_systems(Cyrus)"
+73,64,v256,proverqa:easy:10:q,25,True,True,Invalid,error,"successful_entrepreneur(Bodhi) → (social_advocate(Bodhi) ⊕ industrialist(Bodhi))
+⊢ successful_entrepreneur(Bodhi) → (social_advocate(Bodhi) ⊕ industrialist(Bodhi))"
+73,64,v256,proverqa:hard:147:q,26,Unknown,True,Invalid,error,"resourceful(Ashton)
+⊢ resourceful(Ashton)"
+73,64,v256,proverqa:easy:265:q,27,False,True,Invalid,error,"achieving_planned_goals(Edgar)
+⊢ achieving_planned_goals(Edgar)"
+73,64,v256,proverqa:hard:194:q,28,False,True,Invalid,error,"think_creatively(Payton)
+⊢ think_creatively(Payton)"
+73,64,v256,proverqa:hard:287:q,29,True,True,Invalid,error,"read_avidly(Noel) ⊕ analyze_data(Noel)
+⊢ read_avidly(Noel) ⊕ analyze_data(Noel)"
+73,64,v256,proverqa:medium:59:q,30,True,True,Invalid,error,"study_mosquitoes(Andrew_Singh) → (develop_control_methods(Andrew_Singh) ⊕ inspire_future_researchers(Andrew_Singh))
+⊢ study_mosquitoes(Andrew_Singh) → (develop_control_methods(Andrew_Singh) ⊕ inspire_future_researchers(Andrew_Singh))"
+73,64,v256,proverqa:medium:230:q,31,Unknown,True,Invalid,error,"collect_samples(Cyrus)
+⊢ collect_samples(Cyrus)"
+73,64,v256,proverqa:hard:207:q,32,True,True,Invalid,error,"value_teamwork(Jase)
+⊢ value_teamwork(Jase)"
+73,64,v256,proverqa:medium:487:q,33,False,True,Invalid,error,"focus_on_moths(Davis)
+⊢ focus_on_moths(Davis)"
+73,64,v256,proverqa:easy:380:q,34,Unknown,True,Invalid,error,"value_accuracy(Colin)
+⊢ value_accuracy(Colin)"
+73,64,v256,proverqa:easy:321:q,35,True,True,Invalid,error,"well_traveled(Evelyn)
+⊢ well_traveled(Evelyn)"
+73,64,v256,proverqa:hard:223:q,36,Unknown,True,Invalid,error,"work_hard(Shay)
+⊢ work_hard(Shay)"
+73,64,v256,proverqa:easy:39:q,37,False,True,Invalid,error,"lay_many_eggs(Snoogypuss)
+⊢ lay_many_eggs(Snoogypuss)"
+73,64,v256,proverqa:medium:410:q,38,Unknown,True,Invalid,error,"value_stability(Robert)
+⊢ value_stability(Robert)"
+73,64,v256,proverqa:medium:420:q,39,Unknown,True,Invalid,error,"follow_humans_passion(Paxton)
+⊢ follow_humans_passion(Paxton)"
+73,64,v256,proverqa:medium:452:q,40,Unknown,True,Invalid,error,"value_family_tradition(Caroline)
+⊢ value_family_tradition(Caroline)"
+73,64,v256,proverqa:medium:484:q,41,Unknown,True,Invalid,error,"write_articles(Mathias)
+⊢ write_articles(Mathias)"
+73,64,v256,proverqa:easy:125:q,42,True,True,Invalid,error,"have_thick_fleece(Tommy)
+⊢ have_thick_fleece(Tommy)"
+73,64,v256,proverqa:hard:181:q,43,True,True,Invalid,error,"value_durability(Noel)
+⊢ value_durability(Noel)"
+73,64,v256,proverqa:hard:101:q,44,True,True,Invalid,error,"focus_on_novel_approaches(Lilian) → advance_field(Lilian)
+⊢ focus_on_novel_approaches(Lilian) → advance_field(Lilian)"
+73,64,v256,proverqa:hard:487:q,45,False,True,Invalid,error,"have_real_world_impact(Kenna)
+⊢ have_real_world_impact(Kenna)"
+73,64,v256,proverqa:hard:73:q,46,False,True,Invalid,error,"defend_minorities(Lovie)
+⊢ defend_minorities(Lovie)"
+73,64,v256,proverqa:medium:360:q,47,Unknown,True,Invalid,error,"have_playful_nature(Rio)
+⊢ have_playful_nature(Rio)"
+73,64,v256,proverqa:easy:292:q,48,True,True,Invalid,error,"have_poor_health(Luca)
+⊢ have_poor_health(Luca)"
+73,64,v256,proverqa:hard:351:q,49,False,True,Invalid,error,"fearful(Isabela)
+⊢ fearful(Isabela)"
+73,64,v256,proverqa:medium:202:q,50,Unknown,True,Invalid,error,"passionate_cook(Winona) → (talented_baker(Winona) ∧ create_masterpieces(Winona))
+⊢ passionate_cook(Winona) → (talented_baker(Winona) ∧ create_masterpieces(Winona))"
+73,64,v256,proverqa:hard:204:q,51,False,True,Invalid,error,"see_details(Noel)
+⊢ see_details(Noel)"
+73,64,v256,proverqa:medium:366:q,52,Unknown,True,Invalid,error,"participate_in_academic_conferences(Noel)
+⊢ participate_in_academic_conferences(Noel)"
+73,64,v256,proverqa:easy:477:q,53,Unknown,True,Invalid,error,"help_others(Rosalina)
+⊢ help_others(Rosalina)"
+73,64,v256,proverqa:hard:100:q,54,True,True,Invalid,error,"know_phrases(Josue)
+⊢ know_phrases(Josue)"
+73,64,v256,proverqa:medium:325:q,55,False,True,Invalid,error,"optimistic(Mckenna) → (adventurous(Mckenna) ∧ value_experience(Mckenna))
+⊢ optimistic(Mckenna) → (adventurous(Mckenna) ∧ value_experience(Mckenna))"
+73,64,v256,proverqa:medium:69:q,56,True,True,Invalid,error,"have_a_strong_will(Justin)
+⊢ have_a_strong_will(Justin)"
+73,64,v256,proverqa:easy:211:q,57,True,True,Invalid,error,"provide_good_care(Adam)
+⊢ provide_good_care(Adam)"
+73,64,v256,proverqa:easy:176:q,58,False,True,Invalid,error,"make_groundbreaking_discovery(Ernesto) → challenge_conventional_wisdom(Ernesto) ∧ earn_lasting_recognition(Ernesto)
+⊢ make_groundbreaking_discovery(Ernesto) → challenge_conventional_wisdom(Ernesto) ∧ earn_lasting_recognition(Ernesto)"
+73,64,v256,proverqa:medium:71:q,59,Unknown,True,Invalid,error,"set_goals(Arlette)
+⊢ set_goals(Arlette)"
+73,64,v256,proverqa:hard:241:q,60,False,True,Invalid,error,"value_diversity(Michelle)
+⊢ value_diversity(Michelle)"
+73,64,v256,proverqa:medium:68:q,61,Unknown,True,Invalid,error,"possess_leadership_skills(Joel)
+⊢ possess_leadership_skills(Joel)"
+73,64,v256,proverqa:medium:407:q,62,Unknown,True,Invalid,error,"project_manager(Wilson) → (communicative(Wilson) ⊕ transparent(Wilson))
+⊢ project_manager(Wilson) → (communicative(Wilson) ⊕ transparent(Wilson))"
+73,64,v256,proverqa:easy:167:q,63,Unknown,True,Invalid,error,"create_street_art(Reign) → inspire_others(Reign)
+⊢ create_street_art(Reign) → inspire_others(Reign)"
+73,64,v256,proverqa:medium:101:q,64,True,True,Invalid,error,"have_good_dance_skills(Sawyer)
+⊢ have_good_dance_skills(Sawyer)"
+73,64,v256,proverqa:hard:200:q,65,Unknown,True,Invalid,error,"study_ecology(Anastasia)
+⊢ study_ecology(Anastasia)"
+73,64,v256,proverqa:medium:384:q,66,False,True,Invalid,error,"field_researcher(Lara)
+⊢ field_researcher(Lara)"
+73,64,v256,proverqa:medium:103:q,67,True,True,Invalid,error,"appreciate_beauty(Natalie)
+⊢ appreciate_beauty(Natalie)"
+73,64,v256,proverqa:easy:219:q,68,True,True,Invalid,error,"have_agromania(Hudson)
+⊢ have_agromania(Hudson)"
+73,64,v256,proverqa:easy:203:q,69,True,True,Invalid,error,"study_electricity(Zayden) → (cure_diseases(Zayden) ⊕ advance_knowledge(Zayden))
+⊢ study_electricity(Zayden) → (cure_diseases(Zayden) ⊕ advance_knowledge(Zayden))"
+73,64,v256,proverqa:medium:387:q,70,True,True,Invalid,error,"value_diversity(Analia)
+⊢ value_diversity(Analia)"
+73,64,v256,proverqa:easy:38:q,72,True,True,Invalid,error,"socialist(Adalynn) ⊕ libertarian(Adalynn) → independent_thinker(Adalynn)
+⊢ socialist(Adalynn) ⊕ libertarian(Adalynn) → independent_thinker(Adalynn)"
+73,64,v256,proverqa:hard:382:q,73,Unknown,True,Invalid,error,"struggle_financially(Gustavo)
+⊢ struggle_financially(Gustavo)"
+73,64,v256,proverqa:medium:414:q,74,Unknown,True,Invalid,error,"study_gut_health(Brinley)
+⊢ study_gut_health(Brinley)"
+73,64,v256,proverqa:hard:393:q,75,Unknown,True,Invalid,error,"develop_creative_skills(Andrew)
+⊢ develop_creative_skills(Andrew)"
+73,64,v256,proverqa:hard:465:q,76,Unknown,True,Invalid,error,"find_honey(Pooh)
+⊢ find_honey(Pooh)"
+73,64,v256,proverqa:medium:334:q,77,True,True,Invalid,error,"appreciate_aesthetics(Jenna)
+⊢ appreciate_aesthetics(Jenna)"
+73,64,v256,proverqa:hard:135:q,78,False,True,Invalid,error,"passionate(Johanna) → push_boundaries(Johanna)
+⊢ passionate(Johanna) → push_boundaries(Johanna)"
+73,64,v256,proverqa:easy:53:q,79,False,True,Invalid,error,"fearless_warrior(Lilith)
+⊢ fearless_warrior(Lilith)"
+73,64,v256,proverqa:easy:52:q,80,False,True,Invalid,error,"produce_innovative_wines(Ryland)
+⊢ produce_innovative_wines(Ryland)"
+73,64,v256,proverqa:hard:441:q,81,False,True,Invalid,error,"have_large_build(Kohen)
+⊢ have_large_build(Kohen)"
+73,64,v256,proverqa:easy:383:q,82,False,True,Invalid,error,"study_marine_life(Jenna)
+⊢ study_marine_life(Jenna)"
+73,64,v256,proverqa:hard:72:q,83,False,True,Invalid,error,"study_multiprocessing(Bennett)
+⊢ study_multiprocessing(Bennett)"
+73,64,v256,proverqa:medium:304:q,84,Unknown,True,Invalid,error,"research_wildlife(Madilynn)
+⊢ research_wildlife(Madilynn)"
+73,64,v256,proverqa:easy:288:q,85,True,True,Invalid,error,"have_curiosity(landen)
+⊢ have_curiosity(landen)"
+73,64,v256,proverqa:hard:126:q,86,True,True,Invalid,error,"have_practical_skills(Andy)
+⊢ have_practical_skills(Andy)"
+73,64,v256,proverqa:hard:454:q,87,Unknown,True,Invalid,error,"value_privacy(Mira)
+⊢ value_privacy(Mira)"
+73,64,v256,proverqa:medium:8:q,88,True,True,Invalid,error,"study_plant_adaptations(Zain) → make_new_discoveries(Zain)
+⊢ study_plant_adaptations(Zain) → make_new_discoveries(Zain)"
+73,64,v256,proverqa:hard:209:q,89,Unknown,True,Invalid,error,"act_quickly(Timothy)
+⊢ act_quickly(Timothy)"
+73,64,v256,proverqa:hard:116:q,90,Unknown,True,Invalid,error,"face_challenges(Stone)
+⊢ face_challenges(Stone)"
+73,64,v256,proverqa:easy:375:q,91,False,True,Invalid,error,"focus_on_art(Allyson)
+⊢ focus_on_art(Allyson)"
+73,64,v256,proverqa:easy:444:q,92,Unknown,True,Invalid,error,"experienced_sailor(Marigold)
+⊢ experienced_sailor(Marigold)"
+73,64,v256,proverqa:hard:278:q,93,True,True,Invalid,error,"support_others(Faith)
+⊢ support_others(Faith)"
+73,64,v256,proverqa:hard:193:q,94,False,True,Invalid,error,"have_special_powers(Ashley)
+⊢ have_special_powers(Ashley)"
+73,64,v256,proverqa:easy:351:q,95,Unknown,True,Invalid,error,"seek_truth(Maxton) → gather_evidence(Maxton)
+⊢ seek_truth(Maxton) → gather_evidence(Maxton)"
+73,64,v256,proverqa:easy:117:q,96,True,True,Invalid,error,"struggle_with_adulthood(Austin)
+⊢ struggle_with_adulthood(Austin)"
+73,64,v256,proverqa:easy:14:q,98,True,True,Invalid,error,"creative(beckham)
+⊢ creative(beckham)"
+73,64,v256,proverqa:medium:437:q,99,Unknown,True,Invalid,error,"value_hospitality(Gabrielle)
+⊢ value_hospitality(Gabrielle)"
+73,64,v256,proverqa:easy:202:q,100,True,True,Invalid,error,"appreciate_local_customs(Mae)
+⊢ appreciate_local_customs(Mae)"
+73,64,v256,proverqa:easy:369:q,101,True,True,Invalid,error,"inspire_others(Heath)
+⊢ inspire_others(Heath)"
+73,64,v256,proverqa:medium:138:q,102,True,True,Invalid,error,"value_inner_peace(Alisson)
+⊢ value_inner_peace(Alisson)"
+73,64,v256,proverqa:medium:168:q,103,Unknown,True,Invalid,error,"set_realistic_goals(Mason)
+⊢ set_realistic_goals(Mason)"
+73,64,v256,proverqa:medium:160:q,104,True,True,Invalid,error,"value_history(Hunky)
+⊢ value_history(Hunky)"
+73,64,v256,proverqa:easy:499:q,106,False,True,Invalid,error,"face_backlash(Kartier)
+⊢ face_backlash(Kartier)"
+73,64,v256,proverqa:medium:427:q,107,False,True,Invalid,error,"have_imaginative_mind(Jenna) → (outgoing(Jenna) ⊕ extroverted(Jenna))
+⊢ have_imaginative_mind(Jenna) → (outgoing(Jenna) ⊕ extroverted(Jenna))"
+73,64,v256,proverqa:hard:178:q,109,False,True,Invalid,error,"passionate_about_plants(Brendan)
+⊢ passionate_about_plants(Brendan)"
+73,64,v256,proverqa:medium:445:q,110,False,True,Invalid,error,"playful(Kiddo) → (have_energy(Kiddo) ⊕ enjoy_long_walks(Kiddo))
+⊢ playful(Kiddo) → (have_energy(Kiddo) ⊕ enjoy_long_walks(Kiddo))"
+73,64,v256,proverqa:easy:235:q,111,True,True,Invalid,error,"domesticated(Anakin)
+⊢ domesticated(Anakin)"
+73,64,v256,proverqa:hard:430:q,112,True,True,Invalid,error,"produce_high_quality_work(Dennis)
+⊢ produce_high_quality_work(Dennis)"
+73,64,v256,proverqa:medium:263:q,113,False,True,Invalid,error,"study_damselflies(Anastasia)
+⊢ study_damselflies(Anastasia)"
+73,64,v256,proverqa:hard:150:q,114,False,True,Invalid,error,"listen_actively(Monroe)
+⊢ listen_actively(Monroe)"
+73,64,v256,proverqa:easy:205:q,115,False,True,Invalid,error,"rare(Adriana)
+⊢ rare(Adriana)"
+73,64,v256,proverqa:easy:449:q,116,Unknown,True,Invalid,error,"care_about_nature(Allyson)
+⊢ care_about_nature(Allyson)"
+73,64,v256,proverqa:easy:43:q,117,False,True,Invalid,error,"skilled_in_lithography(Jasiah) → successful_artist(Jasiah)
+⊢ skilled_in_lithography(Jasiah) → successful_artist(Jasiah)"
+73,64,v256,proverqa:hard:498:q,118,False,True,Invalid,error,"lose_motivation(Saul)
+⊢ lose_motivation(Saul)"
+73,64,v256,proverqa:medium:280:q,119,Unknown,True,Invalid,error,"have_free_will(Rio) → (pursue_knowledge(Rio) ⊕ seek_power(Rio))
+⊢ have_free_will(Rio) → (pursue_knowledge(Rio) ⊕ seek_power(Rio))"
+73,64,v256,proverqa:hard:372:q,120,Unknown,True,Invalid,error,"humorous(Chanel)
+⊢ humorous(Chanel)"
+73,64,v256,proverqa:hard:464:q,121,True,True,Invalid,error,"preserve_heritage(Abraham)
+⊢ preserve_heritage(Abraham)"
+73,64,v256,proverqa:hard:293:q,122,False,True,Invalid,error,"trained(Saeedi)
+⊢ trained(Saeedi)"
+73,64,v256,proverqa:hard:89:q,123,True,True,Invalid,error,"have_noble_character(Wesson) → (perform_selfless_act(Wesson) ⊕ work_tirelessly(Wesson))
+⊢ have_noble_character(Wesson) → (perform_selfless_act(Wesson) ⊕ work_tirelessly(Wesson))"
+73,64,v256,proverqa:hard:51:q,124,Unknown,True,Invalid,error,"map_landforms(Makenzie) ⊕ explore_wilderness(Makenzie)
+⊢ map_landforms(Makenzie) ⊕ explore_wilderness(Makenzie)"
+73,64,v256,proverqa:hard:182:q,125,False,True,Invalid,error,"dedicate_to_research(Joshua)
+⊢ dedicate_to_research(Joshua)"
+73,64,v256,proverqa:easy:331:q,126,True,True,Invalid,error,"value_connection(Gabrielle)
+⊢ value_connection(Gabrielle)"
+73,64,v256,proverqa:medium:175:q,127,True,True,Invalid,error,"embrace_change(Amari)
+⊢ embrace_change(Amari)"
+73,64,v256,proverqa:easy:165:q,128,Unknown,True,Invalid,error,"pay_attention_to_details(Emmett)
+⊢ pay_attention_to_details(Emmett)"
+73,64,v256,proverqa:medium:499:q,129,Unknown,True,Invalid,error,"expert(Scarlette)
+⊢ expert(Scarlette)"
+73,64,v256,proverqa:easy:221:q,130,True,True,Invalid,error,"reject_modern_technology(Addilynn) → find_solace_in_traditions(Addilynn)
+⊢ reject_modern_technology(Addilynn) → find_solace_in_traditions(Addilynn)"
+73,64,v256,proverqa:medium:352:q,131,True,True,Invalid,error,"concerned_about_environmental_issues(Estrella) ⊕ study_wildlife(Estrella)
+⊢ concerned_about_environmental_issues(Estrella) ⊕ study_wildlife(Estrella)"
+73,64,v256,proverqa:easy:2:q,132,Unknown,True,Invalid,error,"fascinated_by_fire_resistance(shepherd)
+⊢ fascinated_by_fire_resistance(shepherd)"
+73,64,v256,proverqa:hard:74:q,133,Unknown,True,Invalid,error,"agile(Twinkle) ⊕ achieve_high_jumps(Twinkle)
+⊢ agile(Twinkle) ⊕ achieve_high_jumps(Twinkle)"
+73,64,v256,proverqa:hard:215:q,134,False,True,Invalid,error,"read_widely(Samantha) ⊕ work_under_mentor(Samantha)
+⊢ read_widely(Samantha) ⊕ work_under_mentor(Samantha)"
+73,64,v256,proverqa:easy:237:q,135,Unknown,True,Invalid,error,"study_unique_species(Hank) ⊕ explore_remote_areas(Hank)
+⊢ study_unique_species(Hank) ⊕ explore_remote_areas(Hank)"
+73,64,v256,proverqa:easy:136:q,136,Unknown,True,Invalid,error,"have_efficient_work_habits(Huxley)
+⊢ have_efficient_work_habits(Huxley)"
+73,64,v256,proverqa:hard:259:q,137,True,True,Invalid,error,"enjoy_tango(Aileen)
+⊢ enjoy_tango(Aileen)"
+73,64,v256,proverqa:easy:480:q,138,Unknown,True,Invalid,error,"study_plants(Mina)
+⊢ study_plants(Mina)"
+73,64,v256,proverqa:easy:184:q,139,False,True,Invalid,error,"require_surgery(Tiffany) → face_challenges(Tiffany) ∧ have_disability(Tiffany)
+⊢ require_surgery(Tiffany) → face_challenges(Tiffany) ∧ have_disability(Tiffany)"
+73,64,v256,proverqa:easy:206:q,140,False,True,Invalid,error,"move_to_tokyo(Felix)
+⊢ move_to_tokyo(Felix)"
+73,64,v256,proverqa:easy:93:q,141,True,True,Invalid,error,"eco_conscious(Reign)
+⊢ eco_conscious(Reign)"
+73,64,v256,proverqa:easy:259:q,142,Unknown,True,Invalid,error,"love_nature(Elisha) ∧ know_forest_paths(Elisha) → explore_underbrush(Elisha)
+⊢ love_nature(Elisha) ∧ know_forest_paths(Elisha) → explore_underbrush(Elisha)"
+73,64,v256,proverqa:hard:192:q,143,Unknown,True,Invalid,error,"have_distinct_features(Puppy)
+⊢ have_distinct_features(Puppy)"
+73,64,v256,proverqa:medium:9:q,144,Unknown,True,Invalid,error,"good_intentioned(Colten)
+⊢ good_intentioned(Colten)"
+73,64,v256,proverqa:medium:356:q,145,True,True,Invalid,error,"have_good_eyesight(Alana)
+⊢ have_good_eyesight(Alana)"
+73,64,v256,proverqa:medium:324:q,146,Unknown,True,Invalid,error,"have_empathy(Marie)
+⊢ have_empathy(Marie)"
+73,64,v256,proverqa:easy:4:q,147,True,True,Invalid,error,"have_recovered_from_illness(Buttercup) → (perform_heavy_work(Buttercup) ⊕ serve_as_therapy_horse(Buttercup))
+⊢ have_recovered_from_illness(Buttercup) → (perform_heavy_work(Buttercup) ⊕ serve_as_therapy_horse(Buttercup))"
+73,64,v256,proverqa:hard:49:q,148,False,True,Invalid,error,"read_daily_affirmations(Juliet)
+⊢ read_daily_affirmations(Juliet)"
+73,64,v256,proverqa:hard:423:q,149,False,True,Invalid,error,"have_curiosity(Aileen)
+⊢ have_curiosity(Aileen)"
+73,64,v256,proverqa:hard:237:q,150,Unknown,True,Invalid,error,"follow_orders(Eren)
+⊢ follow_orders(Eren)"
+73,128,v512,proverqa:hard:135:q,78,False,Inconsistent,False,error,"∀x (passionate(x) → (push_boundaries(x) ∧ experimental_approach(x)))
+¬creative(Johanna)
+∀x (diligent_worker(x) → (have_high_standards(x) ∧ passionate(x)))
+¬gain_widespread_recognition(Johanna)
+experimental_approach(Johanna) ⊕ value_tradition(Johanna)
+experimental_approach(Johanna) ∨ value_tradition(Johanna)
+∀x (put_in_extra_effort(x) → diligent_worker(x))
+talented(Johanna) → (push_boundaries(Johanna) ⊕ take_risks(Johanna))
+¬gain_widespread_recognition(Johanna)
+experimental_approach(Johanna) ∨ value_tradition(Johanna)
+∀x (put_in_extra_effort(x) → diligent_worker(x))
+talented(Johanna) → (push_boundaries(Johanna) ⊕ take_risks(Johanna))
+¬influence_others(Johanna)
+follow_trends(Johanna) ⊕ create_unique_pieces(Johanna)
+∀x ((set_style_standards(x) ⊕ follow_trends(x)) → creative(x))
+have_high_standards(Johanna)
+∀x (renowned_designer(x) → (create_unique_pieces(x) ∧ gain_widespread_recognition(x)))
+¬value_tradition(Johanna)
+influence_others(Johanna) ⊕ push_boundaries(Johanna)
+follow_trends(Johanna) ⊕ create_unique_pieces(Johanna)
+∀x ((set_style_standards(x) ⊕ follow_trends(x)) → creative(x))
+have_high_standards(Johanna)
+renowned_designer(Johanna)
+∀x (renowned_designer(x) → (create_unique_pieces(x) ∧ gain_widespread_recognition(x)))
+¬value_tradition(Johanna)
+(influence_others(Johanna) ⊕ push_boundaries(Johanna)) → set_style_standards(Johanna)
+develop_skills(Johanna) ∨ create_unique_pieces(Johanna)
+¬influence_others(Johanna)
+follow_trends(Johanna) ⊕ create_unique_pieces(Johanna)
+∀x ((set_style_standards(x) ⊕ follow_trends(x)) → creative(x))
+have_high_standards(Johanna)
+∀x (renowned_designer(x) → (create_unique_pieces(x) ∧ gain_widespread_recognition(x)))
+¬value_tradition(Johanna)
+(influence_others(Johanna) ⊕ push_boundaries(Johanna)) → set_style_standards(Johanna)
+develop_skills(Johanna) ∨ create_unique_pieces(Johanna)
+¬influence_others(Johanna)
+follow_trends(Johanna) ⊕ create_unique_pieces(Johanna)
+∀x ((set_style_standards(x) ⊕ follow_trends(x)) → creative(x))
+have_high_standards(Johanna)
+renowned_designer(Johanna)
+∀x (renowned_designer(x) → (create_unique_pieces(x) ∧ gain_widespread_recognition(x)))
+¬value_tradition(Johanna)
+(influence_others(Johanna) ⊕ push_boundaries(Johanna)) → set_style_standards(Johanna)
+develop_skills(Johanna) ∨ create_unique_pieces(Johanna)
+¬influence_others(Johanna)
+follow_trends(Johanna) ⊕ create_unique_pieces(Johanna)
+∀x ((set_style_standards(x) ⊕ follow_trends(x)) → creative(x))
+have_high_standards(Johanna)
+⊢ renowned_designer(Johanna)"
+73,256,v512,proverqa:easy:202:q,100,True,True,Unknown,error,"value_cultural_diversity(Mae)
+speak_more_than_one_language(Mae) ∨ value_cultural_diversity(Mae)
+live_abroad(Mae)
+live_abroad(Mae) → (speak_more_than_one_language(Mae) ⊕ value_cultural_diversity(Mae))
+⊢ value_cultural_diversity(Mae)"
+73,256,v1024,proverqa:easy:450:q,19,Unknown,True,Unknown,error,"donate_to_charity(Niklaus) → (receive_community_support(Niklaus) ⊕ get_public_recognition(Niklaus))
+get_public_recognition(Lilliana)
+donate_to_charity(Niklaus)
+get_public_recognition(Niklaus)
+generous_person(Niklaus) ∨ kind_person(Niklaus)
+kind_person(Niklaus) → (receive_community_support(Niklaus) ∨ repay_kindness(Niklaus))
+⊢ kind_person(Niklaus) → (receive_community_support(Niklaus) ∨ repay_kindness(Niklaus))"
+137,32,sft,proverqa:easy:157:q,1,Unknown,True,Unknown,error,"appreciate_tradition(Maximiliano)
+¬value_hospitality(Hank)
+⊢ ¬value_hospitality(Hank)"
+137,32,sft,proverqa:easy:167:q,63,Unknown,True,Unknown,error,"have_passion(Reign) → (create_street_art(Reign) ∨ pursue_dreams(Reign))
+(create_street_art(Reign) ∧ promote_social_justice(Reign)) → inspire_others(Reign)
+⊢ (create_street_art(Reign) ∧ promote_social_justice(Reign)) → inspire_others(Reign)"
+137,32,sft,proverqa:easy:480:q,138,Unknown,True,Unknown,error,"study_plants(Mina)
+¬contribute_to_conservative_projects(Hezekiah)
+⊢ ¬contribute_to_conservative_projects(Hezekiah)"
+137,64,sft,proverqa:easy:480:q,138,Unknown,True,Unknown,error,"study_plants(Mina)
+¬contribute_to_conservative_projects(Hezekiah)
+⊢ ¬contribute_to_conservative_projects(Hezekiah)"
+137,64,v1024,proverqa:hard:194:q,28,False,Inconsistent,False,error,"conduct_experiments(Payton)
+∀x ( (work_in_field(x) ∨ conduct_experiments(x)) → have_practical_experience(x))
+have_practical_experience(Payton) ⊕ knowledgeable_about_marine_life(Payton)
+∀x ( (study_hard(x) ∧ think_creative(x)) → make_new_discovery(x))
+think_creative(Payton)
+∀x (earn_prestigious_grant(x) → (work_in_field(x) ∨ publish_research(x)))
+set_goals(Payton)
+knowledgeable_about_marine_life(Payton) ∨ passionate_about_research(Payton)
+set_goals(Payton) → (overcome_challenges(Payton) ∧ study_hard(Payton))
+make_new_discovery(Eithan) → (receive_recognition(Eithan) ∧ earn_prestigious_grant(Eithan))
+knowledgeable_about_marine_life(Rosalee) ∨ passionate_about_research(Rosalee)
+¬passionate_about_research(Payton)
+(read_scientific_articles(Payton) ⊕ explore_ocean(Payton)) → knowledgeable_about_marine_life(Payton)
+make_new_discovery(Payton) → (receive_recognition(Payton) ∧ earn_prestigious_grant(Payton))
+∀x ( (willing_to_get_hands_dirty(x) ∧ learn_from_mistakes(x)) → have_practical_experience(x))
+think_creative(Rosalee)
+⊢ ¬passionate_about_research(Payton)"
