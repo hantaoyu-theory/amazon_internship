@@ -8,6 +8,7 @@
   ],
   "model": "Qwen/Qwen3-1.7B",
   "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "enable_thinking": false,
   "train": "data/proverqa_release_v1/train",
   "design_sha256": {
     "73": "25ea4f613b4667e384ca8a3397fff47d27bcc1153b7056b48e8b3030cdfc18e2",

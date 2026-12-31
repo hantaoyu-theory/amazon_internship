@@ -12,6 +12,8 @@ Updated 30 December 2026 · [Code and data](verifier_lab/) · [Reproduction guid
 
 Use `fixed-c-r-v2` as the protocol name. Retain the [original model, data and training settings](#setup-for-replication) except for the changes specified here. The unit of comparison is one completed two-stage trajectory.
 
+**Use Qwen3 in non-thinking mode throughout.** Set `enable_thinking=False` for initial SFT, continued SFT, GRPO rollouts and every evaluation, including the base model. Use the same [prompt formatter](verifier_lab/supervision/train.py#L27) across all four seeds. Supervise only the FOL translation and EOS. Record `enable_thinking=false` in each run’s recipe and W&B config.
+
 | Stage | Gold FOL examples | Additional distinct verdicts | Per seed | All four seeds |
 |---|---|---|---:|---:|
 | Initial SFT | 32, 64, 128, 256, 512 | 0 | 5 | 20 |
