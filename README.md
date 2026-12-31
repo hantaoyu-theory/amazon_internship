@@ -1,8 +1,12 @@
-# Autoformalization and post-training
+# Post-training with demonstrations and outcome labels
+
+**[Project state and experiment handoff](project_state.md)** · [Four-seed ProverQA experiment](project_state.md#four-seed-experiment) · [Math experiments](project_state.md#math-experiments) · [W&B logging for ProverQA](project_state.md#implementation-and-logging)
+
+## How many final answers can replace worked solutions?
+
+The [math plan](project_state.md#math-experiments) first varies access to solutions for the same 512 questions, then increases the number of additional answer-only questions. Sandy’s agent will calibrate the math training settings and fix both compute budgets before the comparison.
 
 ## How much gold FOL can verdict supervision replace?
-
-**[Current project state and experiment handoff](project_state.md)** · [Four-seed experiment](project_state.md#four-seed-experiment) · [W&B logging for collaborators](project_state.md#implementation-and-logging)
 
 The [post-training study](verifier_lab/) varies the number of formal translations used for SFT and the number of additional verdicts used for GRPO on ProverQA. It fixes the compute budget for each stage. The snapshot contains the training code, screened data, per-run configurations, generated formulas, annotations, raw rollouts and reports.
 

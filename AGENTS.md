@@ -1,8 +1,12 @@
-# Autoformalization experiments
+# Post-training experiments
 
 Read [project_state.md](project_state.md) first. Check the latest version on `main` before starting a new batch. Record the commit used for that batch. Only run the experiments assigned by the researcher.
 
-## Next batch · four seeds
+## Math experiments
+
+For a math assignment, follow the [two math experiments](project_state.md#math-experiments). Sandy’s agent chooses the math configs, step counts and numerical budgets using pilots on training and development data. Record the recipe and freeze C for initial SFT and R for GRPO before the main comparison. Keep both budgets fixed across pool sizes, seeds and experiments. Follow the [pure control and evaluation rules](project_state.md#fixed-compute-and-evaluation). Keep the math runs separate from ProverQA.
+
+## ProverQA · four seeds
 
 For the new study, follow the [four-seed experiment](project_state.md#four-seed-experiment) and [v2 plan](verifier_lab/supervision/four_seed_plan.json). Run the same grid on **73, 137, 293 and 521**. Each seed has five shared SFT starts, five continued SFT controls and 28 GRPO continuations. Both continuation methods spend R after C. Evaluate each stage every 20% of its compute, giving ten measurements per trajectory.
 
