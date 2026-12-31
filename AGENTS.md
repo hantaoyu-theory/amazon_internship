@@ -1,5 +1,7 @@
 # Autoformalization experiments
 
+Read [project_state.md](project_state.md) first. It records current results, open questions and any assigned runs. Check the latest version on `main` before starting a new batch. Record the commit used for that batch. Only run the experiments assigned by the researcher. The full reproduction command below launches 39 training jobs.
+
 For the gold FOL and verdict study, work in [verifier_lab](verifier_lab/). Follow [REPRODUCE.md](verifier_lab/REPRODUCE.md). The older OPSD code and the archived one-pass pilot study different protocols.
 
 - Use **Qwen/Qwen3-1.7B** at revision `70d244cc86ccca08cf5af4e1e306ecf908b1ad5e`. It is the student for both stages. The fixed-budget study uses no teacher.
@@ -8,4 +10,5 @@ For the gold FOL and verdict study, work in [verifier_lab](verifier_lab/). Follo
 - From `verifier_lab/` run `python3 release.py verify` for the stored scores. For training run `python3 release.py prepare "$HOME/proverqa-replay"` once, then work in that new directory. Install the pinned environment, download the student and run `bash reproduce_fixed.sh preflight`. It checks the data and schedules without training. Use `bash reproduce_fixed.sh train` and then `bash reproduce_fixed.sh score` when reproducing the full experiment.
 - Keep the checked-in results intact. The bundled snapshot contains no model weights. Do not resume from the archived completion markers. The new working directory trains all starting models including 512 gold from the pinned base.
 - Report greedy solver accuracy and English faithfulness separately. Credit only a fully faithful translation of all premises and the query. Carry forward pending reviews explicitly. Reuse prior judgments only as described in the [scoring guide](verifier_lab/paper/curves/faithfulness_512.md).
-- [W&B logging](verifier_lab/REPRODUCE.md#weights--biases) is opt-in after scoring. Use the agreed project and the collaborator's own credentials. Keep credentials, checkpoints, optimizer files and private infrastructure details out of Git.
+- For assigned reproductions, follow [the W&B handoff](project_state.md#log-a-reproduction-to-wb) after scoring. Log only the new endpoints to `hantao-research/rl_data` from the prepared work directory. Use the collaborator's own credentials. Return the group, run links, source commit and unresolved review counts. Keep credentials, checkpoints, optimizer files and private infrastructure details out of Git.
+- When asked to publish a project update, edit the root `project_state.md` in place. Record the date, changed decisions, results with their seeds and any new assignments. Check the diff against the latest `main` and keep the archived runs intact.
