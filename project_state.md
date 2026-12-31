@@ -4,6 +4,8 @@ Updated 30 December 2026 · [Code and data](verifier_lab/) · [Reproduction guid
 
 **Next experiment** — Run the full ProverQA comparison on **four seeds, 73, 137, 293 and 521**, with equal total training compute for every final model. This includes the 512-gold baseline on every seed. This is the plan for the next batch. All results below are from the earlier study.
 
+**Scope** — Use ProverQA alone for the current autoformalization study. With 32 gold translations, the [single-seed SFT pilot](verifier_lab/paper/faithfulness/FIXED_SFT.md#final-checkpoint-results) already reached 149/150 correct verdicts on ProofWriter and 145/150 on ProntoQA. That leaves little room to measure how many verdicts can substitute for additional gold translations. Keep both datasets in the archive and leave the question of how to distribute verdicts across contexts for separate work.
+
 **For collaborators** — Start with the [four-seed plan](verifier_lab/supervision/four_seed_plan.json) and [agent instructions](AGENTS.md). The existing launcher reproduces the original 39 endpoints. It needs changes for this plan. Keep the archived study intact and use a fresh work directory. This document does not start a run.
 
 ## Four-seed experiment
