@@ -2,11 +2,36 @@
 
 Updated 30 December 2026 · [Code and data](verifier_lab/) · [Reproduction guide](verifier_lab/REPRODUCE.md) · [W&B project](https://wandb.ai/hantao-research/rl_data)
 
-**Current assignment** — No new training runs are assigned. All 39 original runs finished, and nine settings have results for all three seeds.
+**Next experiment** — Run the full ProverQA comparison on **four seeds, 73, 137, 293 and 521**, with equal total training compute for every final model. This includes the 512-gold baseline on every seed. This is the plan for the next batch. All results below are from the earlier study.
 
-**Open decisions** — We are considering repeating the 512-gold baseline on seeds 137 and 293, expanding the verdict budgets and measuring each quarter of training on all seeds.
+**For collaborators** — Start with the [four-seed plan](verifier_lab/supervision/four_seed_plan.json) and [agent instructions](AGENTS.md). The existing launcher reproduces the original 39 endpoints. It needs changes for this plan. Keep the archived study intact and use a fresh work directory. This document does not start a run.
 
-**For collaborators** — Read [the experiment instructions](AGENTS.md), use the [fixed-budget protocol](verifier_lab/supervision/SUBSTITUTION_FIXED.md) and [log new results to W&B](#log-a-reproduction-to-wb). GitHub holds the shared plan and reviewed conclusions. W&B holds the metrics and histories for new experiments.
+## Four-seed experiment
+
+Use `fixed-c-r-v2` as the protocol name. Retain the [original model, data and training settings](#setup-for-replication) except for the changes specified here. The unit of comparison is one completed two-stage trajectory.
+
+| Stage | Gold FOL examples | Additional distinct verdicts | Per seed | All four seeds |
+|---|---|---|---:|---:|
+| Initial SFT | 32, 64, 128, 256, 512 | 0 | 5 | 20 |
+| Continued SFT | 32, 64, 128, 256, 512 | 0 | 5 | 20 |
+| Verdict GRPO | 32, 64, 128, 256 | 32, 64, 128, 256, 512, 1,024, 2,048 | 28 | 112 |
+
+1. Train one initial SFT model for each seed and gold count. Use **C = 3,315,859,551,944,704** estimated model FLOPs. Preserve the nested gold and verdict pools for each seed. Use the same [split generator](verifier_lab/supervision/substitution.py) for seed 521. Check `substitution.digest(substitution.design(seed))` against `design_sha256` in the plan.
+2. Start every continuation independently from the matching final SFT adapter. Spend **R = 36,000,000,000,000,000** additional model FLOPs on either continued SFT on the same gold examples or GRPO on the specified verdict prefix. Cross every listed GRPO gold count with all seven verdict counts. Use fresh rollouts on repeated visits. Reward is binary solver verdict agreement. Never supply gold FOL during GRPO.
+3. Every final model therefore gets **C + R**. Use the same [FLOP estimator](verifier_lab/supervision/flops.py) throughout. Target C within 0.1% and R within 1%. Scale passes inversely with pool size. Log actual compute, passes and optimizer updates. Set the continued SFT learning rate schedule for the full second stage before starting the batch.
+
+### Evaluation and plots
+
+- Evaluate at **20%, 40%, 60%, 80% and 100% of each stage’s compute**. Save the first completed batch crossing each intermediate threshold and the actual stage endpoint. Store the adapter, measured FLOPs and all 150 greedy development translations with solver predictions. Keep the 300 test questions held out.
+- The fifth evaluation is also the start of stage two. Reuse it across all branches. Each trajectory has **ten evaluations** plus an optional shared 0% base model. With shared starts there are 20 initial SFT models and 132 final models, giving **760 distinct evaluations** and **114,000 translations** before the optional base.
+- Produce `accuracy_128.png`, `accuracy_256.png`, `accuracy_512.png` and the corresponding `faithfulness_*.png` figures. For each reference size n, compare continued SFT on n gold labels with trajectories starting from m < n. Use separate SFT and continuation percentage axes. The reference continues through stage two. Show individual seeds and the four-seed mean ± sample SD. Label incomplete results and exclude them from four-seed means.
+- Report final scores at matched compute. Show the best observed development scores and checkpoint locations separately as diagnostics. A simultaneous match requires both metrics at the same checkpoint. Keep unresolved faithfulness scores missing.
+
+### Implementation and logging
+
+The [machine-readable plan](verifier_lab/supervision/four_seed_plan.json) defines the grid and run names. Extend training, checkpoint evaluation, scoring, plotting and the [W&B exporter](verifier_lab/log_wandb.py) for v2. The v1 scripts restrict seeds and pool sizes, replay older evaluation intervals and treat the initial SFT model as the SFT endpoint. Verify the new grid on CPU before using a GPU. In particular, `s521.n512.sft` must feed `s521.n512.continued_sft`, and each smaller start must feed eight independent branches.
+
+Use [hantao-research/rl_data](https://wandb.ai/hantao-research/rl_data) with a unique v2 group per batch. Link each continuation to its initial run and log stage progress, total FLOPs, training curves, verdict accuracy and reviewed faithfulness. Include the seed, gold count, verdict count, protocol and source commit. Return the W&B group, run links, plots and incomplete review counts. The [original logging example](#log-a-reproduction-to-wb) documents authentication and preview mode.
 
 ## What we are testing
 
@@ -14,7 +39,7 @@ How many additional verdict labels let a model trained with fewer gold first-ord
 
 **Current finding.** With 64 gold translations and 1,024 verdicts, mean accuracy reached 77.3% versus 76.7% for 128 gold alone. Faithfulness was 46.7% versus 47.8%. With 128 gold and 2,048 verdicts, the gaps to 256 gold alone were −0.4 and −2.2 percentage points. None of the five repeated GRPO settings matched a larger repeated SFT baseline on both means. This is a descriptive result on development data. Three seeds and a partial grid do not establish a general exchange rate.
 
-## Completed experiments
+## Completed experiments from the original three-seed study
 
 There are 39 training endpoints, comprising 13 SFT models and 26 GRPO continuations. Seed 73 covers 21 settings. Seeds 137 and 293 each cover nine. The table uses only the nine settings observed on all three seeds, with equal seed weights. Values are percentages, shown as mean ± sample standard deviation. Zero verdicts means SFT alone.
 
@@ -57,7 +82,7 @@ The [archived scores](verifier_lab/runs/substitution_fixed/summary.csv) at [fe6b
 
 ## Setup for replication
 
-Use protocol `fixed-c-r-v1`. All experiment paths below are relative to [verifier_lab](verifier_lab/).
+These settings describe the archived `fixed-c-r-v1` protocol. The four-seed study keeps the same student and data and extends the SFT-only controls by R. All experiment paths below are relative to [verifier_lab](verifier_lab/).
 
 - Use `Qwen/Qwen3-1.7B` at revision `70d244cc86ccca08cf5af4e1e306ecf908b1ad5e`, thinking disabled, a frozen BF16 backbone and FP32 LoRA with rank 16, alpha 32 and zero dropout.
 - Use the [screened training release](verifier_lab/data/proverqa_release_v1/train/). Join prompts, formulas and verdicts by `id`. Of 6,050 candidates, 4,325 passed screening. Per seed, reserve 512 original questions for nested SFT subsets. Draw nested verdict pools from a separate shuffle of the remaining 3,813 questions. Preserve the order in `runs/substitution_fixed/s<seed>/design.json`.
@@ -66,6 +91,8 @@ Use protocol `fixed-c-r-v1`. All experiment paths below are relative to [verifie
 - Generate one greedy translation per question on the same 150 development questions, 50 per difficulty. Reserve the 300 test questions. A strict pass requires all premises and the query to preserve their English meaning. Qualified, erroneous and invalid translations receive zero. AI review has no independent human validation. The joint metric counts questions where both the solver verdict and the translation pass.
 
 ## Log a reproduction to W&B
+
+The following commands reproduce the **original study**. For the four-seed batch, follow [implementation and logging](#implementation-and-logging) above.
 
 Use [the exporter](verifier_lab/log_wandb.py) **after scoring**. It uploads training curves, compute and development metrics once per selected endpoint. It does not stream during training. The target is [hantao-research/rl_data](https://wandb.ai/hantao-research/rl_data). Each collaborator uses their own W&B account with write access to this project.
 

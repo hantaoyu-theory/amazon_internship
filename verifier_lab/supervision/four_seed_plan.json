@@ -1,0 +1,86 @@
+{
+  "version": "fixed-c-r-v2",
+  "seeds": [
+    73,
+    137,
+    293,
+    521
+  ],
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "train": "data/proverqa_release_v1/train",
+  "design_sha256": {
+    "73": "25ea4f613b4667e384ca8a3397fff47d27bcc1153b7056b48e8b3030cdfc18e2",
+    "137": "400eca0136144766e247e0de7f89ae0336a7a28e1cbbc072deb3eed1f28d750b",
+    "293": "99b22af2bf617b64d514ab4098ff4589f8486384739383d38e8d98242f53219b",
+    "521": "56d30ee2c2f11231445f893552e93497ca0703225aaada7e9f093e290799673e"
+  },
+  "dev_sha256": "230c6ddeed5ab1372912933d8d41ddf5ac3ceb14238a15e3e57a2bcdb811cb1f",
+  "initial_sft": {
+    "gold_counts": [
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "target_flops": 3315859551944704,
+    "relative_tolerance": 0.001,
+    "id": "s{seed}.n{gold}.sft"
+  },
+  "continuation": {
+    "target_flops": 36000000000000000,
+    "relative_tolerance": 0.01,
+    "continued_sft": {
+      "gold_counts": [
+        32,
+        64,
+        128,
+        256,
+        512
+      ],
+      "verdict_counts": [
+        0
+      ],
+      "id": "s{seed}.n{gold}.continued_sft"
+    },
+    "grpo": {
+      "gold_counts": [
+        32,
+        64,
+        128,
+        256
+      ],
+      "verdict_counts": [
+        32,
+        64,
+        128,
+        256,
+        512,
+        1024,
+        2048
+      ],
+      "reward": "verdict",
+      "id": "s{seed}.n{gold}.v{verdicts}"
+    }
+  },
+  "evaluation": {
+    "stage_percentages": [
+      20,
+      40,
+      60,
+      80,
+      100
+    ],
+    "development_questions": 150,
+    "reference_gold_counts": [
+      128,
+      256,
+      512
+    ]
+  },
+  "wandb": {
+    "entity": "hantao-research",
+    "project": "rl_data"
+  }
+}

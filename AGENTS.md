@@ -1,8 +1,16 @@
 # Autoformalization experiments
 
-Read [project_state.md](project_state.md) first. It records current results, open questions and any assigned runs. Check the latest version on `main` before starting a new batch. Record the commit used for that batch. Only run the experiments assigned by the researcher. The full reproduction command below launches 39 training jobs.
+Read [project_state.md](project_state.md) first. Check the latest version on `main` before starting a new batch. Record the commit used for that batch. Only run the experiments assigned by the researcher.
 
-For the gold FOL and verdict study, work in [verifier_lab](verifier_lab/). Follow [REPRODUCE.md](verifier_lab/REPRODUCE.md). The older OPSD code and the archived one-pass pilot study different protocols.
+## Next batch · four seeds
+
+For the new study, follow the [four-seed experiment](project_state.md#four-seed-experiment) and [v2 plan](verifier_lab/supervision/four_seed_plan.json). Run the same grid on **73, 137, 293 and 521**. Each seed has five shared SFT starts, five continued SFT controls and 28 GRPO continuations. Both continuation methods spend R after C. Evaluate each stage every 20% of its compute, giving ten measurements per trajectory.
+
+Work in a fresh directory. The v1 launcher below runs the old grid. Extend it or add a separate v2 entry point, then check the seed splits, 20 shared starts, 132 final models and 760 evaluations before training. Keep the v1 data and outputs intact. Use the [v2 logging instructions](project_state.md#implementation-and-logging) for new runs.
+
+## Reproducing the original 39 endpoints
+
+For the archived study, work in [verifier_lab](verifier_lab/). Follow [REPRODUCE.md](verifier_lab/REPRODUCE.md). The older OPSD code and the archived one-pass pilot study different protocols.
 
 - Use **Qwen/Qwen3-1.7B** at revision `70d244cc86ccca08cf5af4e1e306ecf908b1ad5e`. It is the student for both stages. The fixed-budget study uses no teacher.
 - Join prompts, FOL and verdicts by `id` from [the 4,325 screened training questions](verifier_lab/data/proverqa_release_v1/train/). The released files include the two post-audit edits. Keep the original 150 development prompts and source verdicts. Reserve the 300 test questions.
@@ -11,4 +19,7 @@ For the gold FOL and verdict study, work in [verifier_lab](verifier_lab/). Follo
 - Keep the checked-in results intact. The bundled snapshot contains no model weights. Do not resume from the archived completion markers. The new working directory trains all starting models including 512 gold from the pinned base.
 - Report greedy solver accuracy and English faithfulness separately. Credit only a fully faithful translation of all premises and the query. Carry forward pending reviews explicitly. Reuse prior judgments only as described in the [scoring guide](verifier_lab/paper/curves/faithfulness_512.md).
 - For assigned reproductions, follow [the W&B handoff](project_state.md#log-a-reproduction-to-wb) after scoring. Log only the new endpoints to `hantao-research/rl_data` from the prepared work directory. Use the collaborator's own credentials. Return the group, run links, source commit and unresolved review counts. Keep credentials, checkpoints, optimizer files and private infrastructure details out of Git.
-- When asked to publish a project update, edit the root `project_state.md` in place. Record the date, changed decisions, results with their seeds and any new assignments. Check the diff against the latest `main` and keep the archived runs intact.
+
+## Project updates
+
+When asked to publish a project update, edit the root `project_state.md` in place. Record the date, changed decisions, results with their seeds and any new assignments. Check the diff against the latest `main` and keep the archived runs intact.

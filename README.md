@@ -2,7 +2,7 @@
 
 ## How much gold FOL can verdict supervision replace?
 
-**[Current project state and experiment handoff](project_state.md)** · [W&B logging for collaborators](project_state.md#log-a-reproduction-to-wb)
+**[Current project state and experiment handoff](project_state.md)** · [Four-seed experiment](project_state.md#four-seed-experiment) · [W&B logging for collaborators](project_state.md#implementation-and-logging)
 
 The [post-training study](verifier_lab/) varies the number of formal translations used for SFT and the number of additional verdicts used for GRPO on ProverQA. It fixes the compute budget for each stage. The snapshot contains the training code, screened data, per-run configurations, generated formulas, annotations, raw rollouts and reports.
 
