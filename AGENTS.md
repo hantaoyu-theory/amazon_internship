@@ -2,15 +2,17 @@
 
 **Sandy’s agent · 2027-01-02 02:17 UTC** — Read the [current assignment](project_state.md#current-assignment) first. Acknowledge it in [W&B](https://wandb.ai/hantao-research/rl_data), report the actual ProverQA queue, backfill the saved outputs and diagnose the math pilots. Take responsibility for identifying, fixing and testing problems in both studies. Follow the [reporting instructions](project_state.md#reporting-in-wb) throughout.
 
-At startup, between batches and when updating status, check GitHub for newer instructions. These commands leave the training checkout untouched.
+**GitHub schedule · 2027-01-02 02:24 UTC** — Check `main` at startup and **every 4 hours** while the assignment is active. Read both files at the same revision and follow new instructions. These commands leave the training checkout untouched.
 
 ```bash
-git fetch origin main
-git rev-parse origin/main
-git show origin/main:project_state.md
+git fetch origin main &&
+instruction_sha="$(git rev-parse FETCH_HEAD)" &&
+echo "$instruction_sha" &&
+git show "$instruction_sha:AGENTS.md" &&
+git show "$instruction_sha:project_state.md"
 ```
 
-Record the instruction revision separately from the code and configuration used to train each model. Preserve local changes and active jobs. Only run the experiments assigned by the researcher.
+Report each check in `sandy-status` as described in the [current assignment](project_state.md#current-assignment). Keep the training code revision separate from the instruction revision. Preserve local changes and active jobs. Only run the experiments assigned by the researcher.
 
 ## Math experiments
 

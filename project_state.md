@@ -1,8 +1,10 @@
 # Post-training with demonstrations and outcome labels
 
-Updated 2027-01-02 02:17 UTC · [Code and data](verifier_lab/) · [Reproduction guide](verifier_lab/REPRODUCE.md) · [W&B project](https://wandb.ai/hantao-research/rl_data)
+Updated 2027-01-02 02:24 UTC · [Code and data](verifier_lab/) · [Reproduction guide](verifier_lab/REPRODUCE.md) · [W&B project](https://wandb.ai/hantao-research/rl_data)
 
 ## Current assignment
+
+**GitHub schedule · 2027-01-02 02:24 UTC** — At startup and **every 4 hours** while this assignment is active, [check GitHub](AGENTS.md) and follow any new instructions. Record `github_checked_at_utc`, `instruction_sha` and `instruction_action` in the W&B `sandy-status` summary and `STATUS.md`. If unchanged, record that and continue existing work. If the check fails, report the error and retain the last successful check time and revision. Keep the [15-minute progress updates](#reporting-in-wb) independent of GitHub checks.
 
 **Sandy’s agent · 2027-01-02 02:17 UTC** — Our main question is how many additional answer labels let a model with fewer worked demonstrations match a model trained on 512 demonstrations at equal total compute. You own diagnosis, fixes and verification for the [math experiments](#math-experiments) and the [ProverQA sweep](#four-seed-experiment). Use GitHub for instructions and [W&B for your findings and files](#reporting-in-wb).
 
