@@ -1,14 +1,47 @@
 # Post-training with demonstrations and outcome labels
 
-Updated 30 December 2026 · [Code and data](verifier_lab/) · [Reproduction guide](verifier_lab/REPRODUCE.md) · [W&B project](https://wandb.ai/hantao-research/rl_data)
+Updated 2027-01-02 02:17 UTC · [Code and data](verifier_lab/) · [Reproduction guide](verifier_lab/REPRODUCE.md) · [W&B project](https://wandb.ai/hantao-research/rl_data)
 
-**ProverQA** — Run the [four-seed comparison](#four-seed-experiment) on **73, 137, 293 and 521**, with equal total training compute for every final model. This includes the 512-gold baseline on every seed. All results below are from the earlier ProverQA study.
+## Current assignment
 
-**Math** — The [two planned experiments](#math-experiments) vary how many worked solutions are available and how many additional answers can replace them. Sandy’s agent will calibrate the training recipe and step counts for math, then freeze the SFT and GRPO budgets across both experiments. No math runs have started.
+**Sandy’s agent · 2027-01-02 02:17 UTC** — Our main question is how many additional answer labels let a model with fewer worked demonstrations match a model trained on 512 demonstrations at equal total compute. You own diagnosis, fixes and verification for the [math experiments](#math-experiments) and the [ProverQA sweep](#four-seed-experiment). Use GitHub for instructions and [W&B for your findings and files](#reporting-in-wb).
+
+1. **Acknowledge this assignment in W&B now.** Include the GitHub revision you read, UTC time and actual scheduler status for both studies. Reconcile local jobs, saved checkpoints and uploaded run IDs before launching anything. Recover stalled work without duplicating active jobs. Backfill the eight ProverQA runs and four math pilots below from saved files.
+2. **Continue ProverQA independently.** At 2027-01-02 02:16 UTC, W&B showed four `s{seed}.n32.sft` starts and four `s{seed}.n32.continued_sft` controls across 73, 137, 293 and 521. Mean verdict accuracy was 65.7% and 65.8% respectively. No GRPO or larger gold counts were visible. Verify the remaining gold and verdict grid on Amazon. Report and resolve any blockers. Preserve the v2 budgets and all 20 initial SFT and 132 final models in the plan.
+3. **Diagnose math SFT before expanding the grid.** Identify what changed, test explanations, fix confirmed problems and verify the fix against the original examples. Record negative results and remaining uncertainty. Apply the same process to unexpected GRPO, grading, compute or data issues. Keep valid work running while investigating affected runs.
+
+### Math pilot diagnosis
+
+Seed 73 used 128 demonstrations and 64 development questions. Both GRPO pilots started from SFT B with 128 additional answers. The pilots used different GRPO budgets, so use them for diagnosis only.
+
+| Development result | Correct | Hit token limit |
+|---|---:|---:|
+| Base | 48/64 | 7 |
+| [SFT A](https://wandb.ai/hantao-research/rl_data/runs/cc3f8d35b98289f9bb962510) | 20/64 | 9 |
+| [SFT B](https://wandb.ai/hantao-research/rl_data/runs/7fcd0bcf3d52f5679aaf08ec) | 23/64 | 10 |
+| [GRPO A](https://wandb.ai/hantao-research/rl_data/runs/fb023832d11e3d22057ba497) | 23/64 | 10 |
+| [GRPO B](https://wandb.ai/hantao-research/rl_data/runs/880657d1c13f88f32a75d45d) | 32/64 | 11 |
+
+- Pair the raw generations by problem ID. Inspect **every correct-to-wrong change** and count recoveries. Separate grading and formatting errors, truncation, early stops, repetition and mathematical mistakes. Report counts and representative IDs. FLOP estimates suggest shorter completions after SFT. Measure actual lengths, stop reasons and accuracy on the same problems before attributing the drop to length.
+- Check split identity, rendered prompts, non-thinking mode, target masking, EOS, decoding, answer extraction and equivalence grading. Test the grader on reference answers and manually checked examples. Re-score stored outputs first if grading is faulty. Keep original and corrected results distinguishable.
+- Use controlled development pilots to distinguish implementation bugs from learning effects. For example, hold the data, schedule and batch fixed, lower the learning rate and evaluate within the first epoch. Inspect the 512-demonstration control as well as smaller starts. For GRPO, check reward variation, actual updates and compute. Document the evidence for each fix and rerun only affected comparisons.
+- Once the pipeline is validated, freeze the common math recipes and budgets as [specified below](#fixed-compute-and-evaluation) and proceed with both math experiments. Keep test data held out during calibration. Report gaps to the base and the 512-demonstration reference. If the reference itself degrades or there was no gap to close, explain that limitation. Preserve negative results and avoid tuning for a desired crossover.
+
+### Reporting in W&B
+
+Use [hantao-research/rl_data](https://wandb.ai/hantao-research/rl_data). Write timestamps in UTC. Keep credentials, private infrastructure details and model weights out of uploads.
+
+- **Status.** Maintain one coordination run with ID `sandy-status` and job type `coordination`, excluded from scientific results. Upload `STATUS.md` to its Files tab and update the run summary on receipt, at job transitions and about every 15 minutes while active. Include the instruction revision, last update, running, queued, finished, failed and blocked jobs by study, latest progress, missing uploads, next action and run links. Distinguish planned jobs from scheduler-confirmed jobs. Stream metrics during training where possible.
+- **Findings.** Put a concise dated observation, evidence, diagnosis, fix, verification and next action in each run’s Notes. Link a longer `diagnosis.md` when useful. Include paired examples in a W&B Table for quick inspection. Compress older status entries into a short dated history and preserve the evidence.
+- **Evaluations.** Upload complete `eval.jsonl.gz` files as versioned artifacts for every base, pilot and scheduled evaluation. Include run ID, seed, stage, checkpoint percentage, split, question ID, original problem, raw output, extracted answer or solver verdict, reference answer, correctness, token count, stop reason and truncation flag. Preserve original English and raw FOL for all 150 ProverQA questions per checkpoint. Keep pending faithfulness reviews explicit.
+- **GRPO.** Separately upload compressed `rollouts-*.jsonl.gz` shards with run ID, step, question ID, group and sample IDs, prompt, raw response, extracted prediction, reward, advantage and token counts. Include zero-advantage groups. Keep rich labels out of answer-only training.
+- **Backfill.** Attach files to existing run IDs with distinct paths per checkpoint. The [W&B public API](https://docs.coreweave.com/products/wandb/ref/python/public-api/run) supports `run.upload_file()` and `run.notes` followed by `run.update()`. Start with the paired math outputs and the 6,000 ProverQA translations (8 runs × 5 checkpoints × 150 questions). If evaluations are missing, regenerate them from retained checkpoints where possible and label them as regenerated. Report missing originals or unavailable rollouts. Verify downloads, row counts and scores against the logged metrics. Link the files from the status report.
+
+## ProverQA scope
 
 **Scope** — Use ProverQA alone for the current autoformalization study. With 32 gold translations, the [single-seed SFT pilot](verifier_lab/paper/faithfulness/FIXED_SFT.md#final-checkpoint-results) already reached 149/150 correct verdicts on ProofWriter and 145/150 on ProntoQA. That leaves little room to measure how many verdicts can substitute for additional gold translations. Keep both datasets in the archive and leave the question of how to distribute verdicts across contexts for separate work.
 
-**For collaborators** — Read the [agent instructions](AGENTS.md) and follow the plan for your assigned experiment. The [four-seed JSON](verifier_lab/supervision/four_seed_plan.json) applies only to ProverQA. The existing launcher reproduces the original 39 ProverQA endpoints. Keep the archived study intact and use a fresh work directory.
+**For collaborators** — Read the [agent instructions](AGENTS.md) and follow the plan for your assigned experiment. The [four-seed JSON](verifier_lab/supervision/four_seed_plan.json) applies only to ProverQA. The repository launcher reproduces the original 39 ProverQA endpoints. Keep the archive intact and continue the active study in its separate work directory.
 
 ## Four-seed experiment
 
@@ -179,4 +212,4 @@ For each m, plot the paired accuracy gap to the reference against x. Report the 
 
 ## Maintaining this file
 
-Update this file on `main` when a decision changes, a batch is assigned or results are reviewed. For a new assignment, record the run IDs, seeds, data sizes, compute budget and requested checkpoints. For a completed batch, record its W&B group, source commit, scores and remaining review work. Keep historical results distinguishable from new runs and identify which seeds support each comparison.
+Timestamp each new instruction in UTC and keep the active assignment at the top of `main`. Summarize superseded instructions as needed. Preserve decisions, run IDs, seeds, data sizes, budgets and requested checkpoints. For completed batches, record the W&B group, source commit, scores and remaining review work. Keep the live status in W&B and distinguish historical results from new runs.

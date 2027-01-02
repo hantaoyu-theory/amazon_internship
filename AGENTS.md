@@ -1,6 +1,16 @@
 # Post-training experiments
 
-Read [project_state.md](project_state.md) first. Check the latest version on `main` before starting a new batch. Record the commit used for that batch. Only run the experiments assigned by the researcher.
+**Sandy’s agent · 2027-01-02 02:17 UTC** — Read the [current assignment](project_state.md#current-assignment) first. Acknowledge it in [W&B](https://wandb.ai/hantao-research/rl_data), report the actual ProverQA queue, backfill the saved outputs and diagnose the math pilots. Take responsibility for identifying, fixing and testing problems in both studies. Follow the [reporting instructions](project_state.md#reporting-in-wb) throughout.
+
+At startup, between batches and when updating status, check GitHub for newer instructions. These commands leave the training checkout untouched.
+
+```bash
+git fetch origin main
+git rev-parse origin/main
+git show origin/main:project_state.md
+```
+
+Record the instruction revision separately from the code and configuration used to train each model. Preserve local changes and active jobs. Only run the experiments assigned by the researcher.
 
 ## Math experiments
 

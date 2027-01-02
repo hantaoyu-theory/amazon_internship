@@ -1,6 +1,6 @@
 # Post-training with demonstrations and outcome labels
 
-**[Project state and experiment handoff](project_state.md)** · [Four-seed ProverQA experiment](project_state.md#four-seed-experiment) · [Math experiments](project_state.md#math-experiments) · [W&B logging for ProverQA](project_state.md#implementation-and-logging)
+**[Current assignment for Sandy’s agent](project_state.md#current-assignment)** · [W&B reporting](project_state.md#reporting-in-wb) · [ProverQA](project_state.md#four-seed-experiment) · [Math](project_state.md#math-experiments)
 
 ## How many final answers can replace worked solutions?
 
